@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T13:55:38+00:00",
+  "updated_at": "2026-11-28T13:03:47+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -11273,6 +11273,116 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/dominik-klein-handball-bundesliga-tsv-ismaning-muenchen-li.3585679",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/nach-hassprediger-auftritt-garching-muesste-sedras-erneut-vermieten-94612048.html",
+      "detected_at": "2026-11-28T13:03:42+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/nach-hassprediger-auftritt-garching-muesste-sedras-erneut-vermieten-94612048.html",
+      "link_text": "Stadt ringt nach Hassprediger-Auftritt um Vermietungskriterien im Bürgerhaus",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-fehlen-14-millionen-euro-buergermeister-kuendigt-steuererhoehung-an-94611233.html",
+      "detected_at": "2026-11-28T13:03:42+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-fehlen-14-millionen-euro-buergermeister-kuendigt-steuererhoehung-an-94611233.html",
+      "link_text": "Kirchheim fehlen 14 Millionen Euro – Bürgermeister kündigt Steuererhöhung an",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/65-teenager-kommen-zur-ersten-sauerlacher-jugend-buergerversammlung-94611671.html",
+      "detected_at": "2026-11-28T13:03:42+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/65-teenager-kommen-zur-ersten-sauerlacher-jugend-buergerversammlung-94611671.html",
+      "link_text": "65 Teenager kommen zur ersten Sauerlacher Jugend-Bürgerversammlung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/gymnasium-putzbrunn-lieferant-vergisst-brandschutztueren-einzug-erneut-verschoben-94611655.html",
+      "detected_at": "2026-11-28T13:03:42+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/gymnasium-putzbrunn-lieferant-vergisst-brandschutztueren-einzug-erneut-verschoben-94611655.html",
+      "link_text": "Gymnasium Putzbrunn: Lieferant vergisst Brandschutztüren – Einzug erneut verschoben",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/bahn-muenchen-erst-2028-soll-es-spuerbar-besser-werden-94612085.html",
+      "detected_at": "2026-11-28T13:03:42+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/bahn-muenchen-erst-2028-soll-es-spuerbar-besser-werden-94612085.html",
+      "link_text": "S-Bahn München: Erst 2028 soll es spürbar besser werden",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/fc-bayern-investiert-80-millionen-in-sportpark-unterhaching-fans-fuerchten-um-seele-94611733.html",
+      "detected_at": "2026-11-28T13:03:42+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/fc-bayern-investiert-80-millionen-in-sportpark-unterhaching-fans-fuerchten-um-seele-94611733.html",
+      "link_text": "FC Bayern investiert 80 Millionen in Sportpark Unterhaching – Fans fürchten um „Seele\"",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/nach-fuenf-jahren-stille-glocken-von-st-andreas-kirchheim-laeuten-advent-ein-94610029.html",
+      "detected_at": "2026-11-28T13:03:42+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/nach-fuenf-jahren-stille-glocken-von-st-andreas-kirchheim-laeuten-advent-ein-94610029.html",
+      "link_text": "Nach fünf Jahren Stille: Glocken von St. Andreas Kirchheim läuten Advent ein",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-kirchheim:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-fehlen-14-millionen-euro-buergermeister-kuendigt-steuererhoehung-an-94611233.html",
+      "detected_at": "2026-11-28T13:03:45+00:00",
+      "source_id": "merkur-kirchheim",
+      "source_name": "Münchner Merkur – Kirchheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-fehlen-14-millionen-euro-buergermeister-kuendigt-steuererhoehung-an-94611233.html",
+      "link_text": "Kirchheim fehlen 14 Millionen Euro – Bürgermeister kündigt Steuererhöhung an",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-kirchheim:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/nach-fuenf-jahren-stille-glocken-von-st-andreas-kirchheim-laeuten-advent-ein-94610029.html",
+      "detected_at": "2026-11-28T13:03:45+00:00",
+      "source_id": "merkur-kirchheim",
+      "source_name": "Münchner Merkur – Kirchheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/nach-fuenf-jahren-stille-glocken-von-st-andreas-kirchheim-laeuten-advent-ein-94610029.html",
+      "link_text": "Nach fünf Jahren Stille: Glocken von St. Andreas Kirchheim läuten Advent ein",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/weihnachten-cocktail-barschule-gluehwein-unterfoehring-muenchen-li.3583327",
+      "detected_at": "2026-11-28T13:03:47+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/weihnachten-cocktail-barschule-gluehwein-unterfoehring-muenchen-li.3583327",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/deininger-weiher-badeverbot-winterbaden-landratsamt-muenchen-kolumne-kreis-und-quer-li.3584809",
+      "detected_at": "2026-11-28T13:03:47+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/deininger-weiher-badeverbot-winterbaden-landratsamt-muenchen-kolumne-kreis-und-quer-li.3584809",
       "link_text": "",
       "status": "unprocessed"
     }
