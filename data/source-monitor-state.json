@@ -5,7 +5,7 @@
       "name": "Gemeinde Feldkirchen – Nachrichten aus dem Bauamt",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:22+00:00",
+      "last_success_at": "2026-11-29T13:26:46+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "476bca575fdb51dea792074f90e8099ecdc0d01f90bf51b9fc4edfa13ba2097b",
@@ -26,7 +26,7 @@
       "name": "Gemeinde Feldkirchen – Neues Parkraumkonzept",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:25+00:00",
+      "last_success_at": "2026-11-29T13:26:49+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "c937f4d8dc8ca9f57d87b9d7ffe5da165cd7b6d6996b6bc2cb542f73039f1d1b",
@@ -448,7 +448,7 @@
           "content_type": "application/pdf",
           "bytes": 1472041,
           "sha256": "4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
-          "checked_at": "2026-11-28T13:03:25+00:00"
+          "checked_at": "2026-11-29T13:26:49+00:00"
         }
       },
       "error": null
@@ -457,10 +457,10 @@
       "name": "Landkreis München",
       "url": "https://www.landkreis-muenchen.de/",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:26+00:00",
+      "last_success_at": "2026-11-29T13:26:50+00:00",
       "final_url": "https://www.landkreis-muenchen.de/",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "aa9957db2564c4b1154b6396c50e9ff6c2280628646409c6f15e0410300156f7",
+      "page_sha256": "3dbc6aa859678948681a99878f6efd6ec6c2e10214e9afc65e968bd49983c387",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -656,13 +656,13 @@
         "https://www.landkreis-muenchen.de/artikel/badeverbot-am-deininger-weiher-aufgehoben/": {
           "text": ""
         },
-        "https://www.landkreis-muenchen.de/artikel/autobahn-a99-autobahnring-muenchen-ost/": {
-          "text": ""
-        },
         "https://www.landkreis-muenchen.de/artikel/neues-gymnasium-in-aschheim-feierlich-eroeffnet/": {
           "text": ""
         },
         "https://www.landkreis-muenchen.de/artikel/amtsblatt-40-2026/": {
+          "text": ""
+        },
+        "https://www.landkreis-muenchen.de/artikel/die-chancen-liegen-auf-der-strasse/": {
           "text": ""
         },
         "https://www.landkreis-muenchen.de/list/1/": {
@@ -730,14 +730,14 @@
       "name": "Autobahn GmbH – Südbayern",
       "url": "https://www.autobahn.de/die-autobahn/niederlassungen/suedbayern",
       "priority": "topic",
-      "last_attempt_at": "2026-11-28T13:03:27+00:00",
+      "last_attempt_at": "2026-11-29T13:26:50+00:00",
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     "adfc-muenchen": {
       "name": "ADFC München",
       "url": "https://muenchen.adfc.de/",
       "priority": "topic",
-      "last_success_at": "2026-11-28T13:03:28+00:00",
+      "last_success_at": "2026-11-29T13:26:51+00:00",
       "final_url": "https://muenchen.adfc.de/",
       "content_type": "text/html; charset=utf-8",
       "page_sha256": "87ff2bba15ddb0c145731c6a97cd10139af3c7d59467613de8f5dab796ed10db",
@@ -827,10 +827,10 @@
       "name": "BUND Naturschutz – Kreisgruppe München",
       "url": "https://bn-muenchen.de/",
       "priority": "topic",
-      "last_success_at": "2026-11-28T13:03:30+00:00",
+      "last_success_at": "2026-11-29T13:26:53+00:00",
       "final_url": "https://www.bn-muenchen.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "dbdc6693b9376a48dd74e75c6bff81f3d23e1b993260047412216d92285a227e",
+      "page_sha256": "3dc184b4d5977e1d27458179726260d100b4f813b04b2d14c418e55fd0e8de85",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -944,7 +944,7 @@
       "name": "BI-AFK",
       "url": "https://www.bi-afk.de/",
       "priority": "topic",
-      "last_success_at": "2026-11-28T13:03:39+00:00",
+      "last_success_at": "2026-11-29T13:26:56+00:00",
       "final_url": "https://bi-afk.de/",
       "content_type": "text/html; charset=UTF-8",
       "page_sha256": "3510222a24809c20cc5262d4b8ae8b47b09d6b19556941d42bfc934035919cd6",
@@ -1036,7 +1036,7 @@
           "content_type": "application/pdf",
           "bytes": 149466,
           "sha256": "f0ce9eb0a26c6e4bafbce93352128b32ede6a1a841c241d07be53c69c0f4b695",
-          "checked_at": "2026-11-28T13:03:39+00:00"
+          "checked_at": "2026-11-29T13:26:56+00:00"
         }
       },
       "error": null
@@ -1045,10 +1045,10 @@
       "name": "RIS Feldkirchen – Dokumente mit Freigabe",
       "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:18+00:00",
+      "last_success_at": "2026-11-29T13:26:42+00:00",
       "final_url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "content_type": "text/html; Charset=utf-8",
-      "page_sha256": "9ea460b025482a4c7cd76adc83d30ca23ca8b50b8ff1f9b8681678125c4ecc99",
+      "page_sha256": "e4191669bf9d9a021d655d19095d438b3fc2c72026454e7cc3465a639052724c",
       "page_changed": true,
       "first_seen": false,
       "links": {},
@@ -1059,18 +1059,27 @@
       "name": "Münchner Merkur – Landkreis München",
       "url": "https://www.merkur.de/lokales/muenchen-lk/",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:42+00:00",
+      "last_success_at": "2026-11-29T13:26:57+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "fb6442ff83bf302caa33c5330eda3ed49ad5fb9bf06854bac80d8004762b4004",
+      "page_sha256": "025a84b330f4288a8b8081efa6eb08074fea4aa110d5b05d4276acda8478efd5",
       "page_changed": true,
       "first_seen": false,
       "links": {
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "Menü"
         },
+        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/haar-verabschiedet-haushalt-neubau-des-jugendzentrums-dino-kommt-94611707.html": {
+          "text": "Haar verabschiedet Haushalt: Neubau des Jugendzentrums Dino kommt"
+        },
         "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/nach-hassprediger-auftritt-garching-muesste-sedras-erneut-vermieten-94612048.html": {
           "text": "Stadt ringt nach Hassprediger-Auftritt um Vermietungskriterien im Bürgerhaus"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/maennergesangverein-singt-beim-aschheimer-advent-lass-uns-die-toene-treffen-94613213.html": {
+          "text": "Männergesangverein singt beim Aschheimer Advent: „Lass uns die Töne treffen\""
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhachinger-christkindlmarkt-fans-reisen-extra-aus-schongau-an-94613168.html": {
+          "text": "Unterhachinger Christkindlmarkt: Fans reisen extra aus Schongau an"
         },
         "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-fehlen-14-millionen-euro-buergermeister-kuendigt-steuererhoehung-an-94611233.html": {
           "text": "Kirchheim fehlen 14 Millionen Euro – Bürgermeister kündigt Steuererhöhung an"
@@ -1116,15 +1125,6 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/alle-plaetze-in-15-minuten-weg-300-puzzler-kaempfen-10-stunden-im-feststadl-94610027.html": {
           "text": "Alle Plätze in 15 Minuten weg: 300 Puzzler kämpfen stundenlang im Feststadl"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/tsv-schleissheim-drohen-spielabbrueche-wegen-verblasster-hallenboden-markierungen-94610037.html": {
-          "text": "TSV Schleißheim drohen Spielabbrüche wegen verblasster Hallenboden-Markierungen – Hoffen auf Zuschüsse"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/gruenwalder-ex-polizeichef-verliert-nach-jahrzehnten-im-dienst-seine-altersversorgung-94610331.html": {
-          "text": "Grünwalder Ex-Polizeichef verliert Pensionsbezüge: Diese Praxis macht frösteln"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/ehepaar-lockt-falschen-arzt-in-falle-polizei-schnappt-abholer-in-unterfoehring-94609320.html": {
-          "text": "Callcenter-Betrug: Ehepaar schöpft rechtzeitig Verdacht, Polizei schnappt Abholer"
         }
       },
       "documents": {},
@@ -1134,10 +1134,10 @@
       "name": "Münchner Merkur – Feldkirchen",
       "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:43+00:00",
+      "last_success_at": "2026-11-29T13:26:58+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "eedae3510922d94036113f97bff3669f0da038a1b9c778438cd7a9c01cf884b2",
+      "page_sha256": "5cc192a40df884e7e92e91b27414829fb626d831b0a85d2b9bd519adabff0637",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1206,10 +1206,10 @@
       "name": "Münchner Merkur – Aschheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:44+00:00",
+      "last_success_at": "2026-11-29T13:26:59+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "6870279721d994fd2dee9aee9a65f43ab520aec55d68632cad327bc42c8b80e1",
+      "page_sha256": "1cd06940d3ec248f069865f60df0bca9819e803d4e5012f82775efccffe47c1a",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1218,6 +1218,9 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "München Landkreis"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/maennergesangverein-singt-beim-aschheimer-advent-lass-uns-die-toene-treffen-94613213.html": {
+          "text": "Männergesangverein singt beim Aschheimer Advent: „Lass uns die Töne treffen\""
         },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/alle-plaetze-in-15-minuten-weg-300-puzzler-kaempfen-10-stunden-im-feststadl-94610027.html": {
           "text": "Alle Plätze in 15 Minuten weg: 300 Puzzler kämpfen stundenlang im Feststadl"
@@ -1266,9 +1269,6 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/app-filmt-schulwege-im-landkreis-muenchen-300-schueler-sollen-gefahren-aufdecken-94523907.html": {
           "text": "App soll Schulweg-Gefahren im Landkreis München erkunden"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/fc-aschheim-trifft-nach-debakel-auf-freising-94510085.html": {
-          "text": "FC Aschheim trifft nach 2:8-Debakel auf Freising und startet in englische Woche"
         }
       },
       "documents": {},
@@ -1278,10 +1278,10 @@
       "name": "Münchner Merkur – Kirchheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:45+00:00",
+      "last_success_at": "2026-11-29T13:27:00+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "acf640b93956cbedee4692c3acb92a7eb1940a9fbd03f940305ba0821be20930",
+      "page_sha256": "93b0bdaf1ed8ca52045e5b9e2b0f692c90370d36536a2b9fd9fe421b5919ffa7",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1350,10 +1350,10 @@
       "name": "Münchner Merkur – Haar",
       "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:46+00:00",
+      "last_success_at": "2026-11-29T13:27:01+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "7d30044b95c8af3099f2ca81d8f7c4f1dd6c53dd851be5973626d0277a6e6109",
+      "page_sha256": "750f6584dc8e0e065f1664c706971e5e83a52d12c4110617e271665cdc80408f",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1362,6 +1362,9 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "München Landkreis"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/haar-verabschiedet-haushalt-neubau-des-jugendzentrums-dino-kommt-94611707.html": {
+          "text": "Haar verabschiedet Haushalt: Neubau des Jugendzentrums Dino kommt"
         },
         "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/nach-sperrung-uebers-wochenende-a99-wieder-fuer-verkehr-freigegeben-weiterer-baustellen-fahrplan-94603145.html": {
           "text": "Nach Sperrung übers Wochenende: A99 wieder für Verkehr freigegeben – So gehen Bauarbeiten weiter"
@@ -1410,9 +1413,6 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/a99-vollsperrung-in-muenchen-diese-bruecke-muss-komplett-weg-94571135.html": {
           "text": "A99-Vollsperrung bei München: Massive Staus im November erwartet"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/500-000-euro-studie-zur-b471-autobahnparallele-wird-nicht-gebaut-94568464.html": {
-          "text": "500.000-Euro-Studie zur B471: Autobahnparallele wird nicht gebaut"
         }
       },
       "documents": {},
@@ -1422,7 +1422,7 @@
       "name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
       "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:20+00:00",
+      "last_success_at": "2026-11-29T13:26:44+00:00",
       "final_url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "92470165ec42cdb27d7e87b36e99b2dfeb406c6f36319eed8baf48ef395d2b5d",
@@ -1509,7 +1509,7 @@
       "name": "BENG eG – Bürgerenergie und Energieprojekte",
       "url": "https://www.beng-eg.de/",
       "priority": "topic",
-      "last_success_at": "2026-11-28T13:03:40+00:00",
+      "last_success_at": "2026-11-29T13:26:56+00:00",
       "final_url": "https://www.beng-eg.de/",
       "content_type": "text/html; charset=UTF-8",
       "page_sha256": "1379e2e19d568f45ce082b91d615b6728ac0362a938b4fb7109ddd2ee0e74129",
@@ -1530,13 +1530,31 @@
       "name": "Süddeutsche Zeitung – Landkreis München",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "priority": "mandatory",
-      "last_success_at": "2026-11-28T13:03:47+00:00",
+      "last_success_at": "2026-11-29T13:27:01+00:00",
       "final_url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "71b05ee06341f3a83e7f0797384ef0c1913066b94efc5084dd2b31416d9d71cf",
+      "page_sha256": "7928a576e9d50e474202aea360b28c5aad1dbbcb6e9b999f378fcea574374d60",
       "page_changed": true,
       "first_seen": false,
       "links": {
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/muenchen-kinderpornografie-durchsuchungen-polizei-landkreis-muenchen-li.3587939": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/andalusische-weihnacht-ricardo-volkert-unterhaching-flamenco-konzert-li.3587146": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-sachbeschaedigung-fahrraeder-s-bahnhof-polizei-li.3587910": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/landkreis-muenchen-caritas-balkonkraftwerke-ehrenamtliche-stromkosten-li.3587375": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gymnasium-aschheim-eroeffnung-landkreis-muenchen-schulcampus-bildung-li.3586664": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gewerbesteuer-hebesatz-gruenwald-baierbrunn-steueroasen-li.3581573": {
+          "text": ""
+        },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/weihnachten-cocktail-barschule-gluehwein-unterfoehring-muenchen-li.3583327": {
           "text": ""
         },
@@ -1668,29 +1686,11 @@
         },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/haar-atelierhaus-hp7-tag-der-offenen-tuer-kunst-kuenstler-li.3581344": {
           "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/muenchner-umland-hundesteuer-erhoehung-li.3569260": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/kulturfestival-oberhaching-benno-fuermann-impressionisten-miles-davis-li.3579423": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/dia-ton-foerderpreis-oberbayern-dialekt-musik-2027-li.3580024": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/pflegekosten-landkreis-muenchen-caritas-schuldnerberatung-sozialhilfe-li.3563479": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/christoph-goebel-mongolei-polarstern-orden-landkreis-muenchen-kolumne-kreis-und-quer-li.3579639": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/microsoft-ausfall-outlook-muenchen-cloud-dienste-region-unternehmen-landkreis-fuerstenfeldbruck-li.3579928": {
-          "text": ""
         }
       },
       "documents": {},
       "error": null
     }
   },
-  "last_run_at": "2026-11-28T13:03:47+00:00"
+  "last_run_at": "2026-11-29T13:27:01+00:00"
 }

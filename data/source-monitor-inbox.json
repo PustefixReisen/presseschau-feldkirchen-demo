@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T13:03:47+00:00",
+  "updated_at": "2026-11-29T13:27:01+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -11383,6 +11383,116 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/deininger-weiher-badeverbot-winterbaden-landratsamt-muenchen-kolumne-kreis-und-quer-li.3584809",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/haar-verabschiedet-haushalt-neubau-des-jugendzentrums-dino-kommt-94611707.html",
+      "detected_at": "2026-11-29T13:26:57+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/haar-verabschiedet-haushalt-neubau-des-jugendzentrums-dino-kommt-94611707.html",
+      "link_text": "Haar verabschiedet Haushalt: Neubau des Jugendzentrums Dino kommt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/maennergesangverein-singt-beim-aschheimer-advent-lass-uns-die-toene-treffen-94613213.html",
+      "detected_at": "2026-11-29T13:26:57+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/maennergesangverein-singt-beim-aschheimer-advent-lass-uns-die-toene-treffen-94613213.html",
+      "link_text": "Männergesangverein singt beim Aschheimer Advent: „Lass uns die Töne treffen\"",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhachinger-christkindlmarkt-fans-reisen-extra-aus-schongau-an-94613168.html",
+      "detected_at": "2026-11-29T13:26:57+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhachinger-christkindlmarkt-fans-reisen-extra-aus-schongau-an-94613168.html",
+      "link_text": "Unterhachinger Christkindlmarkt: Fans reisen extra aus Schongau an",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/maennergesangverein-singt-beim-aschheimer-advent-lass-uns-die-toene-treffen-94613213.html",
+      "detected_at": "2026-11-29T13:26:59+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/maennergesangverein-singt-beim-aschheimer-advent-lass-uns-die-toene-treffen-94613213.html",
+      "link_text": "Männergesangverein singt beim Aschheimer Advent: „Lass uns die Töne treffen\"",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-haar:https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/haar-verabschiedet-haushalt-neubau-des-jugendzentrums-dino-kommt-94611707.html",
+      "detected_at": "2026-11-29T13:27:01+00:00",
+      "source_id": "merkur-haar",
+      "source_name": "Münchner Merkur – Haar",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/haar-verabschiedet-haushalt-neubau-des-jugendzentrums-dino-kommt-94611707.html",
+      "link_text": "Haar verabschiedet Haushalt: Neubau des Jugendzentrums Dino kommt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/muenchen-kinderpornografie-durchsuchungen-polizei-landkreis-muenchen-li.3587939",
+      "detected_at": "2026-11-29T13:27:01+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/muenchen-kinderpornografie-durchsuchungen-polizei-landkreis-muenchen-li.3587939",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/andalusische-weihnacht-ricardo-volkert-unterhaching-flamenco-konzert-li.3587146",
+      "detected_at": "2026-11-29T13:27:01+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/andalusische-weihnacht-ricardo-volkert-unterhaching-flamenco-konzert-li.3587146",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-sachbeschaedigung-fahrraeder-s-bahnhof-polizei-li.3587910",
+      "detected_at": "2026-11-29T13:27:01+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-sachbeschaedigung-fahrraeder-s-bahnhof-polizei-li.3587910",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/landkreis-muenchen-caritas-balkonkraftwerke-ehrenamtliche-stromkosten-li.3587375",
+      "detected_at": "2026-11-29T13:27:01+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/landkreis-muenchen-caritas-balkonkraftwerke-ehrenamtliche-stromkosten-li.3587375",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/gymnasium-aschheim-eroeffnung-landkreis-muenchen-schulcampus-bildung-li.3586664",
+      "detected_at": "2026-11-29T13:27:01+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gymnasium-aschheim-eroeffnung-landkreis-muenchen-schulcampus-bildung-li.3586664",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/gewerbesteuer-hebesatz-gruenwald-baierbrunn-steueroasen-li.3581573",
+      "detected_at": "2026-11-29T13:27:01+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gewerbesteuer-hebesatz-gruenwald-baierbrunn-steueroasen-li.3581573",
       "link_text": "",
       "status": "unprocessed"
     }
