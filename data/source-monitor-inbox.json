@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T13:27:01+00:00",
+  "updated_at": "2026-11-30T15:32:16+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -11493,6 +11493,116 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gewerbesteuer-hebesatz-gruenwald-baierbrunn-steueroasen-li.3581573",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/u5-verlaengerung-alle-vier-trassenvarianten-sind-machbar/",
+      "detected_at": "2026-11-30T15:32:00+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/u5-verlaengerung-alle-vier-trassenvarianten-sind-machbar/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:adfc-muenchen:https://muenchen.adfc.de/neuigkeit/test-winterprogramm-1",
+      "detected_at": "2026-11-30T15:32:03+00:00",
+      "source_id": "adfc-muenchen",
+      "source_name": "ADFC München",
+      "kind": "link_new",
+      "url": "https://muenchen.adfc.de/neuigkeit/test-winterprogramm-1",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/u5-bis-taufkirchen-900-millionen-euro-und-eine-trasse-faellt-wegen-airbus-durch-94613656.html",
+      "detected_at": "2026-11-30T15:32:10+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/u5-bis-taufkirchen-900-millionen-euro-und-eine-trasse-faellt-wegen-airbus-durch-94613656.html",
+      "link_text": "U5 bis Taufkirchen: Vier Trassen sind möglich",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/buergermedaille-fuer-boeck-stadtkapelle-steht-an-seinem-60-vor-der-haustuer-94613754.html",
+      "detected_at": "2026-11-30T15:32:10+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/buergermedaille-fuer-boeck-stadtkapelle-steht-an-seinem-60-vor-der-haustuer-94613754.html",
+      "link_text": "Gold für den Taktgeber der Stadt: Christoph Böck erhält die Bürgermedaille",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/tu-muenchen-laedt-zu-kostenlosen-fahrten-mit-autonomem-auto-in-garching-94615031.html",
+      "detected_at": "2026-11-30T15:32:10+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/tu-muenchen-laedt-zu-kostenlosen-fahrten-mit-autonomem-auto-in-garching-94615031.html",
+      "link_text": "TU München lädt zu kostenlosen Fahrten mit autonomem Auto in Garching",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/500-000-euro-spende-rettet-hallenbad-oberschleissheim-ehrt-seine-retter-94613708.html",
+      "detected_at": "2026-11-30T15:32:10+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/500-000-euro-spende-rettet-hallenbad-oberschleissheim-ehrt-seine-retter-94613708.html",
+      "link_text": "500.000-Euro-Spende rettet Hallenbad: Oberschleißheim ehrt seine Retter",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/schaeftlarner-grundschule-bekommt-mensa-fuer-75-millionen-euro-94613134.html",
+      "detected_at": "2026-11-30T15:32:10+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/schaeftlarner-grundschule-bekommt-mensa-fuer-75-millionen-euro-94613134.html",
+      "link_text": "Schäftlarner Grundschule bekommt Mensa für 6,75 Millionen Euro",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/tsv-gruenwald-festigt-platz-zwei-mit-gegen-schwabing-94613783.html",
+      "detected_at": "2026-11-30T15:32:10+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/tsv-gruenwald-festigt-platz-zwei-mit-gegen-schwabing-94613783.html",
+      "link_text": "TSV Grünwald festigt Platz zwei mit 2:0 gegen Schwabing",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/pullacher-christkindlmarkt-20-buden-kaesspatzen-und-swinging-weihnacht-94613714.html",
+      "detected_at": "2026-11-30T15:32:10+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/pullacher-christkindlmarkt-20-buden-kaesspatzen-und-swinging-weihnacht-94613714.html",
+      "link_text": "Pullacher Christkindlmarkt: 20 Buden, Kässpatzen und Swinging Weihnacht",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-unterbiberg-wohnungen-lilienthalstrasse-bebauungsplan-li.3584829",
+      "detected_at": "2026-11-30T15:32:16+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-unterbiberg-wohnungen-lilienthalstrasse-bebauungsplan-li.3584829",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterfoehring-ukraine-staedtepartnerschaft-solidaritaet-gemeinderat-li.3587182",
+      "detected_at": "2026-11-30T15:32:16+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterfoehring-ukraine-staedtepartnerschaft-solidaritaet-gemeinderat-li.3587182",
       "link_text": "",
       "status": "unprocessed"
     }
