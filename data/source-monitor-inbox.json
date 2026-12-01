@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T15:32:16+00:00",
+  "updated_at": "2026-12-01T22:42:05+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -11603,6 +11603,176 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterfoehring-ukraine-staedtepartnerschaft-solidaritaet-gemeinderat-li.3587182",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8598",
+      "detected_at": "2026-12-01T22:41:38+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8598",
+      "link_text": "Hochbau - Kinderhaus St. Jakob - Vorstellung der Bau- und Planungskosten und mögliche Einsparpotentiale - Entscheidung über das weitere Vorgehen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75255&type=do",
+      "detected_at": "2026-12-01T22:41:38+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75255&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/myradl-122-raeder-in-gruenwald-aber-nur-19-ausleihen-taeglich-94617232.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/myradl-122-raeder-in-gruenwald-aber-nur-19-ausleihen-taeglich-94617232.html",
+      "link_text": "MyRadl: 122 Räder in Grünwald, aber nur 19 Ausleihen täglich",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/schlittschuhbahn-aschheim-eroeffnet-94615301.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/schlittschuhbahn-aschheim-eroeffnet-94615301.html",
+      "link_text": "Schlittschuhbahn Aschheim eröffnet",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/blaskapelle-hohenschaeftlarn-karten-schon-zwei-wochen-vorher-ausverkauft-94617292.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/blaskapelle-hohenschaeftlarn-karten-schon-zwei-wochen-vorher-ausverkauft-94617292.html",
+      "link_text": "Blaskapelle Hohenschäftlarn: Karten schon zwei Wochen vorher ausverkauft",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/jeder-wird-schaden-nehmen-17-jaehriger-droht-mit-gewalttat-am-gymnasium-ottobrunn-94617097.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/jeder-wird-schaden-nehmen-17-jaehriger-droht-mit-gewalttat-am-gymnasium-ottobrunn-94617097.html",
+      "link_text": "„Jeder wird Schaden nehmen“: 17-Jähriger droht mit Gewalttat am Gymnasium Ottobrunn",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/taufkirchen-zwei-buerger-mit-bezirksmedaille-oberbayern-ausgezeichnet-94615297.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/taufkirchen-zwei-buerger-mit-bezirksmedaille-oberbayern-ausgezeichnet-94615297.html",
+      "link_text": "Zwei Taufkirchner mit Bezirksmedaille ausgezeichnet",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/putzbrunn-kita-hat-hygienemaengel-gemeinde-zahlt-nur-die-haelfte-94615343.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/putzbrunn-kita-hat-hygienemaengel-gemeinde-zahlt-nur-die-haelfte-94615343.html",
+      "link_text": "Ärger über teure Nachbesserungen: Kita hat Hygienemängel – Gemeinde zahlt nur die Hälfte",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/gymnasium-neubiberg-als-forscherschule-2026-ausgezeichnet-lehrer-erklaert-erfolg-94615294.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/gymnasium-neubiberg-als-forscherschule-2026-ausgezeichnet-lehrer-erklaert-erfolg-94615294.html",
+      "link_text": "Gymnasium Neubiberg als „Forscherschule 2026“ ausgezeichnet: Lehrer erklärt Erfolg",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/tickets-sofort-weg-220-fans-feiern-die-bergretter-live-in-unterfoehring-94615313.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/tickets-sofort-weg-220-fans-feiern-die-bergretter-live-in-unterfoehring-94615313.html",
+      "link_text": "Tickets sofort weg: 220 Fans feiern die Bergretter live in Unterföhring",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/baierbrunn-ort28315/drohnenshow-begeistert-baierbrunn-zum-1250-geburtstag-94614731.html",
+      "detected_at": "2026-12-01T22:41:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/baierbrunn-ort28315/drohnenshow-begeistert-baierbrunn-zum-1250-geburtstag-94614731.html",
+      "link_text": "Drohnenshow begeistert Baierbrunn zum 1250. Geburtstag",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/schlittschuhbahn-aschheim-eroeffnet-94615301.html",
+      "detected_at": "2026-12-01T22:42:01+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/schlittschuhbahn-aschheim-eroeffnet-94615301.html",
+      "link_text": "Schlittschuhbahn Aschheim eröffnet",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/garching-mietspiegel-mieter-vermieter-li.3589280",
+      "detected_at": "2026-12-01T22:42:05+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/garching-mietspiegel-mieter-vermieter-li.3589280",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-kunstverein-jahresausstellung-kurt-hammer-rathaus-li.3588671",
+      "detected_at": "2026-12-01T22:42:05+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-kunstverein-jahresausstellung-kurt-hammer-rathaus-li.3588671",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/u5-verlaengerung-ottobrunn-taufkirchen-neubiberg-tu-muenchen-luft-und-raumfahrtcampus-li.3588990",
+      "detected_at": "2026-12-01T22:42:05+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/u5-verlaengerung-ottobrunn-taufkirchen-neubiberg-tu-muenchen-luft-und-raumfahrtcampus-li.3588990",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/landkreis-muenchen-sozialprojekte-vermittlung-sponsoren-li.3581437",
+      "detected_at": "2026-12-01T22:42:05+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/landkreis-muenchen-sozialprojekte-vermittlung-sponsoren-li.3581437",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/mobility-hub-muenchen-ost-aschheim-feldkirchen-ost-allianz-li.3583324",
+      "detected_at": "2026-12-01T22:42:05+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/mobility-hub-muenchen-ost-aschheim-feldkirchen-ost-allianz-li.3583324",
       "link_text": "",
       "status": "unprocessed"
     }
