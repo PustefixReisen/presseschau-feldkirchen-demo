@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T22:42:05+00:00",
+  "updated_at": "2026-12-03T03:53:13+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -11773,6 +11773,446 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/mobility-hub-muenchen-ost-aschheim-feldkirchen-ost-allianz-li.3583324",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/si0057.asp?__ksinr=1035",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/si0057.asp?__ksinr=1035",
+      "link_text": "10.12.2026",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76262&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76262&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8676",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8676",
+      "link_text": "-Bauantrag: Errichtung von zwei verbundenen Gebäuden für betreutes Wohnen, Hohenlindner Str. 17, 17 a (neue Hausnummern: 19 – 21) , Fl.Nr. 556, Gemarkung Feldkirchen.",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76243&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76243&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8629",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8629",
+      "link_text": "Jahresrechnung 2025, Feststellung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75595&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75595&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8658",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8658",
+      "link_text": "Antrag der SPD-Fraktion auf Teilnahme am Bundesprogramm \"Sanierung kommunaler Sportstätten\" (SKS II) - Sportplatz Feldkirchen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76106&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76106&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8669",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8669",
+      "link_text": "Bauleitplanung - Bebauungsplan Nr. 113   Gebiet „Südlich der Hohenlindner Straße bis zur Jahnstraße“- frühzeitige Beteiligung der Öffentlichkeit und der Träger öffentlicher Belange nach § 3 Abs. 2 und § 4 Abs. 2 Baugesetzbuch – Behandlung der Stellun",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76182&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76182&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8660",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8660",
+      "link_text": "Bauvoranfrage / Antrag auf Befreiung von den Festsetzungen des Bebauungsplanes Nr. 81, 1. Änderung – Errichtung eines Doppelhauses mit Garagen, Carport und Nebenanlagen, Fl.Nr. 668/16, Fasanweg 25, Gemarkung Feldkirchen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76118&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76118&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8664",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8664",
+      "link_text": "Antrag auf Vorbescheid, Errichtung eines Wohn- und Geschäftshauses mit Tiefgarage, Kirchenstr. 6, Zeppelinstr. 2 und 4, Fl.Nr. 55, Gemarkung Feldkirchen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76141&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76141&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8670",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8670",
+      "link_text": "Radverkehrskonzept - Bereitstellung von Planungskosten im Haushalt 2027",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76186&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76186&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8671",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8671",
+      "link_text": "Antrag der Fraktion Bündnis 90/Die Grünen zum Schutz des Griecherl-Gehölzes an der Münchner Straße",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76190&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76190&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8630",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8630",
+      "link_text": "Jahresrechnung 2025, Entlastung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75599&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75599&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8656",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8656",
+      "link_text": "Antrag auf isolierte Befreiung von den Festsetzungen des Bebauungsplanes Nr. 85 zur Errichtung einer Einfriedung mit integrierten Photovoltaik-Elementen, Flurstück-Nr. 353/4, Ottostraße 14, Gemarkung Feldkirchen.",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76006&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76006&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8657",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8657",
+      "link_text": "Übertragungszweckvereinbarung nach Art. 7 Abs. 2 KommZG für die Erstellung des Bebauungsplanes Nr. 32, 4. Änderng",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76039&type=do",
+      "detected_at": "2026-12-03T03:52:46+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76039&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:feldkirchen-aktuelle-meldungen:https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/check-dein-haus-kampagne",
+      "detected_at": "2026-12-03T03:52:49+00:00",
+      "source_id": "feldkirchen-aktuelle-meldungen",
+      "source_name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
+      "kind": "link_new",
+      "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/check-dein-haus-kampagne",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/fortschreibung-des-aktionsplans-fuer-die-belange-von-menschen-mit-behinderung-in-der-region-3/",
+      "detected_at": "2026-12-03T03:52:56+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/fortschreibung-des-aktionsplans-fuer-die-belange-von-menschen-mit-behinderung-in-der-region-3/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/humor-der-barrieren-ueberwindet/",
+      "detected_at": "2026-12-03T03:52:56+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/humor-der-barrieren-ueberwindet/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/drei-klassen-aus-dem-landkreis-muenchen-sind-mvv-sieger/",
+      "detected_at": "2026-12-03T03:52:56+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/drei-klassen-aus-dem-landkreis-muenchen-sind-mvv-sieger/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/amtsblatt-44-2026/",
+      "detected_at": "2026-12-03T03:52:56+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/amtsblatt-44-2026/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/passanten-jagen-taschendieb-durch-unterhaching-und-halten-ihn-fest-94619004.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/passanten-jagen-taschendieb-durch-unterhaching-und-halten-ihn-fest-94619004.html",
+      "link_text": "Taschendieb zieht Seniorin Geldbörse aus Tasche: Mutige Passanten verfolgen ihn und halten ihn fest",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/oberhachinger-christkindlmarkt-waechst-54-aussteller-auf-neuem-areal-94617303.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/oberhachinger-christkindlmarkt-waechst-54-aussteller-auf-neuem-areal-94617303.html",
+      "link_text": "Oberhachinger Christkindlmarkt wächst: 54 Aussteller auf neuem Areal",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/tsv-schleissheim-trifft-16-dreier-und-schlaegt-gruenwald-mit-10693-94619420.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/tsv-schleissheim-trifft-16-dreier-und-schlaegt-gruenwald-mit-10693-94619420.html",
+      "link_text": "TSV Schleißheim trifft 16 Dreier und schlägt Grünwald mit 106:93",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/81-jaehriger-biegt-ab-und-rammt-motorradfahrer-in-unterhaching-94618511.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/81-jaehriger-biegt-ab-und-rammt-motorradfahrer-in-unterhaching-94618511.html",
+      "link_text": "81-Jähriger biegt ab und fährt Motorradfahrer in Unterhaching um",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/50-jahre-lohhofer-adventssingen-hufnagl-waehlt-ein-lied-aus-dem-30-jaehrigen-krieg-94617255.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/50-jahre-lohhofer-adventssingen-hufnagl-waehlt-ein-lied-aus-dem-30-jaehrigen-krieg-94617255.html",
+      "link_text": "50 Jahre Lohhofer Adventssingen: Hufnagl wählt ein Lied aus dem 30-jährigen Krieg",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/proxima-fusion-will-demonstrationsreaktor-in-garching-bauen-94617252.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/proxima-fusion-will-demonstrationsreaktor-in-garching-bauen-94617252.html",
+      "link_text": "Proxima Fusion will Demonstrationsreaktor in Garching bauen – Bürgermeister wirbt für Ansiedlung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/brombeerstraeucher-als-abschreckung-hohenbrunn-prueft-dornenhecke-am-bahngleis-94617309.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/brombeerstraeucher-als-abschreckung-hohenbrunn-prueft-dornenhecke-am-bahngleis-94617309.html",
+      "link_text": "Brombeersträucher als Abschreckung: Hohenbrunn prüft Dornenhecke am Bahngleis",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/weihnachtsschmuck-tausch-in-haar-schlange-bildet-sich-schon-vor-dem-start-94617250.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/weihnachtsschmuck-tausch-in-haar-schlange-bildet-sich-schon-vor-dem-start-94617250.html",
+      "link_text": "Weihnachtsschmuck-Tausch in Haar: Schlange bildet sich schon vor dem Start",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/hallen-ruecken-nach-norden-landkreis-stimmt-bahn-betriebshof-neuperlach-sued-zu-94617238.html",
+      "detected_at": "2026-12-03T03:53:07+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/hallen-ruecken-nach-norden-landkreis-stimmt-bahn-betriebshof-neuperlach-sued-zu-94617238.html",
+      "link_text": "Hallen rücken nach Norden: Landkreis stimmt U-Bahn-Betriebshof Neuperlach-Süd zu",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-haar:https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/weihnachtsschmuck-tausch-in-haar-schlange-bildet-sich-schon-vor-dem-start-94617250.html",
+      "detected_at": "2026-12-03T03:53:12+00:00",
+      "source_id": "merkur-haar",
+      "source_name": "Münchner Merkur – Haar",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/weihnachtsschmuck-tausch-in-haar-schlange-bildet-sich-schon-vor-dem-start-94617250.html",
+      "link_text": "Weihnachtsschmuck-Tausch in Haar: Schlange bildet sich schon vor dem Start",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberschleissheim-pullach-bezahlbarer-wohnraum-landkreis-muenchen-quartier-mittenheim-li.3577491",
+      "detected_at": "2026-12-03T03:53:13+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberschleissheim-pullach-bezahlbarer-wohnraum-landkreis-muenchen-quartier-mittenheim-li.3577491",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/garching-autonomes-fahren-tum-forschungsfahrzeug-li.3589667",
+      "detected_at": "2026-12-03T03:53:13+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/garching-autonomes-fahren-tum-forschungsfahrzeug-li.3589667",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/haar-bei-muenchen-troedelgalerie-wertstoffhof-kreislaufwirtschaft-li.3586854",
+      "detected_at": "2026-12-03T03:53:13+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/haar-bei-muenchen-troedelgalerie-wertstoffhof-kreislaufwirtschaft-li.3586854",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-backbus-grundschule-li.3589085",
+      "detected_at": "2026-12-03T03:53:13+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-backbus-grundschule-li.3589085",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/weihnachten-cocktail-alkoholfrei-barschule-unterfoehring-muenchen-li.3583327",
+      "detected_at": "2026-12-03T03:53:13+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/weihnachten-cocktail-alkoholfrei-barschule-unterfoehring-muenchen-li.3583327",
       "link_text": "",
       "status": "unprocessed"
     }
