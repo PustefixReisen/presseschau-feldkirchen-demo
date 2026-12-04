@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T03:53:13+00:00",
+  "updated_at": "2026-12-04T05:16:06+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -12213,6 +12213,166 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/weihnachten-cocktail-alkoholfrei-barschule-unterfoehring-muenchen-li.3583327",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/backbus-bringt-gesunde-ernaehrung-in-die-grundschule/",
+      "detected_at": "2026-12-04T05:15:37+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/backbus-bringt-gesunde-ernaehrung-in-die-grundschule/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:bn-kreisgruppe-muenchen:https://www.bn-muenchen.de/entdecken-sie-unserer-aktuelle-muenchner-natur-umwelt/",
+      "detected_at": "2026-12-04T05:15:53+00:00",
+      "source_id": "bn-kreisgruppe-muenchen",
+      "source_name": "BUND Naturschutz – Kreisgruppe München",
+      "kind": "link_new",
+      "url": "https://www.bn-muenchen.de/entdecken-sie-unserer-aktuelle-muenchner-natur-umwelt/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:bn-kreisgruppe-muenchen:https://www.bn-muenchen.de/category/allgemein/",
+      "detected_at": "2026-12-04T05:15:53+00:00",
+      "source_id": "bn-kreisgruppe-muenchen",
+      "source_name": "BUND Naturschutz – Kreisgruppe München",
+      "kind": "link_new",
+      "url": "https://www.bn-muenchen.de/category/allgemein/",
+      "link_text": "Allgemein",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/stromkabel-durchgeschnitten-garchings-weihnachtsbaum-wieder-sabotiert-94621573.html",
+      "detected_at": "2026-12-04T05:15:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/stromkabel-durchgeschnitten-garchings-weihnachtsbaum-wieder-sabotiert-94621573.html",
+      "link_text": "Weihnachtsbaum sabotiert: „Asoziales Verhalten“ – Stromkabel wieder durchgeschnitten",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/oberhaching-pflegekraft-stiehlt-tausende-euro-und-wird-im-hotel-gefasst-94621025.html",
+      "detected_at": "2026-12-04T05:15:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/oberhaching-pflegekraft-stiehlt-tausende-euro-und-wird-im-hotel-gefasst-94621025.html",
+      "link_text": "Pflegekraft klaut Tausende Euro im Haus von Senioren-Ehepaar – und wird im Hotel gefasst",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/sobald-dieser-elende-krieg-vorbei-ist-ukrainerinnen-stellen-in-neubiberg-aus-94619271.html",
+      "detected_at": "2026-12-04T05:15:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/sobald-dieser-elende-krieg-vorbei-ist-ukrainerinnen-stellen-in-neubiberg-aus-94619271.html",
+      "link_text": "„Sobald dieser elende Krieg vorbei ist\": Ukrainerinnen stellen in Neubiberg aus",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/isarbruecke-bei-kloster-schaeftlarn-wird-saniert-buergermeister-rechnet-mit-vollsperrung-94619262.html",
+      "detected_at": "2026-12-04T05:15:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/isarbruecke-bei-kloster-schaeftlarn-wird-saniert-buergermeister-rechnet-mit-vollsperrung-94619262.html",
+      "link_text": "Isarbrücke bei Kloster Schäftlarn wird saniert – Bürgermeister rechnet mit Vollsperrung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/garchinger-minigolfanlage-schrumpft-nur-neun-statt-18-bahnen-geplant-94619256.html",
+      "detected_at": "2026-12-04T05:15:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/garchinger-minigolfanlage-schrumpft-nur-neun-statt-18-bahnen-geplant-94619256.html",
+      "link_text": "Garchinger Minigolfanlage schrumpft: Nur neun statt 18 Bahnen geplant",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/gruenwalder-eislaufplatz-eroeffnet-neue-technik-soll-stromverbrauch-senken-94619224.html",
+      "detected_at": "2026-12-04T05:15:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/gruenwalder-eislaufplatz-eroeffnet-neue-technik-soll-stromverbrauch-senken-94619224.html",
+      "link_text": "Grünwalder Eislaufplatz eröffnet: Neue Technik soll Stromverbrauch senken",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/busbahnhof-deisenhofen-eroeffnet-sauerlacher-strasse-nach-monaten-frei-94619216.html",
+      "detected_at": "2026-12-04T05:15:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/busbahnhof-deisenhofen-eroeffnet-sauerlacher-strasse-nach-monaten-frei-94619216.html",
+      "link_text": "Busbahnhof Deisenhofen eröffnet – Sauerlacher Straße nach 9 Monaten frei",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/kinder-protestieren-fuer-tsv-schleissheim-und-bekommen-20-000-euro-94618652.html",
+      "detected_at": "2026-12-04T05:15:59+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/kinder-protestieren-fuer-tsv-schleissheim-und-bekommen-20-000-euro-94618652.html",
+      "link_text": "Kinder protestieren für TSV Schleißheim – Verein bekommt 20.000 Euro",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/guenther-sigl-spider-murphy-gang-jubilaeumstour-interview-li.3569268",
+      "detected_at": "2026-12-04T05:16:06+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/guenther-sigl-spider-murphy-gang-jubilaeumstour-interview-li.3569268",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberhaching-diessen-jugendtrainer-missbrauch-anklage-wolfratshausen-anklage-li.3590537",
+      "detected_at": "2026-12-04T05:16:06+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberhaching-diessen-jugendtrainer-missbrauch-anklage-wolfratshausen-anklage-li.3590537",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/biodiversitaet-landkreis-muenchen-landratsamt-muenchen-umweltbildung-interview-li.3581298",
+      "detected_at": "2026-12-04T05:16:06+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/biodiversitaet-landkreis-muenchen-landratsamt-muenchen-umweltbildung-interview-li.3581298",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberhaching-pflegerin-diebstahl-ehepaar-festnahme-li.3590418",
+      "detected_at": "2026-12-04T05:16:06+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberhaching-pflegerin-diebstahl-ehepaar-festnahme-li.3590418",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/phoenix-bad-ottobrunn-saunawelt-umbau-verzoegerung-li.3589644",
+      "detected_at": "2026-12-04T05:16:06+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/phoenix-bad-ottobrunn-saunawelt-umbau-verzoegerung-li.3589644",
       "link_text": "",
       "status": "unprocessed"
     }
