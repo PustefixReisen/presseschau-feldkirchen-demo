@@ -5,7 +5,7 @@
       "name": "Gemeinde Feldkirchen – Nachrichten aus dem Bauamt",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:15:31+00:00",
+      "last_success_at": "2026-12-05T13:24:06+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "476bca575fdb51dea792074f90e8099ecdc0d01f90bf51b9fc4edfa13ba2097b",
@@ -26,7 +26,7 @@
       "name": "Gemeinde Feldkirchen – Neues Parkraumkonzept",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:15:35+00:00",
+      "last_success_at": "2026-12-05T13:24:09+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "c937f4d8dc8ca9f57d87b9d7ffe5da165cd7b6d6996b6bc2cb542f73039f1d1b",
@@ -448,7 +448,7 @@
           "content_type": "application/pdf",
           "bytes": 1472041,
           "sha256": "4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
-          "checked_at": "2026-12-04T05:15:35+00:00"
+          "checked_at": "2026-12-05T13:24:09+00:00"
         }
       },
       "error": null
@@ -457,10 +457,10 @@
       "name": "Landkreis München",
       "url": "https://www.landkreis-muenchen.de/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:15:37+00:00",
+      "last_success_at": "2026-12-05T13:24:11+00:00",
       "final_url": "https://www.landkreis-muenchen.de/",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "0639318fdd9088d0c2aaea58f3a128ab70f03f72056286b018a52c07ced7b744",
+      "page_sha256": "f76310091d9491e0e6aae70bf9219776b01330ac6d6c89f834bf7199421a7c68",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -535,6 +535,9 @@
         },
         "https://www.landkreis-muenchen.de/landkreis/": {
           "text": "Landkreis"
+        },
+        "https://www.landkreis-muenchen.de/landkreis/ehrenring-des-landkreises-muenchen/": {
+          "text": "Ehrenring des Landkreises München"
         },
         "https://www.landkreis-muenchen.de/landkreis/daten-und-fakten/": {
           "text": "Daten & Fakten"
@@ -730,14 +733,14 @@
       "name": "Autobahn GmbH – Südbayern",
       "url": "https://www.autobahn.de/die-autobahn/niederlassungen/suedbayern",
       "priority": "topic",
-      "last_attempt_at": "2026-12-04T05:15:37+00:00",
+      "last_attempt_at": "2026-12-05T13:24:11+00:00",
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     "adfc-muenchen": {
       "name": "ADFC München",
       "url": "https://muenchen.adfc.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-04T05:15:39+00:00",
+      "last_success_at": "2026-12-05T13:24:12+00:00",
       "final_url": "https://muenchen.adfc.de/",
       "content_type": "text/html; charset=utf-8",
       "page_sha256": "78db91f02722f579ef3e2bd0c8e54529e737e6c84aebc7f4e4b89f06a5fcc887",
@@ -827,10 +830,10 @@
       "name": "BUND Naturschutz – Kreisgruppe München",
       "url": "https://bn-muenchen.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-04T05:15:53+00:00",
+      "last_success_at": "2026-12-05T13:24:16+00:00",
       "final_url": "https://www.bn-muenchen.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "1a00754b92cefc4eefdd31c37276f49d1b9597035b684acbbee541dc0ebe672c",
+      "page_sha256": "1a653b0aac0e9518b83ed9022fb8953624d6b807c783a3e80fefd87387edd66f",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -947,11 +950,11 @@
       "name": "BI-AFK",
       "url": "https://www.bi-afk.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-04T05:15:56+00:00",
+      "last_success_at": "2026-12-05T13:24:18+00:00",
       "final_url": "https://bi-afk.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "08902db716ac8b2274d51c9c32aac0c136e78ad17d44a4574caa9f4f0749c641",
-      "page_changed": false,
+      "page_sha256": "6cb7144d8cc354517b44a618998abf905b827d16f3dc0978695be8e9e81489c1",
+      "page_changed": true,
       "first_seen": false,
       "links": {
         "https://bi-afk.de/": {
@@ -1039,7 +1042,7 @@
           "content_type": "application/pdf",
           "bytes": 149466,
           "sha256": "f0ce9eb0a26c6e4bafbce93352128b32ede6a1a841c241d07be53c69c0f4b695",
-          "checked_at": "2026-12-04T05:15:56+00:00"
+          "checked_at": "2026-12-05T13:24:18+00:00"
         }
       },
       "error": null
@@ -1048,10 +1051,10 @@
       "name": "RIS Feldkirchen – Dokumente mit Freigabe",
       "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:15:27+00:00",
+      "last_success_at": "2026-12-05T13:24:03+00:00",
       "final_url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "content_type": "text/html; Charset=utf-8",
-      "page_sha256": "9710dbccdf52a0a506c3f311c85c21cf61c91cbe66e4d6faaa3f9c72d7c36e3d",
+      "page_sha256": "6dd7984921fb940222e52c9c8bdc151954a1b910326d1668fa102d6ebeecc87e",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1153,15 +1156,132 @@
       "name": "Münchner Merkur – Landkreis München",
       "url": "https://www.merkur.de/lokales/muenchen-lk/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:15:59+00:00",
+      "last_success_at": "2026-12-05T13:24:20+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "0f141dcfaf8e1eea21d503a126b9f847eba3a76d994ff47a3f8bfd7bb7ecc7e4",
+      "page_sha256": "553fd7379e2b50f44736cfed011a78e5b947e128202bca03bb73f8729eb3219b",
       "page_changed": true,
       "first_seen": false,
       "links": {
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "Menü"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/": {
+          "text": "Aschheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/": {
+          "text": "Aying"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/baierbrunn-ort28315/": {
+          "text": "Baierbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/": {
+          "text": "Brunnthal"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/": {
+          "text": "Feldkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/": {
+          "text": "Garching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/": {
+          "text": "Grünwald"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/grasbrunn-ort377335/": {
+          "text": "Grasbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/": {
+          "text": "Haar"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/": {
+          "text": "Hohenbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/": {
+          "text": "Höhenkirchen-Siegertsbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/": {
+          "text": "Ismaning"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/": {
+          "text": "Kirchheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/": {
+          "text": "Neubiberg"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/": {
+          "text": "Oberhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/": {
+          "text": "Oberschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/": {
+          "text": "Ottobrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/": {
+          "text": "Putzbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/": {
+          "text": "Pullach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/": {
+          "text": "Sauerlach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/": {
+          "text": "Schäftlarn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/": {
+          "text": "Straßlach-Dingharting"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/": {
+          "text": "Taufkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/": {
+          "text": "Unterföhring"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/": {
+          "text": "Unterschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
+          "text": "Unterhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/kraehen-reissen-muellsaecke-auf-ottobrunn-diskutiert-vergraemung-94623482.html": {
+          "text": "Krähen reißen Müllsäcke auf: Ottobrunn diskutiert Vergrämung"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/joachim-gauck-nennt-zoegern-des-westens-bei-ukraine-hilfe-sowas-von-peinlich-94621106.html": {
+          "text": "Joachim Gauck nennt Zögern des Westens bei Ukraine-Hilfe „sowas von peinlich\""
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/200-gaeste-tanzen-fuer-das-kirchendach-regionalbischof-mittendrin-94623461.html": {
+          "text": "200 Gäste tanzen für das Kirchendach – Regionalbischof mittendrin"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/strasslach-dingharting-wasserpreis-soll-bald-deutlich-steigen-94623471.html": {
+          "text": "Straßlach-Dingharting: Wasserpreis soll bald deutlich steigen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/gymnasium-kirchheim-ausgelastet-fast-jeder-dritte-schueler-aus-kreis-ebersberg-94623468.html": {
+          "text": "Gymnasium Kirchheim ausgelastet: Fast jeder dritte Schüler aus Kreis Ebersberg"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/senior-uebergibt-goldmuenzen-im-fuenfstelligen-wert-nach-schockanruf-94623177.html": {
+          "text": "Senior übergibt Goldmünzen im fünfstelligen Wert nach Schockanruf"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/muenchner-merkur-sucht-die-babys-des-jahres-2026-aus-dem-landkreis-muenchen-94623083.html": {
+          "text": "Münchner Merkur sucht die Babys des Jahres 2026 aus dem Landkreis München"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/fc-bayern-baut-sportpark-unterhaching-um-stockschuetzen-muessen-ihre-halle-bis-2027-raeumen-94621160.html": {
+          "text": "FC Bayern baut Sportpark um – Stockschützen müssen ihre Halle bis 2027 räumen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/87-jaehrige-faehrt-nach-crash-rueckwaerts-in-hauswand-gasleitung-beschaedigt-94622449.html": {
+          "text": "87-Jährige fährt nach Autounfall rückwärts in Hauswand – Gitter bei Gasleitung beschädigt"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/jugendtreff-blubb-wird-30-frueher-drohte-der-abriss-darunter-lag-die-leichenhalle-94621211.html": {
+          "text": "Jugendtreff Blubb wird 30: Früher drohte der Abriss, darunter lag die Leichenhalle"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/25-stunden-am-steuer-lkw-fahrer-auf-der-a99-faehrt-das-zweieinhalbfache-der-erlaubten-zeit-94622253.html": {
+          "text": "Lkw-Fahrer auf der A99 erwischt – er war seit unvorstellbarer Zeit am Steuer"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/schueler-riskieren-unfaelle-gruenwalder-kreuzung-bleibt-gefaehrlich-94621155.html": {
+          "text": "Unfallrisiko für Schüler hoch? Grünwalder Kreuzung in der Diskussion"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/boellerverbot-tram-fernwaerme-haarer-nutzen-neues-format-fuer-fragen-94620753.html": {
+          "text": "Böllerverbot, Tram & Fernwärme: Haarer nutzen neues Format für Fragen"
         },
         "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/stromkabel-durchgeschnitten-garchings-weihnachtsbaum-wieder-sabotiert-94621573.html": {
           "text": "Weihnachtsbaum sabotiert: „Asoziales Verhalten“ – Stromkabel wieder durchgeschnitten"
@@ -1180,45 +1300,6 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/gruenwalder-eislaufplatz-eroeffnet-neue-technik-soll-stromverbrauch-senken-94619224.html": {
           "text": "Grünwalder Eislaufplatz eröffnet: Neue Technik soll Stromverbrauch senken"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/busbahnhof-deisenhofen-eroeffnet-sauerlacher-strasse-nach-monaten-frei-94619216.html": {
-          "text": "Busbahnhof Deisenhofen eröffnet – Sauerlacher Straße nach 9 Monaten frei"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/kinder-protestieren-fuer-tsv-schleissheim-und-bekommen-20-000-euro-94618652.html": {
-          "text": "Kinder protestieren für TSV Schleißheim – Verein bekommt 20.000 Euro"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/passanten-jagen-taschendieb-durch-unterhaching-und-halten-ihn-fest-94619004.html": {
-          "text": "Taschendieb zieht Seniorin Geldbörse aus Tasche: Mutige Passanten verfolgen ihn und halten ihn fest"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/tsv-schleissheim-trifft-16-dreier-und-schlaegt-gruenwald-mit-10693-94619420.html": {
-          "text": "TSV Schleißheim trifft 16 Dreier und schlägt Grünwald mit 106:93"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/oberhachinger-christkindlmarkt-waechst-54-aussteller-auf-neuem-areal-94617303.html": {
-          "text": "Oberhachinger Christkindlmarkt wächst: 54 Aussteller auf neuem Areal"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/81-jaehriger-biegt-ab-und-rammt-motorradfahrer-in-unterhaching-94618511.html": {
-          "text": "81-Jähriger biegt ab und fährt Motorradfahrer in Unterhaching um"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/jeder-wird-schaden-nehmen-17-jaehriger-droht-mit-gewalttat-am-gymnasium-ottobrunn-94617097.html": {
-          "text": "„Jeder wird Schaden nehmen“: 17-Jähriger droht mit Gewalttat am Gymnasium Ottobrunn"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/50-jahre-lohhofer-adventssingen-hufnagl-waehlt-ein-lied-aus-dem-30-jaehrigen-krieg-94617255.html": {
-          "text": "50 Jahre Lohhofer Adventssingen: Hufnagl wählt ein Lied aus dem 30-jährigen Krieg"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/proxima-fusion-will-demonstrationsreaktor-in-garching-bauen-94617252.html": {
-          "text": "Proxima Fusion will Demonstrationsreaktor in Garching bauen – Bürgermeister wirbt für Ansiedlung"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/tickets-sofort-weg-220-fans-feiern-die-bergretter-live-in-unterfoehring-94615313.html": {
-          "text": "Tickets sofort weg: 220 Fans feiern die Bergretter aus BR-Dokuserie live in Unterföhring"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/brombeerstraeucher-als-abschreckung-hohenbrunn-prueft-dornenhecke-am-bahngleis-94617309.html": {
-          "text": "Brombeersträucher als Abschreckung: Hohenbrunn prüft Dornenhecke am Bahngleis"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/weihnachtsschmuck-tausch-in-haar-schlange-bildet-sich-schon-vor-dem-start-94617250.html": {
-          "text": "Weihnachtsschmuck-Tausch in Haar: Schlange bildet sich schon vor dem Start"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/hallen-ruecken-nach-norden-landkreis-stimmt-bahn-betriebshof-neuperlach-sued-zu-94617238.html": {
-          "text": "Hallen rücken nach Norden: Landkreis stimmt U-Bahn-Betriebshof Neuperlach-Süd zu"
         }
       },
       "documents": {},
@@ -1228,10 +1309,10 @@
       "name": "Münchner Merkur – Feldkirchen",
       "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:16:01+00:00",
+      "last_success_at": "2026-12-05T13:24:22+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "2d067168a5eb095bed794651c0bcef564a1651188f12d3fa978ca0023ff9ba7c",
+      "page_sha256": "d39621fbb08cad71c7ba0852ddabcdd7caf743035352c39b19a00213f8958d1d",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1240,6 +1321,81 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "München Landkreis"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/": {
+          "text": "Aschheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/": {
+          "text": "Aying"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/baierbrunn-ort28315/": {
+          "text": "Baierbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/": {
+          "text": "Brunnthal"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/": {
+          "text": "Garching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/": {
+          "text": "Grünwald"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/grasbrunn-ort377335/": {
+          "text": "Grasbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/": {
+          "text": "Haar"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/": {
+          "text": "Hohenbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/": {
+          "text": "Höhenkirchen-Siegertsbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/": {
+          "text": "Ismaning"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/": {
+          "text": "Kirchheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/": {
+          "text": "Neubiberg"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/": {
+          "text": "Oberhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/": {
+          "text": "Oberschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/": {
+          "text": "Ottobrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/": {
+          "text": "Putzbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/": {
+          "text": "Pullach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/": {
+          "text": "Sauerlach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/": {
+          "text": "Schäftlarn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/": {
+          "text": "Straßlach-Dingharting"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/": {
+          "text": "Taufkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/": {
+          "text": "Unterföhring"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/": {
+          "text": "Unterschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
+          "text": "Unterhaching"
         },
         "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/abfahrverbot-von-autobahn-auch-im-landkreis-muenchen-vorstoss-in-feldkirchen-scheitert-94598664.html": {
           "text": "Abfahrverbot von Autobahn auch im Landkreis München? Vorstoß in Feldkirchen scheitert"
@@ -1300,10 +1456,10 @@
       "name": "Münchner Merkur – Aschheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:16:02+00:00",
+      "last_success_at": "2026-12-05T13:24:23+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "b296ddf14a59ce6fa7a90ebca29ade30c547579d46fcc8f01f77b24a34742328",
+      "page_sha256": "02ab64c2fc867c6ce24a36277ff696ceec046b7db36d30a0f3edf1a5ec37da06",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1312,6 +1468,87 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "München Landkreis"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/": {
+          "text": "Aying"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/baierbrunn-ort28315/": {
+          "text": "Baierbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/": {
+          "text": "Brunnthal"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/": {
+          "text": "Feldkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/": {
+          "text": "Garching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/": {
+          "text": "Grünwald"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/grasbrunn-ort377335/": {
+          "text": "Grasbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/": {
+          "text": "Haar"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/": {
+          "text": "Hohenbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/": {
+          "text": "Höhenkirchen-Siegertsbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/": {
+          "text": "Ismaning"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/": {
+          "text": "Kirchheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/": {
+          "text": "Neubiberg"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/": {
+          "text": "Oberhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/": {
+          "text": "Oberschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/": {
+          "text": "Ottobrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/": {
+          "text": "Putzbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/": {
+          "text": "Pullach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/": {
+          "text": "Sauerlach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/": {
+          "text": "Schäftlarn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/": {
+          "text": "Straßlach-Dingharting"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/": {
+          "text": "Taufkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/": {
+          "text": "Unterföhring"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/": {
+          "text": "Unterschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
+          "text": "Unterhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/jugendtreff-blubb-wird-30-frueher-drohte-der-abriss-darunter-lag-die-leichenhalle-94621211.html": {
+          "text": "Jugendtreff Blubb wird 30: Früher drohte der Abriss, darunter lag die Leichenhalle"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/joachim-gauck-nennt-zoegern-des-westens-bei-ukraine-hilfe-sowas-von-peinlich-94621106.html": {
+          "text": "Joachim Gauck nennt Zögern des Westens bei Ukraine-Hilfe „sowas von peinlich\""
         },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/schlittschuhbahn-aschheim-eroeffnet-94615301.html": {
           "text": "Schlittschuhbahn Aschheim eröffnet"
@@ -1357,12 +1594,6 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/600-menschen-verabschieden-sich-von-aschheims-ex-buergermeister-glashauser-94533816.html": {
           "text": "Hunderte nehmen Abschied von Aschheims ehemaligem Bürgermeister"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/ford-kommt-auf-a99-von-fahrbahn-ab-und-faehrt-gegen-daempfer-94533219.html": {
-          "text": "Ford kommt auf A99 von Fahrbahn ab und fährt gegen Dämpfer"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/neue-pv-anlage-bei-aschheim-buerger-koennen-bis-zu-25-000-euro-einlegen-94526014.html": {
-          "text": "Neue PV-Anlage bei Aschheim: Bürger können bis zu 25.000 Euro einlegen"
         }
       },
       "documents": {},
@@ -1372,10 +1603,10 @@
       "name": "Münchner Merkur – Kirchheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:16:04+00:00",
+      "last_success_at": "2026-12-05T13:24:24+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "3b6ea6e7b08d573c72959e5d4a32d2c11371a1b42fb063914af4c4d711f9b337",
+      "page_sha256": "ebc385acfbac56dcae5b1ea6a2bf57cf85bcfaebfed1c3d4c956abbef126dcd7",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1384,6 +1615,84 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "München Landkreis"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/": {
+          "text": "Aschheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/": {
+          "text": "Aying"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/baierbrunn-ort28315/": {
+          "text": "Baierbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/": {
+          "text": "Brunnthal"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/": {
+          "text": "Feldkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/": {
+          "text": "Garching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/": {
+          "text": "Grünwald"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/grasbrunn-ort377335/": {
+          "text": "Grasbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/": {
+          "text": "Haar"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/": {
+          "text": "Hohenbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/": {
+          "text": "Höhenkirchen-Siegertsbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/": {
+          "text": "Ismaning"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/": {
+          "text": "Neubiberg"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/": {
+          "text": "Oberhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/": {
+          "text": "Oberschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/": {
+          "text": "Ottobrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/": {
+          "text": "Putzbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/": {
+          "text": "Pullach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/": {
+          "text": "Sauerlach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/": {
+          "text": "Schäftlarn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/": {
+          "text": "Straßlach-Dingharting"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/": {
+          "text": "Taufkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/": {
+          "text": "Unterföhring"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/": {
+          "text": "Unterschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
+          "text": "Unterhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/gymnasium-kirchheim-ausgelastet-fast-jeder-dritte-schueler-aus-kreis-ebersberg-94623468.html": {
+          "text": "Gymnasium Kirchheim ausgelastet: Fast jeder dritte Schüler aus Kreis Ebersberg"
         },
         "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-fehlen-14-millionen-euro-buergermeister-kuendigt-steuererhoehung-an-94611233.html": {
           "text": "Kirchheim fehlen 14 Millionen Euro – Bürgermeister kündigt Steuererhöhung an"
@@ -1432,9 +1741,6 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/schuesse-und-knallgeraeusche-polizei-uebt-im-alten-gymnasium-kirchheim-94546577.html": {
           "text": "Schüsse und Knallgeräusche: Polizei übt im alten Gymnasium Kirchheim"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/auffahrunfall-auf-der-a99-mit-drei-autos-30-000-euro-schaden-94533201.html": {
-          "text": "Auffahrunfall auf der A99 mit drei Autos – 30.000 Euro Schaden"
         }
       },
       "documents": {},
@@ -1444,10 +1750,10 @@
       "name": "Münchner Merkur – Haar",
       "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:16:05+00:00",
+      "last_success_at": "2026-12-05T13:24:25+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "69be14d5bb9175dc2968568a07aed534237a2225c6c6738c9d944c2139be86ca",
+      "page_sha256": "3a4605cb2b718475730307e2b1b76094a89aaf782cda28b305c965acff708288",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1456,6 +1762,84 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "München Landkreis"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/": {
+          "text": "Aschheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/": {
+          "text": "Aying"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/baierbrunn-ort28315/": {
+          "text": "Baierbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/": {
+          "text": "Brunnthal"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/": {
+          "text": "Feldkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/": {
+          "text": "Garching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/": {
+          "text": "Grünwald"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/grasbrunn-ort377335/": {
+          "text": "Grasbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/": {
+          "text": "Hohenbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/": {
+          "text": "Höhenkirchen-Siegertsbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/": {
+          "text": "Ismaning"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/": {
+          "text": "Kirchheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/": {
+          "text": "Neubiberg"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/": {
+          "text": "Oberhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/": {
+          "text": "Oberschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/": {
+          "text": "Ottobrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/": {
+          "text": "Putzbrunn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/": {
+          "text": "Pullach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/": {
+          "text": "Sauerlach"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/": {
+          "text": "Schäftlarn"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/": {
+          "text": "Straßlach-Dingharting"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/": {
+          "text": "Taufkirchen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/": {
+          "text": "Unterföhring"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/": {
+          "text": "Unterschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
+          "text": "Unterhaching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/boellerverbot-tram-fernwaerme-haarer-nutzen-neues-format-fuer-fragen-94620753.html": {
+          "text": "Böllerverbot, Tram & Fernwärme: Haarer nutzen neues Format für Fragen"
         },
         "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/weihnachtsschmuck-tausch-in-haar-schlange-bildet-sich-schon-vor-dem-start-94617250.html": {
           "text": "Weihnachtsschmuck-Tausch in Haar: Schlange bildet sich schon vor dem Start"
@@ -1504,9 +1888,6 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/hochbegabtes-kind-mit-jahren-diskutierte-ueber-sockenfarben-94570124.html": {
           "text": "Hochbegabtes Kind: Mit 1,5 Jahren diskutierte sie über Sockenfarben"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/haar-baut-photovoltaikanlage-aufs-dach-des-wertstoffhofs-ohne-speicher-94575942.html": {
-          "text": "Haar baut Photovoltaikanlage aufs Dach des Wertstoffhofs – ohne Speicher"
         }
       },
       "documents": {},
@@ -1516,7 +1897,7 @@
       "name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
       "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:15:29+00:00",
+      "last_success_at": "2026-12-05T13:24:05+00:00",
       "final_url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "268526d15686752c37b4cd949d1b6053a9f73d0439b21eed2ec440b83f070526",
@@ -1606,11 +1987,11 @@
       "name": "BENG eG – Bürgerenergie und Energieprojekte",
       "url": "https://www.beng-eg.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-04T05:15:57+00:00",
+      "last_success_at": "2026-12-05T13:24:19+00:00",
       "final_url": "https://www.beng-eg.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "db3d571f25a82dc7ae7bd41affa4db4e5157e10111f8ae6bba095413b34d0d16",
-      "page_changed": false,
+      "page_sha256": "b3f2670a20a8c870eb34701db02be0b3c58f02b9d978ee9b7a97383d9bfa93e7",
+      "page_changed": true,
       "first_seen": false,
       "links": {
         "https://www.beng-eg.de/projekt-uebersicht/": {
@@ -1627,13 +2008,37 @@
       "name": "Süddeutsche Zeitung – Landkreis München",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-04T05:16:06+00:00",
+      "last_success_at": "2026-12-05T13:24:26+00:00",
       "final_url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "a80f02af0e111afb7eea8e25a391cb6cc641e88fed0b13a2654543b97232deeb",
+      "page_sha256": "bb0d1464e22546732f761c8eedb49a9152723955e676b07130e39fba0cf7657c",
       "page_changed": true,
       "first_seen": false,
       "links": {
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/sviatoslav-shved-unterhaching-ukraine-turnen-kiew-li.3585639": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/sz-gute-werke-unser-taeglich-brot-hachinger-tal-oberhaching-kinderarmut-li.3577578": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/spvgg-unterhaching-manfred-schwabl-fc-bayern-muenchen-unterhaching-mitgliederversammlung-li.3590365": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/hohenbrunn-a99-lkw-kontrolle-lenk-und-ruhezeiten-polizei-li.3590859": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/chanukka-juedisches-leben-muenchen-interview-2026-li.3590563": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-sek-messerdrohung-schule-psychiatrie-li.3590899": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ismaning-nikolaus-fachkraeftemangel-kolpingsfamilie-kolumne-li.3585166": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/baustellen-region-muenchen-s-bahn-bundesstrasse-2027-li.3581302": {
+          "text": ""
+        },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/guenther-sigl-spider-murphy-gang-jubilaeumstour-interview-li.3569268": {
           "text": ""
         },
@@ -1759,35 +2164,11 @@
         },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/memento-odesa-stefan-studnitzky-philharmonie-odesa-fuerstenfeldbruck-pullach-li.3584698": {
           "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-containerdorf-gefluechtete-ukraine-li.3583167": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/garching-grundschulen-ersatzbau-neubau-li.3583657": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unfall-polizei-hoehenkirchen-siegertsbrunn-toedlich-li.3584417": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/amici-artium-kabarett-ottobrunn-markus-kapp-wolf-ferrari-haus-jubilaeum-li.3579276": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/markus-soeder-tu-muenchen-luft-und-raumfahrtcampus-taufkirchen-ottobrunn-landkreis-muenchen-kolumne-li.3582019": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unfall-ottobrunn-motorradfahrer-leichtkraftrad-kleintransporter-li.3583603": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/neuried-solar-carport-photovoltaik-buergerenergie-landkreis-muenchen-li.3581468": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gruenwald-buergerversammlung-buergerbeteiligung-debattenkultur-fdp-li.3582320": {
-          "text": ""
         }
       },
       "documents": {},
       "error": null
     }
   },
-  "last_run_at": "2026-12-04T05:16:06+00:00"
+  "last_run_at": "2026-12-05T13:24:26+00:00"
 }
