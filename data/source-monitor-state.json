@@ -5,7 +5,7 @@
       "name": "Gemeinde Feldkirchen – Nachrichten aus dem Bauamt",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:06+00:00",
+      "last_success_at": "2026-12-06T13:34:25+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "476bca575fdb51dea792074f90e8099ecdc0d01f90bf51b9fc4edfa13ba2097b",
@@ -26,7 +26,7 @@
       "name": "Gemeinde Feldkirchen – Neues Parkraumkonzept",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:09+00:00",
+      "last_success_at": "2026-12-06T13:34:28+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "c937f4d8dc8ca9f57d87b9d7ffe5da165cd7b6d6996b6bc2cb542f73039f1d1b",
@@ -448,7 +448,7 @@
           "content_type": "application/pdf",
           "bytes": 1472041,
           "sha256": "4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
-          "checked_at": "2026-12-05T13:24:09+00:00"
+          "checked_at": "2026-12-06T13:34:28+00:00"
         }
       },
       "error": null
@@ -457,11 +457,11 @@
       "name": "Landkreis München",
       "url": "https://www.landkreis-muenchen.de/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:11+00:00",
+      "last_success_at": "2026-12-06T13:34:29+00:00",
       "final_url": "https://www.landkreis-muenchen.de/",
       "content_type": "text/html; charset=utf-8",
       "page_sha256": "f76310091d9491e0e6aae70bf9219776b01330ac6d6c89f834bf7199421a7c68",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://www.landkreis-muenchen.de/": {
@@ -733,14 +733,14 @@
       "name": "Autobahn GmbH – Südbayern",
       "url": "https://www.autobahn.de/die-autobahn/niederlassungen/suedbayern",
       "priority": "topic",
-      "last_attempt_at": "2026-12-05T13:24:11+00:00",
+      "last_attempt_at": "2026-12-06T13:34:30+00:00",
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     "adfc-muenchen": {
       "name": "ADFC München",
       "url": "https://muenchen.adfc.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-05T13:24:12+00:00",
+      "last_success_at": "2026-12-06T13:34:31+00:00",
       "final_url": "https://muenchen.adfc.de/",
       "content_type": "text/html; charset=utf-8",
       "page_sha256": "78db91f02722f579ef3e2bd0c8e54529e737e6c84aebc7f4e4b89f06a5fcc887",
@@ -944,17 +944,18 @@
         }
       },
       "documents": {},
-      "error": null
+      "error": "URLError: <urlopen error timed out>",
+      "last_attempt_at": "2026-12-06T13:35:06+00:00"
     },
     "bi-afk": {
       "name": "BI-AFK",
       "url": "https://www.bi-afk.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-05T13:24:18+00:00",
+      "last_success_at": "2026-12-06T13:35:08+00:00",
       "final_url": "https://bi-afk.de/",
       "content_type": "text/html; charset=UTF-8",
       "page_sha256": "6cb7144d8cc354517b44a618998abf905b827d16f3dc0978695be8e9e81489c1",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://bi-afk.de/": {
@@ -1042,7 +1043,7 @@
           "content_type": "application/pdf",
           "bytes": 149466,
           "sha256": "f0ce9eb0a26c6e4bafbce93352128b32ede6a1a841c241d07be53c69c0f4b695",
-          "checked_at": "2026-12-05T13:24:18+00:00"
+          "checked_at": "2026-12-06T13:35:08+00:00"
         }
       },
       "error": null
@@ -1051,10 +1052,10 @@
       "name": "RIS Feldkirchen – Dokumente mit Freigabe",
       "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:03+00:00",
+      "last_success_at": "2026-12-06T13:34:22+00:00",
       "final_url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "content_type": "text/html; Charset=utf-8",
-      "page_sha256": "6dd7984921fb940222e52c9c8bdc151954a1b910326d1668fa102d6ebeecc87e",
+      "page_sha256": "2789483c584c37bed3b406308917f832432e7f864ee9c4e271d9c76cbb41d05b",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1156,10 +1157,10 @@
       "name": "Münchner Merkur – Landkreis München",
       "url": "https://www.merkur.de/lokales/muenchen-lk/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:20+00:00",
+      "last_success_at": "2026-12-06T13:35:12+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "553fd7379e2b50f44736cfed011a78e5b947e128202bca03bb73f8729eb3219b",
+      "page_sha256": "60c7020d127230143ce2fae8652bcd3d68cdefc6286385db6738109bdd645f05",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1244,11 +1245,14 @@
         "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
           "text": "Unterhaching"
         },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/ayinger-brauereichef-steht-auf-der-buehne-das-publikum-wollte-es-so-94623490.html": {
+          "text": "Ayinger Brauereichef steht auf der Bühne – das Publikum hat für ihn gestimmt"
+        },
         "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/kraehen-reissen-muellsaecke-auf-ottobrunn-diskutiert-vergraemung-94623482.html": {
           "text": "Krähen reißen Müllsäcke auf: Ottobrunn diskutiert Vergrämung"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/joachim-gauck-nennt-zoegern-des-westens-bei-ukraine-hilfe-sowas-von-peinlich-94621106.html": {
-          "text": "Joachim Gauck nennt Zögern des Westens bei Ukraine-Hilfe „sowas von peinlich\""
+        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/oberhachinger-christkindlmarkt-waechst-neue-staende-auf-dem-klarer-hof-94624997.html": {
+          "text": "Oberhachinger Christkindlmarkt wächst: Neue Stände auf dem Klarer Hof"
         },
         "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/200-gaeste-tanzen-fuer-das-kirchendach-regionalbischof-mittendrin-94623461.html": {
           "text": "200 Gäste tanzen für das Kirchendach – Regionalbischof mittendrin"
@@ -1283,6 +1287,9 @@
         "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/boellerverbot-tram-fernwaerme-haarer-nutzen-neues-format-fuer-fragen-94620753.html": {
           "text": "Böllerverbot, Tram & Fernwärme: Haarer nutzen neues Format für Fragen"
         },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/joachim-gauck-nennt-zoegern-des-westens-bei-ukraine-hilfe-sowas-von-peinlich-94621106.html": {
+          "text": "Joachim Gauck nennt Zögern des Westens bei Ukraine-Hilfe „sowas von peinlich\""
+        },
         "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/stromkabel-durchgeschnitten-garchings-weihnachtsbaum-wieder-sabotiert-94621573.html": {
           "text": "Weihnachtsbaum sabotiert: „Asoziales Verhalten“ – Stromkabel wieder durchgeschnitten"
         },
@@ -1294,12 +1301,6 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/isarbruecke-bei-kloster-schaeftlarn-wird-saniert-buergermeister-rechnet-mit-vollsperrung-94619262.html": {
           "text": "Isarbrücke bei Kloster Schäftlarn wird saniert – Bürgermeister rechnet mit Vollsperrung"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/garchinger-minigolfanlage-schrumpft-nur-neun-statt-18-bahnen-geplant-94619256.html": {
-          "text": "Garchinger Minigolfanlage schrumpft: Nur neun statt 18 Bahnen geplant"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/gruenwalder-eislaufplatz-eroeffnet-neue-technik-soll-stromverbrauch-senken-94619224.html": {
-          "text": "Grünwalder Eislaufplatz eröffnet: Neue Technik soll Stromverbrauch senken"
         }
       },
       "documents": {},
@@ -1309,10 +1310,10 @@
       "name": "Münchner Merkur – Feldkirchen",
       "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:22+00:00",
+      "last_success_at": "2026-12-06T13:35:13+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "d39621fbb08cad71c7ba0852ddabcdd7caf743035352c39b19a00213f8958d1d",
+      "page_sha256": "9dde2001bbb2e54850f948fac7ae315569252bc1cae95f27194278ac2d8a0448",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1456,10 +1457,10 @@
       "name": "Münchner Merkur – Aschheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:23+00:00",
+      "last_success_at": "2026-12-06T13:35:14+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "02ab64c2fc867c6ce24a36277ff696ceec046b7db36d30a0f3edf1a5ec37da06",
+      "page_sha256": "6da526a1836e9e1a2a514b82f77250ca8d069eef8a1aba97429c4d34975064fa",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1603,10 +1604,10 @@
       "name": "Münchner Merkur – Kirchheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:24+00:00",
+      "last_success_at": "2026-12-06T13:35:15+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "ebc385acfbac56dcae5b1ea6a2bf57cf85bcfaebfed1c3d4c956abbef126dcd7",
+      "page_sha256": "a1933bb078688efcfa12cc34252951c09c58610506242681c9e0585464a3e8cb",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1750,10 +1751,10 @@
       "name": "Münchner Merkur – Haar",
       "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:25+00:00",
+      "last_success_at": "2026-12-06T13:35:16+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "3a4605cb2b718475730307e2b1b76094a89aaf782cda28b305c965acff708288",
+      "page_sha256": "7da052bf47d3c6667fb1f5682c76a8fa56282dfa7ccf2f77a93a45e1235fac13",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1897,7 +1898,7 @@
       "name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
       "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:05+00:00",
+      "last_success_at": "2026-12-06T13:34:24+00:00",
       "final_url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "268526d15686752c37b4cd949d1b6053a9f73d0439b21eed2ec440b83f070526",
@@ -1987,11 +1988,11 @@
       "name": "BENG eG – Bürgerenergie und Energieprojekte",
       "url": "https://www.beng-eg.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-05T13:24:19+00:00",
+      "last_success_at": "2026-12-06T13:35:11+00:00",
       "final_url": "https://www.beng-eg.de/",
       "content_type": "text/html; charset=UTF-8",
       "page_sha256": "b3f2670a20a8c870eb34701db02be0b3c58f02b9d978ee9b7a97383d9bfa93e7",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://www.beng-eg.de/projekt-uebersicht/": {
@@ -2008,13 +2009,22 @@
       "name": "Süddeutsche Zeitung – Landkreis München",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-05T13:24:26+00:00",
+      "last_success_at": "2026-12-06T13:35:17+00:00",
       "final_url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "bb0d1464e22546732f761c8eedb49a9152723955e676b07130e39fba0cf7657c",
+      "page_sha256": "4cc4affd4afab7a3fe77d27ee485273242972b8258071629c8d66c7294e12534",
       "page_changed": true,
       "first_seen": false,
       "links": {
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-klavierfestival-severin-von-eckardstein-katinka-von-richter-ottobrunner-konzerte-li.3589784": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/hohltaube-landkreis-muenchen-lbv-heideflaechenverein-naturschutz-li.3587379": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/trostcafe-ottobrunn-hospizkreis-trauer-sz-gute-werke-li.3589597": {
+          "text": ""
+        },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/sviatoslav-shved-unterhaching-ukraine-turnen-kiew-li.3585639": {
           "text": ""
         },
@@ -2155,20 +2165,11 @@
         },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-hospizverein-30-jahre-li.3581459": {
           "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-unterhaching-buergermeister-florian-schardt-korbinian-rausch-interview-li.3566533": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/kirchheim-massenschlaegerei-tankstelle-polizei-bauarbeiter-li.3584823": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/memento-odesa-stefan-studnitzky-philharmonie-odesa-fuerstenfeldbruck-pullach-li.3584698": {
-          "text": ""
         }
       },
       "documents": {},
       "error": null
     }
   },
-  "last_run_at": "2026-12-05T13:24:26+00:00"
+  "last_run_at": "2026-12-06T13:35:17+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T13:24:26+00:00",
+  "updated_at": "2026-12-06T13:35:17+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -13893,6 +13893,56 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/baustellen-region-muenchen-s-bahn-bundesstrasse-2027-li.3581302",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/ayinger-brauereichef-steht-auf-der-buehne-das-publikum-wollte-es-so-94623490.html",
+      "detected_at": "2026-12-06T13:35:12+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/ayinger-brauereichef-steht-auf-der-buehne-das-publikum-wollte-es-so-94623490.html",
+      "link_text": "Ayinger Brauereichef steht auf der Bühne – das Publikum hat für ihn gestimmt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/oberhachinger-christkindlmarkt-waechst-neue-staende-auf-dem-klarer-hof-94624997.html",
+      "detected_at": "2026-12-06T13:35:12+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/oberhachinger-christkindlmarkt-waechst-neue-staende-auf-dem-klarer-hof-94624997.html",
+      "link_text": "Oberhachinger Christkindlmarkt wächst: Neue Stände auf dem Klarer Hof",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-klavierfestival-severin-von-eckardstein-katinka-von-richter-ottobrunner-konzerte-li.3589784",
+      "detected_at": "2026-12-06T13:35:17+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-klavierfestival-severin-von-eckardstein-katinka-von-richter-ottobrunner-konzerte-li.3589784",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/hohltaube-landkreis-muenchen-lbv-heideflaechenverein-naturschutz-li.3587379",
+      "detected_at": "2026-12-06T13:35:17+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/hohltaube-landkreis-muenchen-lbv-heideflaechenverein-naturschutz-li.3587379",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/trostcafe-ottobrunn-hospizkreis-trauer-sz-gute-werke-li.3589597",
+      "detected_at": "2026-12-06T13:35:17+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/trostcafe-ottobrunn-hospizkreis-trauer-sz-gute-werke-li.3589597",
       "link_text": "",
       "status": "unprocessed"
     }
