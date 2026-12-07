@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T13:35:17+00:00",
+  "updated_at": "2026-12-07T15:28:52+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -13943,6 +13943,236 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/trostcafe-ottobrunn-hospizkreis-trauer-sz-gute-werke-li.3589597",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/anpassungen-im-oepnv-zum-jahresfahrplan-2027/",
+      "detected_at": "2026-12-07T15:28:35+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/anpassungen-im-oepnv-zum-jahresfahrplan-2027/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/b-471-in-hohenbrunn-ab-15-januar-halbseitig-gesperrt/",
+      "detected_at": "2026-12-07T15:28:35+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/b-471-in-hohenbrunn-ab-15-januar-halbseitig-gesperrt/",
+      "link_text": "B 471 in Hohenbrunn ab 15. Januar halbseitig gesperrt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/gehoelzpflegearbeiten-an-der-b-11-zwischen-wolfratshausen-und-dorfen-sowie-an-der-st-2071-am-schaeftlarner-berg/",
+      "detected_at": "2026-12-07T15:28:35+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/gehoelzpflegearbeiten-an-der-b-11-zwischen-wolfratshausen-und-dorfen-sowie-an-der-st-2071-am-schaeftlarner-berg/",
+      "link_text": "Gehölzpflegearbeiten an der B 11 zwischen Wolfratshausen und Dorfen sowie an der St 2071 am Schäftlarner Berg",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-massive-polizeikontrolle-im-umfeld-der-uhrenmesse-94625985.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-massive-polizeikontrolle-im-umfeld-der-uhrenmesse-94625985.html",
+      "link_text": "Massive Polizeikontrolle im Umfeld der Uhrenmesse",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/kleinkind-nach-bremen-geschickt-landkreis-muenchen-sucht-dringend-pflegefamilien-94625210.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/kleinkind-nach-bremen-geschickt-landkreis-muenchen-sucht-dringend-pflegefamilien-94625210.html",
+      "link_text": "Kleinkind nach Bremen geschickt: Landkreis sucht dringend Pflegefamilien",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/hund-laeuft-beim-gassigehen-vor-auto-und-verletzt-sich-schwer-94626665.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/hund-laeuft-beim-gassigehen-vor-auto-und-verletzt-sich-schwer-94626665.html",
+      "link_text": "Hund läuft beim Gassigehen vor Auto und verletzt sich schwer",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/13-jaehriger-loest-mit-softair-pistole-grosseinsatz-der-polizei-aus-94626558.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/13-jaehriger-loest-mit-softair-pistole-grosseinsatz-der-polizei-aus-94626558.html",
+      "link_text": "13-Jähriger löst mit Softair-Pistole Großeinsatz der Polizei aus",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/neuer-kreisverkehr-b471-in-hohenbrunn-wird-halbseitig-gesperrt-94626485.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/neuer-kreisverkehr-b471-in-hohenbrunn-wird-halbseitig-gesperrt-94626485.html",
+      "link_text": "Neuer Kreisverkehr: B471 in Hohenbrunn wird halbseitig gesperrt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/18-jaehrige-uebersieht-bmw-beim-abbiegen-hoher-schaden-bei-unfall-94626455.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/18-jaehrige-uebersieht-bmw-beim-abbiegen-hoher-schaden-bei-unfall-94626455.html",
+      "link_text": "18-Jährige übersieht BMW beim Abbiegen: hoher Schaden bei Unfall",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/kraehen-reissen-saecke-auf-ottobrunn-wirbt-jetzt-fuer-die-gelbe-tonne-94625227.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/kraehen-reissen-saecke-auf-ottobrunn-wirbt-jetzt-fuer-die-gelbe-tonne-94625227.html",
+      "link_text": "Krähen reißen Säcke auf: Ottobrunn will für Gelbe Tonne werben",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheimer-friedhofsgebuehren-steigen-einige-verdreifachen-sich-94625214.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheimer-friedhofsgebuehren-steigen-einige-verdreifachen-sich-94625214.html",
+      "link_text": "Aschheimer Friedhofsgebühren steigen: Einige verdreifachen sich",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/landkreis-muenchen-spart-40-millionen-und-streicht-co-ausgleich-komplett-94625211.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/landkreis-muenchen-spart-40-millionen-und-streicht-co-ausgleich-komplett-94625211.html",
+      "link_text": "Landkreis München spart 48 Millionen – und streicht CO₂-Ausgleich komplett",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/ampel-an-kreuzung-der-staatsstrasse-2078-soll-mehrere-unfaelle-verhindern-94624936.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/ampel-an-kreuzung-der-staatsstrasse-2078-soll-mehrere-unfaelle-verhindern-94624936.html",
+      "link_text": "Ampel an Kreuzung der Staatsstraße 2078 soll Unfälle verhindern",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/tu-professor-autonome-stadtbusse-rechnen-sich-nach-einem-jahr-94625202.html",
+      "detected_at": "2026-12-07T15:28:46+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/tu-professor-autonome-stadtbusse-rechnen-sich-nach-einem-jahr-94625202.html",
+      "link_text": "TU-Professor: Autonome Stadtbusse rechnen sich nach einem Jahr",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheimer-friedhofsgebuehren-steigen-einige-verdreifachen-sich-94625214.html",
+      "detected_at": "2026-12-07T15:28:49+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheimer-friedhofsgebuehren-steigen-einige-verdreifachen-sich-94625214.html",
+      "link_text": "Aschheimer Friedhofsgebühren steigen: Einige verdreifachen sich",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-einbruch-rolex-schmuck-polizei-li.3592370",
+      "detected_at": "2026-12-07T15:28:52+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-einbruch-rolex-schmuck-polizei-li.3592370",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/muensing-einbruch-schmuck-polizei-wolfratshausen-li.3592402",
+      "detected_at": "2026-12-07T15:28:52+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/muensing-einbruch-schmuck-polizei-wolfratshausen-li.3592402",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberhaching-polizeieinsatz-softair-pistole-jugendlicher-bahnhof-li.3592251",
+      "detected_at": "2026-12-07T15:28:52+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberhaching-polizeieinsatz-softair-pistole-jugendlicher-bahnhof-li.3592251",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-rick-goldmann-eishockey-wm-2027-ersco-li.3592163",
+      "detected_at": "2026-12-07T15:28:52+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-rick-goldmann-eishockey-wm-2027-ersco-li.3592163",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterschleissheim-uhrenmesse-polizei-munich-watch-fair-oberschleissheim-li.3591964",
+      "detected_at": "2026-12-07T15:28:52+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterschleissheim-uhrenmesse-polizei-munich-watch-fair-oberschleissheim-li.3591964",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/pullach-kehrfahrzeug-diesel-gruene-gemeinderat-li.3588366",
+      "detected_at": "2026-12-07T15:28:52+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/pullach-kehrfahrzeug-diesel-gruene-gemeinderat-li.3588366",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/garching-parkueberwachung-abzocke-li.3588362",
+      "detected_at": "2026-12-07T15:28:52+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/garching-parkueberwachung-abzocke-li.3588362",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/hoehenkirchen-siegertsbrunn-blaskapelle-adventskonzerte-li.3591681",
+      "detected_at": "2026-12-07T15:28:52+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/hoehenkirchen-siegertsbrunn-blaskapelle-adventskonzerte-li.3591681",
       "link_text": "",
       "status": "unprocessed"
     }
