@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T15:28:52+00:00",
+  "updated_at": "2026-12-08T15:33:43+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -14173,6 +14173,126 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/hoehenkirchen-siegertsbrunn-blaskapelle-adventskonzerte-li.3591681",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:adfc-muenchen:https://muenchen.adfc.de/neuigkeit/radfahren-in-den-medien-mitte-dezember-2026",
+      "detected_at": "2026-12-08T15:32:57+00:00",
+      "source_id": "adfc-muenchen",
+      "source_name": "ADFC München",
+      "kind": "link_new",
+      "url": "https://muenchen.adfc.de/neuigkeit/radfahren-in-den-medien-mitte-dezember-2026",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/bootsanhaenger-15-jahre-lang-am-selben-fleck-in-unterhaching-parkplatzstreit-schwelt-weiter-94626968.html",
+      "detected_at": "2026-12-08T15:33:37+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/bootsanhaenger-15-jahre-lang-am-selben-fleck-in-unterhaching-parkplatzstreit-schwelt-weiter-94626968.html",
+      "link_text": "Bootsanhänger 15 Jahre lang am selben Fleck: Nachbarn wütend – „Richtig dreist, eine Frechheit“",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/grosshelfendorfer-christkindlmarkt-kitas-sammeln-unterschriften-gegen-streichung-94626175.html",
+      "detected_at": "2026-12-08T15:33:37+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/grosshelfendorfer-christkindlmarkt-kitas-sammeln-unterschriften-gegen-streichung-94626175.html",
+      "link_text": "Großhelfendorfer Christkindlmarkt: Kitas sammeln Unterschriften gegen Streichung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/christkindlmarkt-im-kloster-schaeftlarn-eine-filzeule-reist-um-die-welt-94626956.html",
+      "detected_at": "2026-12-08T15:33:37+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/christkindlmarkt-im-kloster-schaeftlarn-eine-filzeule-reist-um-die-welt-94626956.html",
+      "link_text": "Christkindlmarkt im Kloster Schäftlarn: Eine Filzeule reist um die Welt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/101-jaehriger-bei-feldkirchner-senioren-weihnacht-buergermeister-trifft-ex-rektor-94626746.html",
+      "detected_at": "2026-12-08T15:33:37+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/101-jaehriger-bei-feldkirchner-senioren-weihnacht-buergermeister-trifft-ex-rektor-94626746.html",
+      "link_text": "101-Jähriger bei Feldkirchner Senioren-Weihnacht: Bürgermeister trifft Ex-Rektor",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/unterfoehring-tritt-blitzer-verband-bei-schulen-und-pflegeheim-im-fokus-94626740.html",
+      "detected_at": "2026-12-08T15:33:37+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/unterfoehring-tritt-blitzer-verband-bei-schulen-und-pflegeheim-im-fokus-94626740.html",
+      "link_text": "Unterföhring tritt Blitzer-Verband bei – Schulen und Pflegeheim im Fokus",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/phoenix-bad-ottobrunn-oeffnet-drei-monate-spaeter-und-sauna-wird-20-prozent-teurer-94626735.html",
+      "detected_at": "2026-12-08T15:33:37+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/phoenix-bad-ottobrunn-oeffnet-drei-monate-spaeter-und-sauna-wird-20-prozent-teurer-94626735.html",
+      "link_text": "Phönix-Bad Ottobrunn öffnet drei Monate später – und Sauna wird teurer",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/101-jaehriger-bei-feldkirchner-senioren-weihnacht-buergermeister-trifft-ex-rektor-94626746.html",
+      "detected_at": "2026-12-08T15:33:39+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/101-jaehriger-bei-feldkirchner-senioren-weihnacht-buergermeister-trifft-ex-rektor-94626746.html",
+      "link_text": "101-Jähriger bei Feldkirchner Senioren-Weihnacht: Bürgermeister trifft Ex-Rektor",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterhaching-frauennetzwerk-gewalt-gegen-frauen-claudia-koehler-ayan-nazarov-li.3589816",
+      "detected_at": "2026-12-08T15:33:43+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterhaching-frauennetzwerk-gewalt-gegen-frauen-claudia-koehler-ayan-nazarov-li.3589816",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/dominik-arnold-pfarradministrator-wuermtal-katholische-kirche-gauting-planegg-lochham-portrait-li.3574318",
+      "detected_at": "2026-12-08T15:33:43+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/dominik-arnold-pfarradministrator-wuermtal-katholische-kirche-gauting-planegg-lochham-portrait-li.3574318",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/strasslach-dingharting-beigarten-mittagstisch-hofladen-li.3588359",
+      "detected_at": "2026-12-08T15:33:43+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/strasslach-dingharting-beigarten-mittagstisch-hofladen-li.3588359",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/isartalverein-susanna-tausendfreund-martin-kiechl-naturschutz-isar-vorsitzende-li.3585647",
+      "detected_at": "2026-12-08T15:33:43+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/isartalverein-susanna-tausendfreund-martin-kiechl-naturschutz-isar-vorsitzende-li.3585647",
       "link_text": "",
       "status": "unprocessed"
     }
