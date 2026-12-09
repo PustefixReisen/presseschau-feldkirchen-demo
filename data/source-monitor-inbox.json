@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T15:33:43+00:00",
+  "updated_at": "2026-12-09T17:57:26+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -14293,6 +14293,176 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/isartalverein-susanna-tausendfreund-martin-kiechl-naturschutz-isar-vorsitzende-li.3585647",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:feldkirchen-aktuelle-meldungen:https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/seniorenweihnachtsfeier-2026-impressionen",
+      "detected_at": "2026-12-09T17:56:59+00:00",
+      "source_id": "feldkirchen-aktuelle-meldungen",
+      "source_name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
+      "kind": "link_new",
+      "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/seniorenweihnachtsfeier-2026-impressionen",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/vorbilder-fuer-den-landkreis/",
+      "detected_at": "2026-12-09T17:57:07+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/vorbilder-fuer-den-landkreis/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/burg-schwaneck-wird-saniert-landkreis-plant-zwoelf-millionen-euro-ein-94629372.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/burg-schwaneck-wird-saniert-landkreis-plant-zwoelf-millionen-euro-ein-94629372.html",
+      "link_text": "Ritterburg im Sanierungscheck:  Zwölf Millionen für Schwaneck?",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/seniorin-stellt-falle-polizei-schnappt-geldabholerin-mit-beute-im-auto-94630506.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/seniorin-stellt-falle-polizei-schnappt-geldabholerin-mit-beute-im-auto-94630506.html",
+      "link_text": "Seniorin stellt Falle: Polizei schnappt Geldabholerin mit Beute im Auto",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/nach-15-jahren-familie-visintin-verlaesst-die-neuen-buergerstuben-94628965.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/nach-15-jahren-familie-visintin-verlaesst-die-neuen-buergerstuben-94628965.html",
+      "link_text": "Nach 15 Jahren: Familie Visintin verlässt die Neuen Bürgerstuben",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/pullachs-neue-pfarrerin-wenn-sich-was-veraendert-ergeben-sich-so-viele-moeglichkeiten-94628959.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/pullachs-neue-pfarrerin-wenn-sich-was-veraendert-ergeben-sich-so-viele-moeglichkeiten-94628959.html",
+      "link_text": "Pullachs neue Pfarrerin: „Wenn sich was verändert, ergeben sich so viele Möglichkeiten\"",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/tsv-unterhaching-stuerzt-tabellenfuehrer-6245-trotz-16-grottenstart-94629986.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/tsv-unterhaching-stuerzt-tabellenfuehrer-6245-trotz-16-grottenstart-94629986.html",
+      "link_text": "TSV Unterhaching stürzt Tabellenführer",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-althaching-feiert-25-jahre-und-der-wirt-wird-dabei-gleich-60-94628944.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-althaching-feiert-25-jahre-und-der-wirt-wird-dabei-gleich-60-94628944.html",
+      "link_text": "Althaching feiert 25 Jahre – und der Wirt wird dabei gleich 60",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/216-gaeste-feiern-putzbrunner-senioren-weihnachtsfeier-buergermeister-klagt-ueber-apotheken-schliessung-94628939.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/216-gaeste-feiern-putzbrunner-senioren-weihnachtsfeier-buergermeister-klagt-ueber-apotheken-schliessung-94628939.html",
+      "link_text": "216 Gäste feiern Putzbrunner Senioren-Weihnachtsfeier – Bürgermeister klagt über Apotheken-Schließung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-bohrt-2700-meter-tief-zweite-geothermie-dublette-startet-noch-vor-weihnachten-94628404.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-bohrt-2700-meter-tief-zweite-geothermie-dublette-startet-noch-vor-weihnachten-94628404.html",
+      "link_text": "Aschheim bohrt 2700 Meter tief: Zweite Geothermie-Dublette startet noch vor Weihnachten",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/160-anmeldungen-buerger-testen-autonomes-fahren-in-garching-94628655.html",
+      "detected_at": "2026-12-09T17:57:19+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/160-anmeldungen-buerger-testen-autonomes-fahren-in-garching-94628655.html",
+      "link_text": "160 Anmeldungen: Bürger testen autonomes Fahren in Garching",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-bohrt-2700-meter-tief-zweite-geothermie-dublette-startet-noch-vor-weihnachten-94628404.html",
+      "detected_at": "2026-12-09T17:57:22+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-bohrt-2700-meter-tief-zweite-geothermie-dublette-startet-noch-vor-weihnachten-94628404.html",
+      "link_text": "Aschheim bohrt 2700 Meter tief: Zweite Geothermie-Dublette startet noch vor Weihnachten",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/baierbrunn-gemeinderat-neuwahl-verwaltungsgericht-muenchen-buerger-fuer-baierbrunn-li.3592763",
+      "detected_at": "2026-12-09T17:57:26+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/baierbrunn-gemeinderat-neuwahl-verwaltungsgericht-muenchen-buerger-fuer-baierbrunn-li.3592763",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-wertstoffhof-zweckverband-muenchen-suedost-mitbenutzung-abfall-li.3593534",
+      "detected_at": "2026-12-09T17:57:26+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-wertstoffhof-zweckverband-muenchen-suedost-mitbenutzung-abfall-li.3593534",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/interview-spd-wuermtal-demo-protestzug-afd-sachsen-anhalt-li.3593072",
+      "detected_at": "2026-12-09T17:57:26+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/interview-spd-wuermtal-demo-protestzug-afd-sachsen-anhalt-li.3593072",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/gruenwald-telefonbetrug-festnahme-seniorin-polizei-li.3593523",
+      "detected_at": "2026-12-09T17:57:26+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gruenwald-telefonbetrug-festnahme-seniorin-polizei-li.3593523",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/froettmaninger-heide-artenschutz-wechselkroete-heideflaechenverein-thw-muenchen-li.3586681",
+      "detected_at": "2026-12-09T17:57:26+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/froettmaninger-heide-artenschutz-wechselkroete-heideflaechenverein-thw-muenchen-li.3586681",
       "link_text": "",
       "status": "unprocessed"
     }
