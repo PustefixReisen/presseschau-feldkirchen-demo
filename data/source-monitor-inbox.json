@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T17:57:26+00:00",
+  "updated_at": "2026-12-11T20:57:36+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -14463,6 +14463,246 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/froettmaninger-heide-artenschutz-wechselkroete-heideflaechenverein-thw-muenchen-li.3586681",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:feldkirchen-aktuelle-meldungen:https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/s-bahnhof-modernisierung",
+      "detected_at": "2026-12-11T20:57:13+00:00",
+      "source_id": "feldkirchen-aktuelle-meldungen",
+      "source_name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
+      "kind": "link_new",
+      "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/s-bahnhof-modernisierung",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:feldkirchen-aktuelle-meldungen:https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/feldkirchen-ist-bereit-fuer-die-digitale-zukunft",
+      "detected_at": "2026-12-11T20:57:13+00:00",
+      "source_id": "feldkirchen-aktuelle-meldungen",
+      "source_name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
+      "kind": "link_new",
+      "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/feldkirchen-ist-bereit-fuer-die-digitale-zukunft",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/vr-bank-baut-filiale-in-ottobrunn-neu-und-zieht-derweil-um-in-interimsbau-94632850.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/vr-bank-baut-filiale-in-ottobrunn-neu-und-zieht-derweil-um-in-interimsbau-94632850.html",
+      "link_text": "VR-Bank baut Filiale in Ottobrunn neu – und zieht derweil in Interimsbau",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-plant-zweckentfremdungssatzung-bis-zu-500-000-euro-bussgeld-94631323.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-plant-zweckentfremdungssatzung-bis-zu-500-000-euro-bussgeld-94631323.html",
+      "link_text": "Bis zu 500.000 Euro Bußgeld drohen: Stadt geht gegen Ferienwohnungen und Leerstand vor",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/sek-nimmt-mann-in-unterhaching-fest-er-soll-telekom-mitarbeiter-bedroht-haben-94635234.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/sek-nimmt-mann-in-unterhaching-fest-er-soll-telekom-mitarbeiter-bedroht-haben-94635234.html",
+      "link_text": "SEK nimmt Mann in Unterhaching fest: Er soll Telekom-Mitarbeiter bedroht haben",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/neues-spielzeug-und-it-blindenzentrum-profitiert-von-tv-sendung-94632946.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/neues-spielzeug-und-it-blindenzentrum-profitiert-von-tv-sendung-94632946.html",
+      "link_text": "Neues Spielzeug und IT: Blindenzentrum profitiert von TV-Sendung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/hoehenkirchen-siegertsbrunn-prueft-suedallianz-mit-elf-nachbarkommunen-94633834.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/hoehenkirchen-siegertsbrunn-prueft-suedallianz-mit-elf-nachbarkommunen-94633834.html",
+      "link_text": "Höhenkirchen-Siegertsbrunn prüft Südallianz mit Nachbarkommunen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/festring-unterhaching-plant-kunsteisflaeche-im-ortspark-94632316.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/festring-unterhaching-plant-kunsteisflaeche-im-ortspark-94632316.html",
+      "link_text": "Festring Unterhaching plant Kunsteisfläche im Ortspark",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/mit-1588-stimmen-sparkassen-vorstaendin-fuehrt-ihk-ausschuss-im-landkreis-muenchen-94633403.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/mit-1588-stimmen-sparkassen-vorstaendin-fuehrt-ihk-ausschuss-im-landkreis-muenchen-94633403.html",
+      "link_text": "Die „Außenministerin“ der Wirtschaft: Felsner-Peifer führt IHK-Ausschuss im Landkreis München",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/alpakas-krampusse-und-gospelchor-diese-christkindlmaerkte-locken-am-dritten-advent-94631279.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/alpakas-krampusse-und-gospelchor-diese-christkindlmaerkte-locken-am-dritten-advent-94631279.html",
+      "link_text": "Alpakas, Krampusse und Chöre: Diese Christkindlmärkte locken am dritten Advent",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/bagger-reisst-gasleitung-auf-85-einsatzkraefte-ruecken-nach-unterschleissheim-aus-94632854.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/bagger-reisst-gasleitung-auf-85-einsatzkraefte-ruecken-nach-unterschleissheim-aus-94632854.html",
+      "link_text": "Bagger reißt Gasleitung auf: 85 Einsatzkräfte rücken nach Unterschleißheim aus",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/foerderung-gescheitert-oberschleissheim-plant-sondersitzung-fuer-sein-hallenbad-94631267.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/foerderung-gescheitert-oberschleissheim-plant-sondersitzung-fuer-sein-hallenbad-94631267.html",
+      "link_text": "Förderung gescheitert: Gemeinde plant Sondersitzung für Hallenbad-Zukunft – zentrale Frage ungeklärt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/gruenwald-hebt-gewerbesteuerhebesatz-nach-22-jahren-auf-280-prozent-an-94631262.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/gruenwald-hebt-gewerbesteuerhebesatz-nach-22-jahren-auf-280-prozent-an-94631262.html",
+      "link_text": "Modellwechsel auf Anordnung des Bundes",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/hallbergmoos-beschliesst-33-hektar-quartier-investor-trotzt-schneetreiben-94631128.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/hallbergmoos-beschliesst-33-hektar-quartier-investor-trotzt-schneetreiben-94631128.html",
+      "link_text": "Hallbergmoos gibt für 33 Hektar großes „Produktive Quartier“ endgültiges Ja",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/garching-app-startet-kostenlos-ab-2027-auch-fuer-vereine-offen-94632109.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/garching-app-startet-kostenlos-ab-2027-auch-fuer-vereine-offen-94632109.html",
+      "link_text": "Garching-App startet – Ab 2027 soll auch die Homepage erneuert werden",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/unterfoehring-zahlt-493-000-euro-arbeitsmarktzulage-und-haelt-daran-fest-94631259.html",
+      "detected_at": "2026-12-11T20:57:32+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/unterfoehring-zahlt-493-000-euro-arbeitsmarktzulage-und-haelt-daran-fest-94631259.html",
+      "link_text": "Für Gemeindemitarbeiter: Unterföhring zahlt 493.000 Euro Arbeitsmarktzulage – und hält daran fest",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/weisse-weihnacht-ludwig-thoma-heilige-nacht-oberland-schnee-kulturelle-aneignung-kolumne-kreis-und-quer-li.3594103",
+      "detected_at": "2026-12-11T20:57:36+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/weisse-weihnacht-ludwig-thoma-heilige-nacht-oberland-schnee-kulturelle-aneignung-kolumne-kreis-und-quer-li.3594103",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-unfall-graefelfing-einparken-sachschaden-li.3594821",
+      "detected_at": "2026-12-11T20:57:36+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-unfall-graefelfing-einparken-sachschaden-li.3594821",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/windpark-forstenrieder-park-neuried-energiewende-schwertransporte-li.3586261",
+      "detected_at": "2026-12-11T20:57:36+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/windpark-forstenrieder-park-neuried-energiewende-schwertransporte-li.3586261",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/geothermie-aschheim-feldkirchen-kirchheim-fernwaerme-ausbau-li.3593156",
+      "detected_at": "2026-12-11T20:57:36+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/geothermie-aschheim-feldkirchen-kirchheim-fernwaerme-ausbau-li.3593156",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/leni-riefenstahl-willy-zielke-zwangssterilisation-olympia-film-li.3589913",
+      "detected_at": "2026-12-11T20:57:36+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/leni-riefenstahl-willy-zielke-zwangssterilisation-olympia-film-li.3589913",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterschleissheim-gasaustritt-bauarbeiten-evakuierung-feuerwehr-li.3594298",
+      "detected_at": "2026-12-11T20:57:36+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterschleissheim-gasaustritt-bauarbeiten-evakuierung-feuerwehr-li.3594298",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-lochhamer-einkehr-sanierung-pachtvertrag-augustiner-li.3588659",
+      "detected_at": "2026-12-11T20:57:36+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-lochhamer-einkehr-sanierung-pachtvertrag-augustiner-li.3588659",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/tanztee-demenz-hohenbrunn-alzheimer-gesellschaft-muenchen-land-li.3513819",
+      "detected_at": "2026-12-11T20:57:36+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/tanztee-demenz-hohenbrunn-alzheimer-gesellschaft-muenchen-land-li.3513819",
       "link_text": "",
       "status": "unprocessed"
     }

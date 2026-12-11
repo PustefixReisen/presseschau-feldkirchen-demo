@@ -5,11 +5,11 @@
       "name": "Gemeinde Feldkirchen – Nachrichten aus dem Bauamt",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:02+00:00",
+      "last_success_at": "2026-12-11T20:57:15+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "ab8e6a3a637b8895ae603b2aadafbf5f55e2c5ca1729d89d888c8798b799cc99",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen": {
@@ -26,11 +26,11 @@
       "name": "Gemeinde Feldkirchen – Neues Parkraumkonzept",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:06+00:00",
+      "last_success_at": "2026-12-11T20:57:17+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "0c75d044a71a07cbc908c7cddc3f16b54b98f81337cc7b5d6fc56a74c2ec7335",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://www.feldkirchen.de/": {
@@ -448,7 +448,7 @@
           "content_type": "application/pdf",
           "bytes": 1472041,
           "sha256": "4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
-          "checked_at": "2026-12-09T17:57:06+00:00"
+          "checked_at": "2026-12-11T20:57:17+00:00"
         }
       },
       "error": null
@@ -457,10 +457,10 @@
       "name": "Landkreis München",
       "url": "https://www.landkreis-muenchen.de/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:07+00:00",
+      "last_success_at": "2026-12-11T20:57:18+00:00",
       "final_url": "https://www.landkreis-muenchen.de/",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "cdb90bea0b59de297689029ae2f772201a6b4154821e4613611845f908896075",
+      "page_sha256": "d17d12b9d2f534e9ac8ad3847b31b6f5f38f1b631b1aec60a380254415f9bc43",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -736,18 +736,18 @@
       "name": "Autobahn GmbH – Südbayern",
       "url": "https://www.autobahn.de/die-autobahn/niederlassungen/suedbayern",
       "priority": "topic",
-      "last_attempt_at": "2026-12-09T17:57:08+00:00",
+      "last_attempt_at": "2026-12-11T20:57:19+00:00",
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     "adfc-muenchen": {
       "name": "ADFC München",
       "url": "https://muenchen.adfc.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-09T17:57:10+00:00",
+      "last_success_at": "2026-12-11T20:57:20+00:00",
       "final_url": "https://muenchen.adfc.de/",
       "content_type": "text/html; charset=utf-8",
       "page_sha256": "e2d20832408e3f1bd18295c09f16bfe5d2f95343701961ca70c824fe54d94e15",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://muenchen.adfc.de/sei-dabei": {
@@ -833,10 +833,10 @@
       "name": "BUND Naturschutz – Kreisgruppe München",
       "url": "https://bn-muenchen.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-09T17:57:13+00:00",
+      "last_success_at": "2026-12-11T20:57:22+00:00",
       "final_url": "https://www.bn-muenchen.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "169752ff0dde699814e0c184779c97645912a5ff53b575c381966e086e9e6be9",
+      "page_sha256": "2243d4510e2ed52fe9b5b0664be3212ede8e90c82d7e7743d30c9d378f3fe0e5",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -953,10 +953,10 @@
       "name": "BI-AFK",
       "url": "https://www.bi-afk.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-09T17:57:16+00:00",
+      "last_success_at": "2026-12-11T20:57:29+00:00",
       "final_url": "https://bi-afk.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "94c15059c112057f93a128c2eecbff75ce072de1fb005ee058f3a9a40d1e8a4a",
+      "page_sha256": "a2a045bb3861b323bbf24a995ae7c7f549cf9c8be92ca4b8f052efa28ed4b964",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1045,7 +1045,7 @@
           "content_type": "application/pdf",
           "bytes": 149466,
           "sha256": "f0ce9eb0a26c6e4bafbce93352128b32ede6a1a841c241d07be53c69c0f4b695",
-          "checked_at": "2026-12-09T17:57:16+00:00"
+          "checked_at": "2026-12-11T20:57:29+00:00"
         }
       },
       "error": null
@@ -1054,56 +1054,13 @@
       "name": "RIS Feldkirchen – Dokumente mit Freigabe",
       "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:56:57+00:00",
+      "last_success_at": "2026-12-11T20:57:12+00:00",
       "final_url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "content_type": "text/html; Charset=utf-8",
-      "page_sha256": "d7195d0bb85b3b52774df681e5a13867f697b0e1233a4f54c0c2e89acc9692ae",
+      "page_sha256": "76a751a141765906418d917324d006543d6139debe87a1dbc6693d726c7a3282",
       "page_changed": true,
       "first_seen": false,
-      "links": {
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8669": {
-          "text": "Bauleitplanung - Bebauungsplan Nr. 113   Gebiet „Südlich der Hohenlindner Straße bis zur Jahnstraße“- frühzeitige Beteiligung der Öffentlichkeit und der Träger öffentlicher Belange nach § 3 Abs. 2 und § 4 Abs. 2 Baugesetzbuch – Behandlung der Stellun"
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76182&type=do": {
-          "text": ""
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/si0057.asp?__ksinr=1035": {
-          "text": "10.12.2026"
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76262&type=do": {
-          "text": ""
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8676": {
-          "text": "-Bauantrag: Errichtung von zwei verbundenen Gebäuden für betreutes Wohnen, Hohenlindner Str. 17, 17 a (neue Hausnummern: 19 – 21) , Fl.Nr. 556, Gemarkung Feldkirchen."
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76243&type=do": {
-          "text": ""
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8629": {
-          "text": "Jahresrechnung 2025, Feststellung"
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75595&type=do": {
-          "text": ""
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8645": {
-          "text": "Bauantrag zur Errichtung eines Doppelhauses auf dem Grundstück Fl.Nr. 636, Friedensstr. 15, Gemarkung Feldkichen, Änderungsantrag für den Keller und die Dachhöhe – erneute Vorlage"
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75817&type=do": {
-          "text": ""
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8646": {
-          "text": "Bauantrag zur Errichtung eines Doppelhauses mit Flachdach auf dem Grundstück Fl.Nr. 636, Friedensstr. 15, Gemarkung Feldkirchen – erneute Vorlage"
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75828&type=do": {
-          "text": ""
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8658": {
-          "text": "Antrag der SPD-Fraktion auf Teilnahme am Bundesprogramm \"Sanierung kommunaler Sportstätten\" (SKS II) - Sportplatz Feldkirchen"
-        },
-        "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76106&type=do": {
-          "text": ""
-        }
-      },
+      "links": {},
       "documents": {},
       "error": null
     },
@@ -1111,10 +1068,10 @@
       "name": "Münchner Merkur – Landkreis München",
       "url": "https://www.merkur.de/lokales/muenchen-lk/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:19+00:00",
+      "last_success_at": "2026-12-11T20:57:32+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "c38e9b90a633379080d41fb3e18dedffd36674a39c5c858f539a8020b688afdc",
+      "page_sha256": "4bee782a57335ea69302203ef4b93ddb2275cb01f93316d0391f90209dc08cba",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1199,62 +1156,62 @@
         "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
           "text": "Unterhaching"
         },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/vr-bank-baut-filiale-in-ottobrunn-neu-und-zieht-derweil-um-in-interimsbau-94632850.html": {
+          "text": "VR-Bank baut Filiale in Ottobrunn neu – und zieht derweil in Interimsbau"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-plant-zweckentfremdungssatzung-bis-zu-500-000-euro-bussgeld-94631323.html": {
+          "text": "Bis zu 500.000 Euro Bußgeld drohen: Stadt geht gegen Ferienwohnungen und Leerstand vor"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/sek-nimmt-mann-in-unterhaching-fest-er-soll-telekom-mitarbeiter-bedroht-haben-94635234.html": {
+          "text": "SEK nimmt Mann in Unterhaching fest: Er soll Telekom-Mitarbeiter bedroht haben"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/neues-spielzeug-und-it-blindenzentrum-profitiert-von-tv-sendung-94632946.html": {
+          "text": "Neues Spielzeug und IT: Blindenzentrum profitiert von TV-Sendung"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/hoehenkirchen-siegertsbrunn-prueft-suedallianz-mit-elf-nachbarkommunen-94633834.html": {
+          "text": "Höhenkirchen-Siegertsbrunn prüft Südallianz mit Nachbarkommunen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/festring-unterhaching-plant-kunsteisflaeche-im-ortspark-94632316.html": {
+          "text": "Festring Unterhaching plant Kunsteisfläche im Ortspark"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/mit-1588-stimmen-sparkassen-vorstaendin-fuehrt-ihk-ausschuss-im-landkreis-muenchen-94633403.html": {
+          "text": "Die „Außenministerin“ der Wirtschaft: Felsner-Peifer führt IHK-Ausschuss im Landkreis München"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/alpakas-krampusse-und-gospelchor-diese-christkindlmaerkte-locken-am-dritten-advent-94631279.html": {
+          "text": "Alpakas, Krampusse und Chöre: Diese Christkindlmärkte locken am dritten Advent"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/bagger-reisst-gasleitung-auf-85-einsatzkraefte-ruecken-nach-unterschleissheim-aus-94632854.html": {
+          "text": "Bagger reißt Gasleitung auf: 85 Einsatzkräfte rücken nach Unterschleißheim aus"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/foerderung-gescheitert-oberschleissheim-plant-sondersitzung-fuer-sein-hallenbad-94631267.html": {
+          "text": "Förderung gescheitert: Gemeinde plant Sondersitzung für Hallenbad-Zukunft – zentrale Frage ungeklärt"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/gruenwald-hebt-gewerbesteuerhebesatz-nach-22-jahren-auf-280-prozent-an-94631262.html": {
+          "text": "Modellwechsel auf Anordnung des Bundes"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/hallbergmoos-beschliesst-33-hektar-quartier-investor-trotzt-schneetreiben-94631128.html": {
+          "text": "Hallbergmoos gibt für 33 Hektar großes „Produktive Quartier“ endgültiges Ja"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/garching-app-startet-kostenlos-ab-2027-auch-fuer-vereine-offen-94632109.html": {
+          "text": "Garching-App startet – Ab 2027 soll auch die Homepage erneuert werden"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/unterfoehring-zahlt-493-000-euro-arbeitsmarktzulage-und-haelt-daran-fest-94631259.html": {
+          "text": "Für Gemeindemitarbeiter: Unterföhring zahlt 493.000 Euro Arbeitsmarktzulage – und hält daran fest"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/160-anmeldungen-buerger-testen-autonomes-fahren-in-garching-94628655.html": {
+          "text": "160 Anmeldungen: Bürger testen autonomes Fahren in Garching"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/nach-15-jahren-familie-visintin-verlaesst-die-neuen-buergerstuben-94628965.html": {
+          "text": "Nach 15 Jahren: Familie Visintin verlässt die Neuen Bürgerstuben"
+        },
         "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/burg-schwaneck-wird-saniert-landkreis-plant-zwoelf-millionen-euro-ein-94629372.html": {
           "text": "Ritterburg im Sanierungscheck:  Zwölf Millionen für Schwaneck?"
         },
         "https://www.merkur.de/lokales/muenchen-lk/gruenwald-ort28770/seniorin-stellt-falle-polizei-schnappt-geldabholerin-mit-beute-im-auto-94630506.html": {
           "text": "Seniorin stellt Falle: Polizei schnappt Geldabholerin mit Beute im Auto"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/oberschleissheim-ort29202/nach-15-jahren-familie-visintin-verlaesst-die-neuen-buergerstuben-94628965.html": {
-          "text": "Nach 15 Jahren: Familie Visintin verlässt die Neuen Bürgerstuben"
-        },
         "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/pullachs-neue-pfarrerin-wenn-sich-was-veraendert-ergeben-sich-so-viele-moeglichkeiten-94628959.html": {
           "text": "Pullachs neue Pfarrerin: „Wenn sich was verändert, ergeben sich so viele Möglichkeiten\""
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/tsv-unterhaching-stuerzt-tabellenfuehrer-6245-trotz-16-grottenstart-94629986.html": {
-          "text": "TSV Unterhaching stürzt Tabellenführer"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-althaching-feiert-25-jahre-und-der-wirt-wird-dabei-gleich-60-94628944.html": {
-          "text": "Althaching feiert 25 Jahre – und der Wirt wird dabei gleich 60"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/216-gaeste-feiern-putzbrunner-senioren-weihnachtsfeier-buergermeister-klagt-ueber-apotheken-schliessung-94628939.html": {
-          "text": "216 Gäste feiern Putzbrunner Senioren-Weihnachtsfeier – Bürgermeister klagt über Apotheken-Schließung"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-bohrt-2700-meter-tief-zweite-geothermie-dublette-startet-noch-vor-weihnachten-94628404.html": {
-          "text": "Aschheim bohrt 2700 Meter tief: Zweite Geothermie-Dublette startet noch vor Weihnachten"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/160-anmeldungen-buerger-testen-autonomes-fahren-in-garching-94628655.html": {
-          "text": "160 Anmeldungen: Bürger testen autonomes Fahren in Garching"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/christkindlmarkt-im-kloster-schaeftlarn-eine-filzeule-reist-um-die-welt-94626956.html": {
-          "text": "Christkindlmarkt im Kloster Schäftlarn: Eine Filzeule reist um die Welt"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/bootsanhaenger-15-jahre-lang-am-selben-fleck-in-unterhaching-parkplatzstreit-schwelt-weiter-94626968.html": {
-          "text": "Bootsanhänger 15 Jahre lang am selben Fleck: Nachbarn wütend – „Richtig dreist, eine Frechheit“"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/101-jaehriger-bei-feldkirchner-senioren-weihnacht-buergermeister-trifft-ex-rektor-94626746.html": {
-          "text": "101-Jähriger bei Feldkirchner Senioren-Weihnacht: Bürgermeister trifft Ex-Rektor"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/unterfoehring-ort29618/unterfoehring-tritt-blitzer-verband-bei-schulen-und-pflegeheim-im-fokus-94626740.html": {
-          "text": "Unterföhring tritt Blitzer-Verband bei – Schulen und Pflegeheim im Fokus"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/grosshelfendorfer-christkindlmarkt-kitas-sammeln-unterschriften-gegen-streichung-94626175.html": {
-          "text": "Großhelfendorfer Christkindlmarkt: Kitas sammeln Unterschriften gegen Streichung"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/phoenix-bad-ottobrunn-oeffnet-drei-monate-spaeter-und-sauna-wird-20-prozent-teurer-94626735.html": {
-          "text": "Neue Saunawelt im Phönix-Bad öffnet drei Monate später"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/hund-laeuft-beim-gassigehen-vor-auto-und-verletzt-sich-schwer-94626665.html": {
-          "text": "Hund läuft beim Gassigehen vor Auto und verletzt sich schwer"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/13-jaehriger-loest-mit-softair-pistole-grosseinsatz-der-polizei-aus-94626558.html": {
-          "text": "13-Jähriger löst mit Softair-Pistole Großeinsatz der Polizei aus"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/hohenbrunn-ort28822/neuer-kreisverkehr-b471-in-hohenbrunn-wird-halbseitig-gesperrt-94626485.html": {
-          "text": "Neuer Kreisverkehr: B471 in Hohenbrunn wird halbseitig gesperrt"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/18-jaehrige-uebersieht-bmw-beim-abbiegen-hoher-schaden-bei-unfall-94626455.html": {
-          "text": "18-Jährige übersieht BMW beim Abbiegen: hoher Schaden bei Unfall"
         }
       },
       "documents": {},
@@ -1264,10 +1221,10 @@
       "name": "Münchner Merkur – Feldkirchen",
       "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:21+00:00",
+      "last_success_at": "2026-12-11T20:57:33+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "cc64ef97bd30a0491ccd4c6075d9cd65a1b9c41d2011e1fb503f6744c366a391",
+      "page_sha256": "7742b9559af3b8223322938024d06a59df2115867a11fa285a9c78a397eb2938",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1411,10 +1368,10 @@
       "name": "Münchner Merkur – Aschheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:22+00:00",
+      "last_success_at": "2026-12-11T20:57:34+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "fc7a840ecf28885fc3bbedd0840e5cc7f8d3889bde13c3711026090ced61afd4",
+      "page_sha256": "fa8293132db53a6d2c6ddbae68692d41607a5481490cb1402bd30069e0d509b8",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1558,10 +1515,10 @@
       "name": "Münchner Merkur – Kirchheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:24+00:00",
+      "last_success_at": "2026-12-11T20:57:35+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "b6f44b2dde3ef74f110f66b150dcddfdac0fbb039d2b0b21adb54c604fea89c4",
+      "page_sha256": "446b6dc33940c290723e6c206b220346756b32b704c4c57d833ebb36fa26fce9",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1705,10 +1662,10 @@
       "name": "Münchner Merkur – Haar",
       "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:25+00:00",
+      "last_success_at": "2026-12-11T20:57:36+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "content_type": "text/html;charset=utf-8",
-      "page_sha256": "486e5bd8add96ba569732aa5a5a9add37d459a1765926cfa6f6cdd6a3ac5e0e0",
+      "page_sha256": "92cf4b755eed7a7d2c6f4988cb73882091c05095f4d2b44af440afb98a424941",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1852,10 +1809,10 @@
       "name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
       "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:56:59+00:00",
+      "last_success_at": "2026-12-11T20:57:13+00:00",
       "final_url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "content_type": "text/html;charset=UTF-8",
-      "page_sha256": "2dd5ff6d193e0574dd89b8f46764704475506d903b9a473c41717db27baa8a31",
+      "page_sha256": "ffa34ea040d86fb55bdc0fab853f16abcc6fe5f0b6c144a3cec61c370206e095",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1864,6 +1821,12 @@
         },
         "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/aktuelle-meldungen-landratsamt": {
           "text": "Pressemitteilungen extern"
+        },
+        "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/s-bahnhof-modernisierung": {
+          "text": ""
+        },
+        "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/feldkirchen-ist-bereit-fuer-die-digitale-zukunft": {
+          "text": ""
         },
         "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/seniorenweihnachtsfeier-2026-impressionen": {
           "text": ""
@@ -1912,11 +1875,11 @@
       "name": "BENG eG – Bürgerenergie und Energieprojekte",
       "url": "https://www.beng-eg.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-09T17:57:17+00:00",
+      "last_success_at": "2026-12-11T20:57:30+00:00",
       "final_url": "https://www.beng-eg.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "9e615dc24904a6d594281f9c4b7c5775408094123f9eff7ca3b56e34ff9fa6f7",
-      "page_changed": false,
+      "page_sha256": "726fcf78aa0bdff7e6bf4fe62f64d5be74dc7c3bfa60345a8c464e56bcf24696",
+      "page_changed": true,
       "first_seen": false,
       "links": {
         "https://www.beng-eg.de/projekt-uebersicht/": {
@@ -1933,13 +1896,37 @@
       "name": "Süddeutsche Zeitung – Landkreis München",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-09T17:57:26+00:00",
+      "last_success_at": "2026-12-11T20:57:36+00:00",
       "final_url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "c06f25743767710750228953e56047e3fa99792dae0188a3eb6bc3d3c3ca503c",
+      "page_sha256": "3b8cf6b030276ae867c34d2557935102fc7e41242c88382046e8d01a9da347de",
       "page_changed": true,
       "first_seen": false,
       "links": {
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/weisse-weihnacht-ludwig-thoma-heilige-nacht-oberland-schnee-kulturelle-aneignung-kolumne-kreis-und-quer-li.3594103": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-unfall-graefelfing-einparken-sachschaden-li.3594821": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/windpark-forstenrieder-park-neuried-energiewende-schwertransporte-li.3586261": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/geothermie-aschheim-feldkirchen-kirchheim-fernwaerme-ausbau-li.3593156": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/leni-riefenstahl-willy-zielke-zwangssterilisation-olympia-film-li.3589913": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterschleissheim-gasaustritt-bauarbeiten-evakuierung-feuerwehr-li.3594298": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-lochhamer-einkehr-sanierung-pachtvertrag-augustiner-li.3588659": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/tanztee-demenz-hohenbrunn-alzheimer-gesellschaft-muenchen-land-li.3513819": {
+          "text": ""
+        },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/baierbrunn-gemeinderat-neuwahl-verwaltungsgericht-muenchen-buerger-fuer-baierbrunn-li.3592763": {
           "text": ""
         },
@@ -2065,35 +2052,11 @@
         },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/mobility-hub-muenchen-ost-aschheim-feldkirchen-ost-allianz-li.3583324": {
           "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-unterbiberg-wohnungen-lilienthalstrasse-bebauungsplan-li.3584829": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterfoehring-ukraine-staedtepartnerschaft-solidaritaet-gemeinderat-li.3587182": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/muenchen-kinderpornografie-durchsuchungen-polizei-landkreis-muenchen-li.3587939": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/andalusische-weihnacht-ricardo-volkert-unterhaching-flamenco-konzert-li.3587146": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-sachbeschaedigung-fahrraeder-s-bahnhof-polizei-li.3587910": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/landkreis-muenchen-caritas-balkonkraftwerke-ehrenamtliche-stromkosten-li.3587375": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gymnasium-aschheim-eroeffnung-landkreis-muenchen-schulcampus-bildung-li.3586664": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/gewerbesteuer-hebesatz-gruenwald-baierbrunn-steueroasen-li.3581573": {
-          "text": ""
         }
       },
       "documents": {},
       "error": null
     }
   },
-  "last_run_at": "2026-12-09T17:57:26+00:00"
+  "last_run_at": "2026-12-11T20:57:36+00:00"
 }
