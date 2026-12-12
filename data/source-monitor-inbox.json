@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T20:57:36+00:00",
+  "updated_at": "2026-12-12T19:43:10+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -14704,6 +14704,76 @@
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/tanztee-demenz-hohenbrunn-alzheimer-gesellschaft-muenchen-land-li.3513819",
       "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/amtsblatt-45-2026/",
+      "detected_at": "2026-12-12T19:42:53+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/amtsblatt-45-2026/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/fahrplanwechsel-im-landkreis-muenchen-linie-291-nach-dachau-wird-eingestellt-94634546.html",
+      "detected_at": "2026-12-12T19:43:04+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/fahrplanwechsel-im-landkreis-muenchen-linie-291-nach-dachau-wird-eingestellt-94634546.html",
+      "link_text": "Fahrplanwechsel im Landkreis München: Linie 291 nach Dachau wird eingestellt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/neue-buswendeanlage-eroeffnet-mvv-chef-adelt-oberhaching-zur-champions-league-94634610.html",
+      "detected_at": "2026-12-12T19:43:04+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/neue-buswendeanlage-eroeffnet-mvv-chef-adelt-oberhaching-zur-champions-league-94634610.html",
+      "link_text": "Neue Buswendeanlage eröffnet: MVV-Chef adelt Oberhaching zur Champions League",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/brauereigenossenschaft-ismaning-braut-heuer-keinen-winterbock-94634706.html",
+      "detected_at": "2026-12-12T19:43:04+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/brauereigenossenschaft-ismaning-braut-heuer-keinen-winterbock-94634706.html",
+      "link_text": "Brauereigenossenschaft Ismaning braut heuer keinen Winterbock – Das ist der Grund",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-sagt-christkindlmarkt-ab-burschen-und-dirndlverein-retten-weihnachtszeit-94633998.html",
+      "detected_at": "2026-12-12T19:43:04+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-sagt-christkindlmarkt-ab-burschen-und-dirndlverein-retten-weihnachtszeit-94633998.html",
+      "link_text": "Gemeinde sagt Christkindlmarkt ab – Burschen und Dirndlverein retten Weihnachtszeit",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/weihnachtswichtel-pauli-tauscht-eier-aus-und-laesst-socken-verschwinden-94634526.html",
+      "detected_at": "2026-12-12T19:43:04+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/weihnachtswichtel-pauli-tauscht-eier-aus-und-laesst-socken-verschwinden-94634526.html",
+      "link_text": "Weihnachtswichtel Pauli treibt bei Unterhachinger Familie allerhand Schabernack",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-kirchheim:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-sagt-christkindlmarkt-ab-burschen-und-dirndlverein-retten-weihnachtszeit-94633998.html",
+      "detected_at": "2026-12-12T19:43:08+00:00",
+      "source_id": "merkur-kirchheim",
+      "source_name": "Münchner Merkur – Kirchheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-sagt-christkindlmarkt-ab-burschen-und-dirndlverein-retten-weihnachtszeit-94633998.html",
+      "link_text": "Gemeinde sagt Christkindlmarkt ab – Burschen und Dirndlverein retten Weihnachtszeit",
       "status": "unprocessed"
     }
   ]
