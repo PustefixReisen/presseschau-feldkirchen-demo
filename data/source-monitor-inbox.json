@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T19:43:10+00:00",
+  "updated_at": "2026-12-13T19:09:00+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -14774,6 +14774,46 @@
       "kind": "link_new",
       "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/kirchheim-sagt-christkindlmarkt-ab-burschen-und-dirndlverein-retten-weihnachtszeit-94633998.html",
       "link_text": "Gemeinde sagt Christkindlmarkt ab – Burschen und Dirndlverein retten Weihnachtszeit",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/freistaat-streicht-zuschuss-ismaning-zahlt-eltern-von-kindergartenkindern-ab-januar-50-euro-dazu-94634692.html",
+      "detected_at": "2026-12-13T19:08:55+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/freistaat-streicht-zuschuss-ismaning-zahlt-eltern-von-kindergartenkindern-ab-januar-50-euro-dazu-94634692.html",
+      "link_text": "Freistaat streicht Zuschuss: Ismaning zahlt Eltern von Kindergartenkindern ab Januar 50 Euro dazu",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/pullach-zeuge-beobachtet-unfallflucht-82-jaehrige-bemerkt-parkplatz-crash-nicht-94636162.html",
+      "detected_at": "2026-12-13T19:08:55+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/pullach-zeuge-beobachtet-unfallflucht-82-jaehrige-bemerkt-parkplatz-crash-nicht-94636162.html",
+      "link_text": "Zeuge beobachtet Unfallflucht: 82-Jährige bemerkt Parkplatz-Crash nicht",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/neuried-hermann-rarebell-scorpions-benefizkonzert-musikschule-li.3585667",
+      "detected_at": "2026-12-13T19:09:00+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/neuried-hermann-rarebell-scorpions-benefizkonzert-musikschule-li.3585667",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterhaching-schreckschusspistole-polizeieinsatz-spezialeinsatzkommando-bedrohung-li.3595443",
+      "detected_at": "2026-12-13T19:09:00+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterhaching-schreckschusspistole-polizeieinsatz-spezialeinsatzkommando-bedrohung-li.3595443",
+      "link_text": "",
       "status": "unprocessed"
     }
   ]
