@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T19:09:00+00:00",
+  "updated_at": "2026-12-16T00:26:25+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -14813,6 +14813,316 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterhaching-schreckschusspistole-polizeieinsatz-spezialeinsatzkommando-bedrohung-li.3595443",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75923&type=do",
+      "detected_at": "2026-12-16T00:25:32+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=75923&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:ris-feldkirchen-freigaben:https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76097&type=do",
+      "detected_at": "2026-12-16T00:25:32+00:00",
+      "source_id": "ris-feldkirchen-freigaben",
+      "source_name": "RIS Feldkirchen – Dokumente mit Freigabe",
+      "kind": "link_new",
+      "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/getfile.asp?id=76097&type=do",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/haushalt-2027-verabschiedet/",
+      "detected_at": "2026-12-16T00:25:39+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/haushalt-2027-verabschiedet/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/129-wohnungen-fuer-klinikpersonal/",
+      "detected_at": "2026-12-16T00:25:39+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/129-wohnungen-fuer-klinikpersonal/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/flaechen-effizient-nutzen-parkplatz-pv-erhaelt-auszeichnung-1/",
+      "detected_at": "2026-12-16T00:25:39+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/flaechen-effizient-nutzen-parkplatz-pv-erhaelt-auszeichnung-1/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/schutzkonzepte-fuer-sportvereine-gemeinsam-entwickeln/",
+      "detected_at": "2026-12-16T00:25:39+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/schutzkonzepte-fuer-sportvereine-gemeinsam-entwickeln/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-singt-erstmals-im-rudel-70-menschen-fuellen-die-buecherei-mit-weihnachtsliedern-94638379.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-singt-erstmals-im-rudel-70-menschen-fuellen-die-buecherei-mit-weihnachtsliedern-94638379.html",
+      "link_text": "Unterhaching singt erstmals im Rudel: 70 Menschen füllen die Bücherei mit Weihnachtsliedern",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/so-hart-trifft-der-taufkirchner-sparkurs-vereine-und-buerger-94638426.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/so-hart-trifft-der-taufkirchner-sparkurs-vereine-und-buerger-94638426.html",
+      "link_text": "Höhere Gebühren und gestrichene Kurse: So hart trifft der Taufkirchner Sparkurs Vereine und Bürger",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/airbags-loesen-aus-auffahrunfall-fordert-hohen-sachschaden-94639923.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/schaeftlarn-ort73337/airbags-loesen-aus-auffahrunfall-fordert-hohen-sachschaden-94639923.html",
+      "link_text": "Airbags lösen aus: Auffahrunfall fordert hohen Sachschaden",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/gabelstaplerfahrer-faehrt-vormittags-mit-promille-alkohol-im-blut-94639862.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/gabelstaplerfahrer-faehrt-vormittags-mit-promille-alkohol-im-blut-94639862.html",
+      "link_text": "Gabelstaplerfahrer fährt vormittags mit 1,1 Promille Alkohol im Blut",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unfall-in-unterhaching-21-jaehriger-fahrer-uebersieht-stoppschild-94639793.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unfall-in-unterhaching-21-jaehriger-fahrer-uebersieht-stoppschild-94639793.html",
+      "link_text": "Unfall in Unterhaching: 21-jähriger Fahrer übersieht Stoppschild",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/engerl-christkindlmarkt-in-feldkirchen-lachs-vom-offenen-feuer-war-der-hit-94638870.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/engerl-christkindlmarkt-in-feldkirchen-lachs-vom-offenen-feuer-war-der-hit-94638870.html",
+      "link_text": "Engerl-Christkindlmarkt in Feldkirchen: Lachs vom offenen Feuer war der Hit",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/grasbrunn-ort377335/grasbrunn-kindergarten-zuschuss-faellt-weg-aber-kita-gebuehren-bleiben-stabil-94638385.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/grasbrunn-ort377335/grasbrunn-kindergarten-zuschuss-faellt-weg-aber-kita-gebuehren-bleiben-stabil-94638385.html",
+      "link_text": "Kindergarten-Zuschuss fällt weg, aber Kita-Gebühren bleiben stabil",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/putzbrunn-kritik-am-standort-mcdonald-gegenueber-des-gymnasiums-abgelehnt-94638382.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/putzbrunn-ort29323/putzbrunn-kritik-am-standort-mcdonald-gegenueber-des-gymnasiums-abgelehnt-94638382.html",
+      "link_text": "Kritik am Standort: McDonald’s gegenüber von oberbayerischem Gymnasium abgelehnt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/kampf-gegen-ladensterben-hoehenkirchen-verlaengert-veraenderungssperre-an-der-rosenheimer-strasse-94636529.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/kampf-gegen-ladensterben-hoehenkirchen-verlaengert-veraenderungssperre-an-der-rosenheimer-strasse-94636529.html",
+      "link_text": "Kampf gegen Ladensterben: Gemeinde verlängert Veränderungssperre an der Rosenheimer Straße",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/argeter-dorfweihnacht-braucht-800-parkplaetze-sonst-gibt-es-2027-kein-fest-94636524.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/argeter-dorfweihnacht-braucht-800-parkplaetze-sonst-gibt-es-2027-kein-fest-94636524.html",
+      "link_text": "Argeter Dorfweihnacht braucht 800 Parkplätze – sonst gibt es 2027 kein Fest",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/eltern-konnten-kinder-kaum-sehen-gemeinderat-fordert-buehne-fuer-christkindlmarkt-94636526.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/eltern-konnten-kinder-kaum-sehen-gemeinderat-fordert-buehne-fuer-christkindlmarkt-94636526.html",
+      "link_text": "Eltern konnten Kinder kaum sehen: Gemeinderat fordert Bühne für Christkindlmarkt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-csu-buergermeister-und-spd-vorgaenger-enthuellen-gemeinsam-portraet-94636519.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-csu-buergermeister-und-spd-vorgaenger-enthuellen-gemeinsam-portraet-94636519.html",
+      "link_text": "CSU-Bürgermeister und SPD-Vorgänger enthüllen gemeinsam Porträt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/garchings-neuer-streetworker-meine-arbeit-beginnt-nach-dem-sport-94636520.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/garchings-neuer-streetworker-meine-arbeit-beginnt-nach-dem-sport-94636520.html",
+      "link_text": "„Garching ist nicht Berlin-Kreuzberg, aber...“: Neuer Streetworker tourt durch Stadt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/hachinger-bach-sanierung-kostet-jetzt-45-millionen-euro-94636514.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/hachinger-bach-sanierung-kostet-jetzt-45-millionen-euro-94636514.html",
+      "link_text": "Hachinger Bach: Sanierung kostet jetzt 3,45 Millionen Euro",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/afd-mann-ficht-stadtratswahl-in-haar-an-47-personen-vor-gericht-geladen-94636462.html",
+      "detected_at": "2026-12-16T00:26:20+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/afd-mann-ficht-stadtratswahl-in-haar-an-47-personen-vor-gericht-geladen-94636462.html",
+      "link_text": "AfD-Mann ficht Stadtratswahl in Haar an: 47 Personen vor Gericht geladen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/engerl-christkindlmarkt-in-feldkirchen-lachs-vom-offenen-feuer-war-der-hit-94638870.html",
+      "detected_at": "2026-12-16T00:26:21+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/engerl-christkindlmarkt-in-feldkirchen-lachs-vom-offenen-feuer-war-der-hit-94638870.html",
+      "link_text": "Engerl-Christkindlmarkt in Feldkirchen: Lachs vom offenen Feuer war der Hit",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-haar:https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/afd-mann-ficht-stadtratswahl-in-haar-an-47-personen-vor-gericht-geladen-94636462.html",
+      "detected_at": "2026-12-16T00:26:24+00:00",
+      "source_id": "merkur-haar",
+      "source_name": "Münchner Merkur – Haar",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/afd-mann-ficht-stadtratswahl-in-haar-an-47-personen-vor-gericht-geladen-94636462.html",
+      "link_text": "AfD-Mann ficht Stadtratswahl in Haar an: 47 Personen vor Gericht geladen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/taufkirchen-drei-haselnuesse-fuer-aschenbroedel-musical-kulturzentrum-familienmusical-li.3596311",
+      "detected_at": "2026-12-16T00:26:25+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/taufkirchen-drei-haselnuesse-fuer-aschenbroedel-musical-kulturzentrum-familienmusical-li.3596311",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/hohenbrunn-windenergie-flaechenpooling-arge-windenergie-landkreis-muenchen-suedost-windraeder-li.3596637",
+      "detected_at": "2026-12-16T00:26:25+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/hohenbrunn-windenergie-flaechenpooling-arge-windenergie-landkreis-muenchen-suedost-windraeder-li.3596637",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/landkreis-muenchen-kreisumlage-ismaning-kreistag-haushalt-li.3596335",
+      "detected_at": "2026-12-16T00:26:25+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/landkreis-muenchen-kreisumlage-ismaning-kreistag-haushalt-li.3596335",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/raunaechte-jahreswechsel-unterhaching-magie-brauchtum-interview-li.3583333",
+      "detected_at": "2026-12-16T00:26:25+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/raunaechte-jahreswechsel-unterhaching-magie-brauchtum-interview-li.3583333",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/ismaning-borkenkaefer-schaedlingsbefall-fichten-faellung-li.3596274",
+      "detected_at": "2026-12-16T00:26:25+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ismaning-borkenkaefer-schaedlingsbefall-fichten-faellung-li.3596274",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/buchtipps-weihnachten-muenchner-umland-krimi-kinderbuch-ratgeber-geschenke-li.3589149",
+      "detected_at": "2026-12-16T00:26:25+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/buchtipps-weihnachten-muenchner-umland-krimi-kinderbuch-ratgeber-geschenke-li.3589149",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-unterbiberg-wohnungen-quartier-anregungen-der-buerger-li.3594047",
+      "detected_at": "2026-12-16T00:26:25+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/neubiberg-unterbiberg-wohnungen-quartier-anregungen-der-buerger-li.3594047",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-waldumbau-eichen-klosterwald-maria-eich-naturschutz-li.3589201",
+      "detected_at": "2026-12-16T00:26:25+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-waldumbau-eichen-klosterwald-maria-eich-naturschutz-li.3589201",
       "link_text": "",
       "status": "unprocessed"
     }
