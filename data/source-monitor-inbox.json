@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:26:25+00:00",
+  "updated_at": "2026-12-16T15:26:22+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -15123,6 +15123,306 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-waldumbau-eichen-klosterwald-maria-eich-naturschutz-li.3589201",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:bn-kreisgruppe-muenchen:https://www.bn-muenchen.de/apfel-und-birkenpollenallergien-erfolgreich-therapieren/",
+      "detected_at": "2026-12-16T15:26:14+00:00",
+      "source_id": "bn-kreisgruppe-muenchen",
+      "source_name": "BUND Naturschutz – Kreisgruppe München",
+      "kind": "link_new",
+      "url": "https://www.bn-muenchen.de/apfel-und-birkenpollenallergien-erfolgreich-therapieren/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/weihnachtswichtel-25-prozent-der-frauen-kuemmern-sich-um-alles-nur-prozent-der-maenner-94642082.html",
+      "detected_at": "2026-12-16T15:26:18+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/weihnachtswichtel-25-prozent-der-frauen-kuemmern-sich-um-alles-nur-prozent-der-maenner-94642082.html",
+      "link_text": "Weihnachtswichtel im Trend: Warum vor allem Frauen begeistert sind",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/blaskapelle-hoehenkirchen-siegertsbrunn-braucht-noch-50-000-euro-fuer-neues-domizil-94640401.html",
+      "detected_at": "2026-12-16T15:26:18+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/blaskapelle-hoehenkirchen-siegertsbrunn-braucht-noch-50-000-euro-fuer-neues-domizil-94640401.html",
+      "link_text": "Blaskapelle Höhenkirchen-Siegertsbrunn braucht noch 50.000 Euro für neues Domizil",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/landkreis-muenchen-friert-personaletat-ein-das-kostet-zehn-prozent-der-stellen-94640593.html",
+      "detected_at": "2026-12-16T15:26:18+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/landkreis-muenchen-friert-personaletat-ein-das-kostet-zehn-prozent-der-stellen-94640593.html",
+      "link_text": "Landkreis München friert Personaletat ein – das kostet zehn Prozent der Stellen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/krampus-und-alpakas-christkindlmarkt-unterschleissheim-laeuft-noch-bis-20-dezember-94640417.html",
+      "detected_at": "2026-12-16T15:26:18+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/krampus-und-alpakas-christkindlmarkt-unterschleissheim-laeuft-noch-bis-20-dezember-94640417.html",
+      "link_text": "Krampus und Alpakas: Christkindlmarkt Unterschleißheim läuft noch bis 20. Dezember",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/?page=2",
+      "detected_at": "2026-12-16T15:26:18+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/?page=2",
+      "link_text": "Nächste Seite",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/140-seniorenwohnungen-in-feldkirchen-gemeinde-greift-zum-bauturbo-94501119.html",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/140-seniorenwohnungen-in-feldkirchen-gemeinde-greift-zum-bauturbo-94501119.html",
+      "link_text": "140 Seniorenwohnungen in Feldkirchen: Gemeinde greift zum Bauturbo",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/neues-landratsamt-muenchen-kostet-bis-zu-450-millionen-euro-94495659.html",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/neues-landratsamt-muenchen-kostet-bis-zu-450-millionen-euro-94495659.html",
+      "link_text": "Neues Landratsamt München kostet bis zu 450 Millionen Euro",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/brandschutz-umbau-scheitert-anderwerk-fehlen-14-parkplaetze-94488307.html",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/brandschutz-umbau-scheitert-anderwerk-fehlen-14-parkplaetze-94488307.html",
+      "link_text": "Brandschutz-Umbau scheitert: Anderwerk fehlen 14 Parkplätze",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchen-raeuber-bedroht-19-jaehrigen-mit-messer-und-fluechtet-mit-mehreren-tausend-euro-94484824.html",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchen-raeuber-bedroht-19-jaehrigen-mit-messer-und-fluechtet-mit-mehreren-tausend-euro-94484824.html",
+      "link_text": "Räuber bedroht 19-Jährigen mit Messer nach Bankbesuch in Feldkirchen und flüchtet mit mehreren tausend Euro",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/bewohner-im-urlaub-einbrecher-stiehlt-mehrere-tausend-euro-aus-wohnung-94467640.html",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/bewohner-im-urlaub-einbrecher-stiehlt-mehrere-tausend-euro-aus-wohnung-94467640.html",
+      "link_text": "Bewohner im Urlaub: Einbrecher stiehlt mehrere tausend Euro aus Wohnung",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchen-sb-baeckerei-darf-eroeffnen-aber-nur-wenn-betreiber-parkplatz-vertraege-vorlegt-94464638.html",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchen-sb-baeckerei-darf-eroeffnen-aber-nur-wenn-betreiber-parkplatz-vertraege-vorlegt-94464638.html",
+      "link_text": "SB-Bäckerei darf eröffnen – aber nur, wenn Betreiber Parkplatz-Verträge vorlegt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/salami-taktik-busunternehmen-ettenhuber-baut-36-zusaetzliche-wohnungen-fuer-fahrer-kritik-an-94460992.html",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/salami-taktik-busunternehmen-ettenhuber-baut-36-zusaetzliche-wohnungen-fuer-fahrer-kritik-an-94460992.html",
+      "link_text": "Busunternehmen Ettenhuber baut 36 zusätzliche Wohnungen für Fahrer – Kritik an „Salami-Taktik“",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchen-aerger-ueber-neue-parkregeln-anwohner-protest-gegen-konzept-der-gemeinde-94447851.html",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchen-aerger-ueber-neue-parkregeln-anwohner-protest-gegen-konzept-der-gemeinde-94447851.html",
+      "link_text": "Ärger über neue Parkregeln: Anwohner-Protest gegen Konzept der Gemeinde – „gab keine Notwendigkeit“",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/?page=2",
+      "detected_at": "2026-12-16T15:26:19+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/?page=2",
+      "link_text": "Nächste Seite",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/1070-schueler-draengen-auf-die-strasse-aschheim-macht-zwei-wege-zur-fahrradstrasse-94501122.html",
+      "detected_at": "2026-12-16T15:26:20+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/1070-schueler-draengen-auf-die-strasse-aschheim-macht-zwei-wege-zur-fahrradstrasse-94501122.html",
+      "link_text": "1070 Schüler drängen auf die Straße: Aschheim macht zwei Wege zur Fahrradstraße",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/90-millionen-euro-kaum-nutzen-471-neu-wird-nicht-gebaut-94499321.html",
+      "detected_at": "2026-12-16T15:26:20+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/90-millionen-euro-kaum-nutzen-471-neu-wird-nicht-gebaut-94499321.html",
+      "link_text": "Autobahnparallele „B471 neu“ ist endgültig vom Tisch",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/89-jaehriger-saegt-seifenkiste-um-und-faehrt-beim-svd-rennen-selbst-mit-94493556.html",
+      "detected_at": "2026-12-16T15:26:20+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/89-jaehriger-saegt-seifenkiste-um-und-faehrt-beim-svd-rennen-selbst-mit-94493556.html",
+      "link_text": "89-Jähriger sägt Seifenkiste um – und fährt beim SVD-Rennen selbst mit",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/?page=2",
+      "detected_at": "2026-12-16T15:26:20+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/?page=2",
+      "link_text": "Nächste Seite",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-kirchheim:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/bajuwarenhof-kirchheim-freiwillige-decken-schilfdach-wie-im-mittelalter-94499569.html",
+      "detected_at": "2026-12-16T15:26:21+00:00",
+      "source_id": "merkur-kirchheim",
+      "source_name": "Münchner Merkur – Kirchheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/bajuwarenhof-kirchheim-freiwillige-decken-schilfdach-wie-im-mittelalter-94499569.html",
+      "link_text": "Bajuwarenhof Kirchheim: Freiwillige decken Schilfdach wie im Mittelalter",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-kirchheim:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/cantate-kirche-kirchheim-ehepaar-teilt-sich-eine-pfarrerstelle-94499333.html",
+      "detected_at": "2026-12-16T15:26:21+00:00",
+      "source_id": "merkur-kirchheim",
+      "source_name": "Münchner Merkur – Kirchheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/cantate-kirche-kirchheim-ehepaar-teilt-sich-eine-pfarrerstelle-94499333.html",
+      "link_text": "Cantate-Kirche Kirchheim: Ehepaar teilt sich eine Pfarrerstelle",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-kirchheim:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/motorradfahrer-uebersieht-mofa-im-kreisverkehr-beide-verletzt-94478779.html",
+      "detected_at": "2026-12-16T15:26:21+00:00",
+      "source_id": "merkur-kirchheim",
+      "source_name": "Münchner Merkur – Kirchheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/motorradfahrer-uebersieht-mofa-im-kreisverkehr-beide-verletzt-94478779.html",
+      "link_text": "Motorradfahrer übersieht Mofa im Kreisverkehr – beide verletzt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-kirchheim:https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/?page=2",
+      "detected_at": "2026-12-16T15:26:21+00:00",
+      "source_id": "merkur-kirchheim",
+      "source_name": "Münchner Merkur – Kirchheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/?page=2",
+      "link_text": "Nächste Seite",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-haar:https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/?page=2",
+      "detected_at": "2026-12-16T15:26:21+00:00",
+      "source_id": "merkur-haar",
+      "source_name": "Münchner Merkur – Haar",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/?page=2",
+      "link_text": "Nächste Seite",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterfoehring-tauschschrank-buergerhaus-neuer-standort-li.3597370",
+      "detected_at": "2026-12-16T15:26:22+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterfoehring-tauschschrank-buergerhaus-neuer-standort-li.3597370",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/unfall-polizei-zeugen-graefelfing-radfahrer-li.3597255",
+      "detected_at": "2026-12-16T15:26:22+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unfall-polizei-zeugen-graefelfing-radfahrer-li.3597255",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/haar-stadtratswahl-wahlanfechtung-wahlwiederholung-afd-verwaltungsgericht-christoph-raetscher-li.3594368",
+      "detected_at": "2026-12-16T15:26:22+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/haar-stadtratswahl-wahlanfechtung-wahlwiederholung-afd-verwaltungsgericht-christoph-raetscher-li.3594368",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/interview-bayern-klischees-postkarten-ismaning-li.3581567",
+      "detected_at": "2026-12-16T15:26:22+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/interview-bayern-klischees-postkarten-ismaning-li.3581567",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberbayerischer-kulturpreis-barbara-yelin-juergen-kirner-bezirk-oberbayern-2027-li.3596312",
+      "detected_at": "2026-12-16T15:26:22+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberbayerischer-kulturpreis-barbara-yelin-juergen-kirner-bezirk-oberbayern-2027-li.3596312",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/willy-zielke-ausstellung-haar-nationalsozialismus-li.3589913",
+      "detected_at": "2026-12-16T15:26:22+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/willy-zielke-ausstellung-haar-nationalsozialismus-li.3589913",
       "link_text": "",
       "status": "unprocessed"
     }
