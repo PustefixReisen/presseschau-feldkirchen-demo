@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T10:59:40+00:00",
+  "updated_at": "2026-12-18T10:36:20+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -15513,6 +15513,186 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberschleissheim-quadro-nuevo-weihnachtskonzert-weltmusik-jazz-li.3597401",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:feldkirchen-aktuelle-meldungen:https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/afk-geothermie-waermepreise-2027",
+      "detected_at": "2026-12-18T10:35:56+00:00",
+      "source_id": "feldkirchen-aktuelle-meldungen",
+      "source_name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
+      "kind": "link_new",
+      "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen/afk-geothermie-waermepreise-2027",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:adfc-muenchen:https://muenchen.adfc.de/neuigkeit/radreisen-des-adfc-muenchen-2027-ab-100127-buchbar",
+      "detected_at": "2026-12-18T10:36:06+00:00",
+      "source_id": "adfc-muenchen",
+      "source_name": "ADFC München",
+      "kind": "link_new",
+      "url": "https://muenchen.adfc.de/neuigkeit/radreisen-des-adfc-muenchen-2027-ab-100127-buchbar",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:adfc-muenchen:https://muenchen.adfc.de/neuigkeit/treffen-fuer-radreisefans-profis-neulinge",
+      "detected_at": "2026-12-18T10:36:06+00:00",
+      "source_id": "adfc-muenchen",
+      "source_name": "ADFC München",
+      "kind": "link_new",
+      "url": "https://muenchen.adfc.de/neuigkeit/treffen-fuer-radreisefans-profis-neulinge",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:adfc-muenchen:https://muenchen.adfc.de/neuigkeit/radreisevortrag-radfahren-am-rhein-und-in-diversen-seitentaelern",
+      "detected_at": "2026-12-18T10:36:06+00:00",
+      "source_id": "adfc-muenchen",
+      "source_name": "ADFC München",
+      "kind": "link_new",
+      "url": "https://muenchen.adfc.de/neuigkeit/radreisevortrag-radfahren-am-rhein-und-in-diversen-seitentaelern",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/taufkirchen-nach-entwidmung-der-jerusamlekirche-macht-jetzt-kita-kinderplanet-dicht-94644608.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/taufkirchen-nach-entwidmung-der-jerusamlekirche-macht-jetzt-kita-kinderplanet-dicht-94644608.html",
+      "link_text": "Kita „Kinderplanet“ macht dicht – wie es mit der Jerusalemkirche weitergeht, ist unklar",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/schaeftlarn-droht-abzuwandern-pullach-kaempft-um-seine-mittelschule-94644264.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/schaeftlarn-droht-abzuwandern-pullach-kaempft-um-seine-mittelschule-94644264.html",
+      "link_text": "Schäftlarn droht abzuwandern: Pullach kämpft um seine Mittelschule",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/neubiberg-ersetzt-feuerwerk-durch-lasershow-auf-dem-rathausplatz-94644256.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/neubiberg-ersetzt-feuerwerk-durch-lasershow-auf-dem-rathausplatz-94644256.html",
+      "link_text": "Neubiberg ersetzt Feuerwerk durch Lasershow auf dem Rathausplatz",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/kanal-bruecke-in-garching-soll-fuer-radfahrer-verbreitert-werden-94644494.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/kanal-bruecke-in-garching-soll-fuer-radfahrer-verbreitert-werden-94644494.html",
+      "link_text": "„Schönster Radweg in Garching“: Kanal-Brücke soll verbreitert werden",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/drittes-frauenhaus-im-landkreis-300-000-euro-fehlen-schon-jetzt-94644401.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/drittes-frauenhaus-im-landkreis-300-000-euro-fehlen-schon-jetzt-94644401.html",
+      "link_text": "Drittes Frauenhaus im Landkreis München? 300.000 Euro fehlen schon jetzt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/ismaning-passauer-hoellengeister-reissen-leonie-mit-nur-ein-kleines-bisschen-gruselig-94642277.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/ismaning-passauer-hoellengeister-reissen-leonie-mit-nur-ein-kleines-bisschen-gruselig-94642277.html",
+      "link_text": "Passauer Höllengeister reißen Leonie (6) mit: „Nur ein kleines bisschen gruselig\"",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/nach-zwoelf-jahren-im-gemeinderat-caroline-voit-legt-ihr-mandat-nieder-94642177.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/nach-zwoelf-jahren-im-gemeinderat-caroline-voit-legt-ihr-mandat-nieder-94642177.html",
+      "link_text": "Nach zwölf Jahren im Gemeinderat: Caroline Voit legt ihr Mandat nieder",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/gemeinde-plant-windraeder-kein-gebiet-liegt-auf-eigenem-boden-94642215.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/gemeinde-plant-windraeder-kein-gebiet-liegt-auf-eigenem-boden-94642215.html",
+      "link_text": "Gemeinde plant Windräder – aber kein einziges Vorranggebiet liegt auf eigenem Boden",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/zucchini-sistaz-singen-weihnachtslieder-rueckwaerts-und-der-chor-wird-besser-94642456.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/zucchini-sistaz-singen-weihnachtslieder-rueckwaerts-und-der-chor-wird-besser-94642456.html",
+      "link_text": "Zucchini Sistaz singen Weihnachtslieder rückwärts",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/80-meter-lange-fluegel-kommen-noch-windrad-transport-durchs-wuermtal-war-massarbeit-94640077.html",
+      "detected_at": "2026-12-18T10:36:15+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/80-meter-lange-fluegel-kommen-noch-windrad-transport-durchs-wuermtal-war-massarbeit-94640077.html",
+      "link_text": "Windrad-Türme rollen an: Transport durchs Würmtal war Maßarbeit",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/pullach-susanna-tausendfreund-untreue-durchsuchung-staatsanwaltschaft-li.3597220",
+      "detected_at": "2026-12-18T10:36:20+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/pullach-susanna-tausendfreund-untreue-durchsuchung-staatsanwaltschaft-li.3597220",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/immobilienpreise-muenchner-umland-ebersberg-dachau-erding-freising-starnberg-bad-toelz-wolfratshausen-fuerstenfeldbruck-landkreis-muenchen-li.3595738",
+      "detected_at": "2026-12-18T10:36:20+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/immobilienpreise-muenchner-umland-ebersberg-dachau-erding-freising-starnberg-bad-toelz-wolfratshausen-fuerstenfeldbruck-landkreis-muenchen-li.3595738",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/ki-weihnachten-chatgpt-studie-neubiberg-li.3596925",
+      "detected_at": "2026-12-18T10:36:20+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ki-weihnachten-chatgpt-studie-neubiberg-li.3596925",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/wiebke-hoenicke-verteidigungsfaehigkeit-bundeswehr-neubiberg-gesellschaft-krieg-interview-li.3580262",
+      "detected_at": "2026-12-18T10:36:20+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/wiebke-hoenicke-verteidigungsfaehigkeit-bundeswehr-neubiberg-gesellschaft-krieg-interview-li.3580262",
       "link_text": "",
       "status": "unprocessed"
     }
