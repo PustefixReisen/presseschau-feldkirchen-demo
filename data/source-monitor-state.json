@@ -5,7 +5,7 @@
       "name": "Gemeinde Feldkirchen – Nachrichten aus dem Bauamt",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:20+00:00",
+      "last_success_at": "2026-12-20T10:10:56+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "ab8e6a3a637b8895ae603b2aadafbf5f55e2c5ca1729d89d888c8798b799cc99",
@@ -26,7 +26,7 @@
       "name": "Gemeinde Feldkirchen – Neues Parkraumkonzept",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:23+00:00",
+      "last_success_at": "2026-12-20T10:10:59+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "0c75d044a71a07cbc908c7cddc3f16b54b98f81337cc7b5d6fc56a74c2ec7335",
@@ -448,7 +448,7 @@
           "content_type": "application/pdf",
           "bytes": 1472041,
           "sha256": "4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
-          "checked_at": "2026-12-19T10:05:23+00:00"
+          "checked_at": "2026-12-20T10:10:59+00:00"
         }
       },
       "error": null
@@ -457,11 +457,11 @@
       "name": "Landkreis München",
       "url": "https://www.landkreis-muenchen.de/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:25+00:00",
+      "last_success_at": "2026-12-20T10:11:00+00:00",
       "final_url": "https://www.landkreis-muenchen.de/",
       "content_type": "text/html; charset=utf-8",
       "page_sha256": "91cb28e9d2e74add9ee4a93d662de941d6c9e3ff53403d322b580a646bf52b79",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://www.landkreis-muenchen.de/": {
@@ -736,18 +736,18 @@
       "name": "Autobahn GmbH – Südbayern",
       "url": "https://www.autobahn.de/die-autobahn/niederlassungen/suedbayern",
       "priority": "topic",
-      "last_attempt_at": "2026-12-19T10:05:25+00:00",
+      "last_attempt_at": "2026-12-20T10:11:00+00:00",
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     "adfc-muenchen": {
       "name": "ADFC München",
       "url": "https://muenchen.adfc.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-19T10:05:27+00:00",
+      "last_success_at": "2026-12-20T10:11:01+00:00",
       "final_url": "https://muenchen.adfc.de/",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "7746ee6602c0ab37c398814f82a5b3baf08233f034bd3abce78c9008db72fcf6",
-      "page_changed": false,
+      "page_sha256": "231b571f86f8ebafff88fe1ba37f65fc0d83435eae5bc6899b7109e871da1012",
+      "page_changed": true,
       "first_seen": false,
       "links": {
         "https://muenchen.adfc.de/presse": {
@@ -944,17 +944,18 @@
         }
       },
       "documents": {},
-      "error": null
+      "error": "URLError: <urlopen error timed out>",
+      "last_attempt_at": "2026-12-20T10:11:37+00:00"
     },
     "bi-afk": {
       "name": "BI-AFK",
       "url": "https://www.bi-afk.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-19T10:05:35+00:00",
+      "last_success_at": "2026-12-20T10:11:39+00:00",
       "final_url": "https://bi-afk.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "56981d2254a066a9b37a5ca88dd827bf63c3cf7f6699e643b065fd88ccf63de9",
-      "page_changed": false,
+      "page_sha256": "f849f94704f4da4ce613bda35e20ef9decef2262f3b87fcdf67ee4509fc3e655",
+      "page_changed": true,
       "first_seen": false,
       "links": {
         "https://bi-afk.de/": {
@@ -995,6 +996,9 @@
         },
         "https://bi-afk.de/sz-2025-03-16/": {
           "text": "SZ-2025-03-16"
+        },
+        "https://bi-afk.de/aktuelles/dez-2026-1-bm-bi-afk/": {
+          "text": "Dez 2026 1. BM - BI-AFK"
         },
         "https://bi-afk.de/aktuelles/nov-2026-demonstration/": {
           "text": "Nov. 2026 Demonstration"
@@ -1042,7 +1046,7 @@
           "content_type": "application/pdf",
           "bytes": 149466,
           "sha256": "f0ce9eb0a26c6e4bafbce93352128b32ede6a1a841c241d07be53c69c0f4b695",
-          "checked_at": "2026-12-19T10:05:35+00:00"
+          "checked_at": "2026-12-20T10:11:39+00:00"
         }
       },
       "error": null
@@ -1051,10 +1055,10 @@
       "name": "RIS Feldkirchen – Dokumente mit Freigabe",
       "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:16+00:00",
+      "last_success_at": "2026-12-20T10:10:53+00:00",
       "final_url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "content_type": "text/html; Charset=utf-8",
-      "page_sha256": "c2557a55df65f3b65c457a5e9c4962337db376577d244444fff3edc664e49b44",
+      "page_sha256": "bd6028ae778d7cf54f756b00c1d1153c29d13097bc3bf3bbe4981e399e820d77",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1078,27 +1082,27 @@
       "name": "Münchner Merkur – Landkreis München",
       "url": "https://www.merkur.de/lokales/muenchen-lk/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:37+00:00",
+      "last_success_at": "2026-12-20T10:11:41+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/",
       "content_type": "text/html",
-      "page_sha256": "4b53efa3fa4daa4959f3ecf5b72096f7cc1313cf110dc7bac1f08da1ec49ed12",
+      "page_sha256": "e87daeaa6c8340445dcf4fdc44e2b32edd70c1cce32b58d52f6388541c6e91b3",
       "page_changed": true,
       "first_seen": false,
       "links": {
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": ""
         },
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/83-jaehriger-aus-unterhaching-schreibt-familienbuch-und-verraet-fc-bayern-geheimnis-94646124.html": {
+          "text": "83-Jähriger aus Unterhaching schreibt Familienbuch – und verrät FC-Bayern-Geheimnis"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/a8-bei-brunnthal-unfall-mit-fuenf-autos-im-ferienverkehr-94647211.html": {
+          "text": "Karambolage mit 100 km/h: Fünf Autos in Unfall auf A8 bei München verwickelt – Zwei Personen verletzt"
+        },
         "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/unfall-auf-a99-bei-brunnthal-vollsperrung-am-kreuz-muenchen-sued-94646945.html": {
           "text": "Mit Kindern an Bord: Autofahrer rammt Transporter auf A99 bei München – Bub (10) verletzt"
         },
         "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/polizei-durchsucht-rathaus-pullach-und-wohnung-von-ex-buergermeisterin-tausendfreund-94646485.html": {
           "text": "Verdacht der Untreue: Polizei durchsucht Rathaus und Wohnung von Ex-Bürgermeisterin Tausendfreund"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/lebensgefahr-fuer-laien-lka-demonstriert-kraft-illegaler-boeller-94646296.html": {
-          "text": "Lebensgefahr für Laien – LKA demonstriert Kraft illegaler Böller"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/weihnachtswichtel-xaver-wird-geblitzt-und-verwuestet-die-kueche-94646125.html": {
-          "text": "Rentier von Weihnachtswichtel Xaver wird geblitzt"
         },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/": {
           "text": "Aschheim"
@@ -1178,6 +1182,12 @@
         "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
           "text": "Unterhaching"
         },
+        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/lebensgefahr-fuer-laien-lka-demonstriert-kraft-illegaler-boeller-94646296.html": {
+          "text": "Lebensgefahr für Laien – LKA demonstriert Kraft illegaler Böller"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/weihnachtswichtel-xaver-wird-geblitzt-und-verwuestet-die-kueche-94646125.html": {
+          "text": "Rentier von Weihnachtswichtel Xaver wird geblitzt"
+        },
         "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/leibstrasse-haar-stadtrat-opfert-drei-baeume-fuer-breite-einfahrt-94644282.html": {
           "text": "Leibstraße: Stadtrat opfert drei Bäume für breite Einfahrt"
         },
@@ -1235,12 +1245,6 @@
         "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/krampus-und-alpakas-christkindlmarkt-unterschleissheim-laeuft-noch-bis-20-dezember-94640417.html": {
           "text": "Krampus und Alpakas: Christkindlmarkt Unterschleißheim läuft noch bis 20. Dezember"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/hoehenkirchen-siegertsbrunn-ort100556/blaskapelle-hoehenkirchen-siegertsbrunn-braucht-noch-50-000-euro-fuer-neues-domizil-94640401.html": {
-          "text": "Blaskapelle Höhenkirchen-Siegertsbrunn braucht noch 50.000 Euro für neues Domizil"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/landkreis-muenchen-friert-personaletat-ein-das-kostet-zehn-prozent-der-stellen-94640593.html": {
-          "text": "Landkreis München friert Personaletat ein – das kostet zehn Prozent der Stellen"
-        },
         "https://www.merkur.de/lokales/muenchen-lk/?page=2": {
           "text": "Nächste Seite"
         }
@@ -1252,10 +1256,10 @@
       "name": "Münchner Merkur – Feldkirchen",
       "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:38+00:00",
+      "last_success_at": "2026-12-20T10:11:42+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "content_type": "text/html",
-      "page_sha256": "b2ba7b092824ce8e7833c38af973c2e7baa9d8a23a28c72b49845a405b1642f2",
+      "page_sha256": "c835ef11ee8e6b972fe1d59930ed35b3b7a63b0d9a97fced170e28060b8619ab",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1351,10 +1355,10 @@
       "name": "Münchner Merkur – Aschheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:39+00:00",
+      "last_success_at": "2026-12-20T10:11:43+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "content_type": "text/html",
-      "page_sha256": "649e558e02c37e5501b6e637f1dfb9405be3e71b14308cfced0f51e39261caaa",
+      "page_sha256": "71fd70bf433f4866c50770992e03346146cddab38c1a367b23787b6945823e93",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1450,10 +1454,10 @@
       "name": "Münchner Merkur – Kirchheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:40+00:00",
+      "last_success_at": "2026-12-20T10:11:44+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "content_type": "text/html",
-      "page_sha256": "092f32e74879ae18ab9b00508fac6395f225e7c98bb8c66c928973fddddf734b",
+      "page_sha256": "357870970617fc56d4a69d5409dedde9cc58c419ddfd88a5a64ddfc1c35a2f9d",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1549,10 +1553,10 @@
       "name": "Münchner Merkur – Haar",
       "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:42+00:00",
+      "last_success_at": "2026-12-20T10:11:45+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "content_type": "text/html",
-      "page_sha256": "f8e931e1171444474187ef70f3c088685620946b0b242a150247fa3b4eaaefba",
+      "page_sha256": "e10238ec4fe98a6f0ea4c9c989f67739d77348d67bf18f54b51c3b11d384c41c",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1648,7 +1652,7 @@
       "name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
       "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:18+00:00",
+      "last_success_at": "2026-12-20T10:10:54+00:00",
       "final_url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "97caf13cbe339667c9061c26837b5e40f9217b4b2166650d52986f2b1f5d9dfc",
@@ -1717,7 +1721,7 @@
       "name": "BENG eG – Bürgerenergie und Energieprojekte",
       "url": "https://www.beng-eg.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-19T10:05:36+00:00",
+      "last_success_at": "2026-12-20T10:11:40+00:00",
       "final_url": "https://www.beng-eg.de/",
       "content_type": "text/html; charset=UTF-8",
       "page_sha256": "5b3fd232282ab6e1dcb1231627d4336e32a3c23449bf3dd16c45fa96ca1f7cb8",
@@ -1738,13 +1742,16 @@
       "name": "Süddeutsche Zeitung – Landkreis München",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-19T10:05:42+00:00",
+      "last_success_at": "2026-12-20T10:11:45+00:00",
       "final_url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "61261e9702ec201f92e451b7d73d73a27d894a33839e150ba3e6f58c540ef08b",
+      "page_sha256": "ee139561d71d8cfbdbfe39f482cdbf5b69f6bddf428f9d587ad0dbb7b7301b1b",
       "page_changed": true,
       "first_seen": false,
       "links": {
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/silvesterkonzert-haar-ensemble-haar-br-symphonieorchester-kontrabass-li.3598543": {
+          "text": ""
+        },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/pullach-tausendfreund-ermittlungen-kolumne-kreis-und-quer-li.3597878": {
           "text": ""
         },
@@ -1888,14 +1895,11 @@
         },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/sviatoslav-shved-unterhaching-ukraine-turnen-kiew-li.3585639": {
           "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/pullach-kehrfahrzeug-diesel-gruene-gemeinderat-li.3588366": {
-          "text": ""
         }
       },
       "documents": {},
       "error": null
     }
   },
-  "last_run_at": "2026-12-19T10:05:42+00:00"
+  "last_run_at": "2026-12-20T10:11:45+00:00"
 }

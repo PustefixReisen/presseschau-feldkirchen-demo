@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T10:05:42+00:00",
+  "updated_at": "2026-12-20T10:11:45+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -15843,6 +15843,46 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/bundeswehr-wiebke-hoenicke-verteidigungsfaehigkeit-neubiberg-gesellschaft-krieg-interview-li.3580262",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:bi-afk:https://bi-afk.de/aktuelles/dez-2026-1-bm-bi-afk/",
+      "detected_at": "2026-12-20T10:11:39+00:00",
+      "source_id": "bi-afk",
+      "source_name": "BI-AFK",
+      "kind": "link_new",
+      "url": "https://bi-afk.de/aktuelles/dez-2026-1-bm-bi-afk/",
+      "link_text": "Dez 2026 1. BM - BI-AFK",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/83-jaehriger-aus-unterhaching-schreibt-familienbuch-und-verraet-fc-bayern-geheimnis-94646124.html",
+      "detected_at": "2026-12-20T10:11:41+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/83-jaehriger-aus-unterhaching-schreibt-familienbuch-und-verraet-fc-bayern-geheimnis-94646124.html",
+      "link_text": "83-Jähriger aus Unterhaching schreibt Familienbuch – und verrät FC-Bayern-Geheimnis",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/a8-bei-brunnthal-unfall-mit-fuenf-autos-im-ferienverkehr-94647211.html",
+      "detected_at": "2026-12-20T10:11:41+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/a8-bei-brunnthal-unfall-mit-fuenf-autos-im-ferienverkehr-94647211.html",
+      "link_text": "Karambolage mit 100 km/h: Fünf Autos in Unfall auf A8 bei München verwickelt – Zwei Personen verletzt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/silvesterkonzert-haar-ensemble-haar-br-symphonieorchester-kontrabass-li.3598543",
+      "detected_at": "2026-12-20T10:11:45+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/silvesterkonzert-haar-ensemble-haar-br-symphonieorchester-kontrabass-li.3598543",
       "link_text": "",
       "status": "unprocessed"
     }
