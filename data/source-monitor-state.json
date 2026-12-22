@@ -5,7 +5,7 @@
       "name": "Gemeinde Feldkirchen – Nachrichten aus dem Bauamt",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:52:58+00:00",
+      "last_success_at": "2026-12-22T11:40:33+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "ab8e6a3a637b8895ae603b2aadafbf5f55e2c5ca1729d89d888c8798b799cc99",
@@ -26,7 +26,7 @@
       "name": "Gemeinde Feldkirchen – Neues Parkraumkonzept",
       "url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:53:01+00:00",
+      "last_success_at": "2026-12-22T11:40:37+00:00",
       "final_url": "https://www.feldkirchen.de/bauen/nachrichten-aus-dem-bauamt/neues-parkraumkonzept-in-feldkirchen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "0c75d044a71a07cbc908c7cddc3f16b54b98f81337cc7b5d6fc56a74c2ec7335",
@@ -448,7 +448,7 @@
           "content_type": "application/pdf",
           "bytes": 1472041,
           "sha256": "4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
-          "checked_at": "2026-12-21T11:53:01+00:00"
+          "checked_at": "2026-12-22T11:40:37+00:00"
         }
       },
       "error": null
@@ -457,10 +457,10 @@
       "name": "Landkreis München",
       "url": "https://www.landkreis-muenchen.de/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:53:02+00:00",
+      "last_success_at": "2026-12-22T11:40:38+00:00",
       "final_url": "https://www.landkreis-muenchen.de/",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "f622b5c8d0469eae9e8c270fd2f1a83e8a874e54b754c7ea407f97442b5d9103",
+      "page_sha256": "4bb8f608b490fa2788746fbfd961a2b4d185415c5c5912a9b6482a5fdb796556",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -632,6 +632,15 @@
         "https://www.landkreis-muenchen.de/themen/freizeit-kultur-sport/kultur/kulturvereinigung-im-landkreis-muenchen/": {
           "text": "Kultur"
         },
+        "https://www.landkreis-muenchen.de/artikel/gemeinsam-zu-einem-inklusiveren-landkreis/": {
+          "text": ""
+        },
+        "https://www.landkreis-muenchen.de/artikel/amtsblatt-46-2026/": {
+          "text": ""
+        },
+        "https://www.landkreis-muenchen.de/artikel/zukunftsozial-eine-messe-die-durch-den-landkreis-wandert/": {
+          "text": ""
+        },
         "https://www.landkreis-muenchen.de/artikel/haushalt-2027-verabschiedet/": {
           "text": ""
         },
@@ -657,15 +666,6 @@
           "text": ""
         },
         "https://www.landkreis-muenchen.de/artikel/fortschreibung-des-aktionsplans-fuer-die-belange-von-menschen-mit-behinderung-in-der-region-3/": {
-          "text": ""
-        },
-        "https://www.landkreis-muenchen.de/artikel/humor-der-barrieren-ueberwindet/": {
-          "text": ""
-        },
-        "https://www.landkreis-muenchen.de/artikel/drei-klassen-aus-dem-landkreis-muenchen-sind-mvv-sieger/": {
-          "text": ""
-        },
-        "https://www.landkreis-muenchen.de/artikel/amtsblatt-44-2026/": {
           "text": ""
         },
         "https://www.landkreis-muenchen.de/list/1/": {
@@ -736,17 +736,17 @@
       "name": "Autobahn GmbH – Südbayern",
       "url": "https://www.autobahn.de/die-autobahn/niederlassungen/suedbayern",
       "priority": "topic",
-      "last_attempt_at": "2026-12-21T11:53:02+00:00",
+      "last_attempt_at": "2026-12-22T11:40:39+00:00",
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     "adfc-muenchen": {
       "name": "ADFC München",
       "url": "https://muenchen.adfc.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-21T11:53:04+00:00",
+      "last_success_at": "2026-12-22T11:40:40+00:00",
       "final_url": "https://muenchen.adfc.de/",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "61dfdfd5fb069e92fb101e570cfa11ec820e2b5930f017e7088b56be15c8c6e5",
+      "page_sha256": "b06fcc0cafaeae34a3c11744a8fe13393c8f5333bed6933382d2dbd9b9076270",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -830,10 +830,10 @@
       "name": "BUND Naturschutz – Kreisgruppe München",
       "url": "https://bn-muenchen.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-21T11:53:06+00:00",
+      "last_success_at": "2026-12-22T11:40:45+00:00",
       "final_url": "https://www.bn-muenchen.de/",
       "content_type": "text/html; charset=UTF-8",
-      "page_sha256": "b45c386801f53fd63656062fd72156fdd5d45fdc09ffa629260b2a8c28f8e87a",
+      "page_sha256": "64b49fcc9323064317a84b3ebd9a28e38421f29f271211dc1b59100fdba1c0fb",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -885,16 +885,16 @@
         "https://www.bn-muenchen.de/category/aktuelles/": {
           "text": "Alle Meldungen"
         },
-        "https://www.bn-muenchen.de/apfel-und-birkenpollenallergien-erfolgreich-therapieren/": {
+        "https://www.bn-muenchen.de/frohe-weihnachten/": {
           "text": ""
         },
         "https://www.bn-muenchen.de/category/allgemein/": {
           "text": "Allgemein"
         },
-        "https://www.bn-muenchen.de/unsere-werberinnen-sind-unterwegs/": {
+        "https://www.bn-muenchen.de/apfel-und-birkenpollenallergien-erfolgreich-therapieren/": {
           "text": ""
         },
-        "https://www.bn-muenchen.de/entdecken-sie-unserer-aktuelle-muenchner-natur-umwelt/": {
+        "https://www.bn-muenchen.de/unsere-werberinnen-sind-unterwegs/": {
           "text": ""
         },
         "https://www.bn-muenchen.de/1099-2/": {
@@ -950,11 +950,11 @@
       "name": "BI-AFK",
       "url": "https://www.bi-afk.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-21T11:53:09+00:00",
+      "last_success_at": "2026-12-22T11:40:49+00:00",
       "final_url": "https://bi-afk.de/",
       "content_type": "text/html; charset=UTF-8",
       "page_sha256": "eaef1f9d0ca70996edbeed6835b0fe5edfbc7031732cb19f28eeef2aac16611b",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://bi-afk.de/": {
@@ -1045,7 +1045,7 @@
           "content_type": "application/pdf",
           "bytes": 149466,
           "sha256": "f0ce9eb0a26c6e4bafbce93352128b32ede6a1a841c241d07be53c69c0f4b695",
-          "checked_at": "2026-12-21T11:53:09+00:00"
+          "checked_at": "2026-12-22T11:40:49+00:00"
         }
       },
       "error": null
@@ -1054,10 +1054,10 @@
       "name": "RIS Feldkirchen – Dokumente mit Freigabe",
       "url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:52:55+00:00",
+      "last_success_at": "2026-12-22T11:40:29+00:00",
       "final_url": "https://buergerinfo-feldkirchen.digitalfabrix.de/do0040.asp",
       "content_type": "text/html; Charset=utf-8",
-      "page_sha256": "f5e89b3d4d899fce08545d226b7fb6b4e2d2d4dcd8c1fa0a36aa8b18fea00292",
+      "page_sha256": "eb3c97b1282b91d62da586d489ad3f2b365cd05870ffc88b69e13ade1d31ca7f",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1081,27 +1081,27 @@
       "name": "Münchner Merkur – Landkreis München",
       "url": "https://www.merkur.de/lokales/muenchen-lk/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:53:10+00:00",
+      "last_success_at": "2026-12-22T11:40:51+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/",
       "content_type": "text/html",
-      "page_sha256": "bf5572f483b2ebf35b97ad36e7f87fa8d4ea5de80ddf909259d51de5c68f4659",
+      "page_sha256": "850595414712205edd67fc4ec3682da2c32243149f2b14ca9e4a461d5a296d96",
       "page_changed": true,
       "first_seen": false,
       "links": {
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": ""
         },
-        "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/ismaning-betrunkener-berufskraftfahrer-mit-54-promille-frau-verfolgt-ihn-bis-muenchen-94648913.html": {
-          "text": "Betrunkener Berufskraftfahrer mit 1,54 Promille: Frau verfolgt ihn durch den Landkreis"
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-streicht-foerderprogramm-das-seit-1994-lief-200-000-euro-ersparnis-94649372.html": {
+          "text": "Aschheim streicht Förderprogramm, das seit 1994 lief – 200.000 Euro Ersparnis"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-verbietet-ferienvermietung-ab-acht-wochen-bussgeld-bis-500-000-euro-94648848.html": {
-          "text": "Unterschleißheim verbietet Ferienvermietung ab acht Wochen – Bußgeld bis 500.000 Euro"
+        "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-sport-forster-wird-50-2500-paar-ski-pro-saison-durchlaufen-service-im-keller-94649771.html": {
+          "text": "Sport Forster wird 50: 2500 Paar Ski pro Saison durchlaufen Service im Keller"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/autobahnkreuz-muenchen-sued-inder-43-kracht-betrunken-in-leitplanke-94648796.html": {
-          "text": "Autobahnkreuz München-Süd: Inder (43) kracht betrunken in Leitplanke"
+        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchner-weihnachtshaus-leuchtet-fuer-kinderhospiz-94649369.html": {
+          "text": "Feldkirchner Weihnachtshaus leuchtet für Kinderhospiz"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-seit-40-jahren-baut-peter-stilling-81-an-krippe-mit-190-figuren-94647607.html": {
-          "text": "Seit 40 Jahren baut Peter Stilling (81) an Krippe mit 190 Figuren"
+        "https://www.merkur.de/lokales/muenchen-lk/roboter-sitzt-in-der-klasse-spendenaktion-kauft-krebskranken-kindern-schulavatar-94649365.html": {
+          "text": "Roboter sitzt in der Klasse: Spendenaktion kauft krebskranken Kindern Schulavatar"
         },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/": {
           "text": "Aschheim"
@@ -1181,8 +1181,35 @@
         "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/": {
           "text": "Unterhaching"
         },
+        "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/petition-bringt-nichts-aying-kann-100-euro-kita-zuschuss-nicht-uebernehmen-94649360.html": {
+          "text": "Petition bringt nichts: Aying kann 100-Euro-Kita-Zuschuss nicht übernehmen"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/trotz-millionenentlastung-finanznot-bei-landkreis-kommunen-bleibt-94649499.html": {
+          "text": "Trotz Millionen-Entlastung: Finanznot bei Landkreis-Kommunen bleibt"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/stephaniritt-oberhaching-90-pferde-umrunden-am-26-dezember-die-kirche-94649444.html": {
+          "text": "Stephaniritt: 90 Pferde umrunden am 26. Dezember die Kirche"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/muenchner-christkindlmarkt-3000-tassen-weg-sauerlach-feiert-erfolg-94647816.html": {
+          "text": "3000 Tassen einfach eingesteckt: Warum Sauerlachs Glühweinstand ein voller Erfolg ist"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/sechsstelliger-schaden-bei-kellerbrand-in-ottobrunn-reihenhaus-unbewohnbar-94648991.html": {
+          "text": "Sechsstelliger Schaden bei Kellerbrand in Ottobrunn: Reihenhaus unbewohnbar"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/ismaning-betrunkener-berufskraftfahrer-mit-54-promille-frau-verfolgt-ihn-bis-muenchen-94648913.html": {
+          "text": "Betrunkener Berufskraftfahrer mit 1,54 Promille: Frau verfolgt ihn durch den Landkreis"
+        },
         "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/bauturbo-genehmigt-aus-zwei-werden-sechs-wohnungen-in-unterschleissheim-94648856.html": {
           "text": "Bauturbo genehmigt: Aus zwei werden sechs Wohnungen in Unterschleißheim"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-verbietet-ferienvermietung-ab-acht-wochen-bussgeld-bis-500-000-euro-94648848.html": {
+          "text": "Unterschleißheim verbietet Ferienvermietung ab acht Wochen – Bußgeld bis 500.000 Euro"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/autobahnkreuz-muenchen-sued-inder-43-kracht-betrunken-in-leitplanke-94648796.html": {
+          "text": "Autobahnkreuz München-Süd: Inder (43) kracht betrunken in Leitplanke"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-seit-40-jahren-baut-peter-stilling-81-an-krippe-mit-190-figuren-94647607.html": {
+          "text": "Seit 40 Jahren baut Peter Stilling (81) an Krippe mit 190 Figuren"
         },
         "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-flughafen-muenchen-streut-gurkensole-statt-salz-develey-ingenieur-ausgezeichnet-94647609.html": {
           "text": "Flughafen München streut Gurkensole statt Salz – Develey-Ingenieur ausgezeichnet"
@@ -1205,44 +1232,17 @@
         "https://www.merkur.de/lokales/muenchen-lk/brunnthal-ort377264/unfall-auf-a99-bei-brunnthal-vollsperrung-am-kreuz-muenchen-sued-94646945.html": {
           "text": "Mit Kindern an Bord: Autofahrer rammt Transporter auf A99 bei München – Bub (10) verletzt"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/polizei-durchsucht-rathaus-pullach-und-wohnung-von-ex-buergermeisterin-tausendfreund-94646485.html": {
-          "text": "Verdacht der Untreue: Polizei durchsucht Rathaus und Wohnung von Ex-Bürgermeisterin Tausendfreund"
-        },
         "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/lebensgefahr-fuer-laien-lka-demonstriert-kraft-illegaler-boeller-94646296.html": {
           "text": "Lebensgefahr für Laien – LKA demonstriert Kraft illegaler Böller"
         },
         "https://www.merkur.de/lokales/muenchen-lk/strasslach-dingharting-ort377277/weihnachtswichtel-xaver-wird-geblitzt-und-verwuestet-die-kueche-94646125.html": {
           "text": "Rentier von Weihnachtswichtel Xaver wird geblitzt"
         },
+        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/polizei-durchsucht-rathaus-pullach-und-wohnung-von-ex-buergermeisterin-tausendfreund-94646485.html": {
+          "text": "Verdacht der Untreue: Polizei durchsucht Rathaus und Wohnung von Ex-Bürgermeisterin Tausendfreund"
+        },
         "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/leibstrasse-haar-stadtrat-opfert-drei-baeume-fuer-breite-einfahrt-94644282.html": {
           "text": "Leibstraße: Stadtrat opfert drei Bäume für breite Einfahrt"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/haar-mathe-klausur-am-naechsten-tag-21-von-28-schuelern-schwaenzen-die-fos-94645652.html": {
-          "text": "Mathe-Klausur am nächsten Tag: 21 von 28 Schülern melden sich krank - Mutter empört"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/falsche-handwerker-stehlen-80-jaehrigem-mehrere-tausend-euro-bargeld-94645584.html": {
-          "text": "Falsche Handwerker stehlen über 80-Jährigem mehrere tausend Euro Bargeld"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/schaeftlarn-droht-abzuwandern-pullach-kaempft-um-seine-mittelschule-94644264.html": {
-          "text": "Schäftlarn droht abzuwandern: Pullach kämpft um seine Mittelschule"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/taufkirchen-bei-muenchen-ort486320/taufkirchen-nach-entwidmung-der-jerusamlekirche-macht-jetzt-kita-kinderplanet-dicht-94644608.html": {
-          "text": "Kita „Kinderplanet“ macht dicht – wie es mit der Jerusalemkirche weitergeht, ist unklar"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/neubiberg-ort29121/neubiberg-ersetzt-feuerwerk-durch-lasershow-auf-dem-rathausplatz-94644256.html": {
-          "text": "Neubiberg ersetzt Feuerwerk durch Lasershow auf dem Rathausplatz"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/garching-ort28709/kanal-bruecke-in-garching-soll-fuer-radfahrer-verbreitert-werden-94644494.html": {
-          "text": "„Schönster Radweg in Garching“: Kanal-Brücke soll verbreitert werden"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/drittes-frauenhaus-im-landkreis-300-000-euro-fehlen-schon-jetzt-94644401.html": {
-          "text": "Drittes Frauenhaus im Landkreis München? 300.000 Euro fehlen schon jetzt"
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/ismaning-ort28863/ismaning-passauer-hoellengeister-reissen-leonie-mit-nur-ein-kleines-bisschen-gruselig-94642277.html": {
-          "text": "Passauer Höllengeister reißen Leonie (6) mit: „Nur ein kleines bisschen gruselig\""
-        },
-        "https://www.merkur.de/lokales/muenchen-lk/pullach-ort29321/nach-zwoelf-jahren-im-gemeinderat-caroline-voit-legt-ihr-mandat-nieder-94642177.html": {
-          "text": "Nach zwölf Jahren im Gemeinderat: Caroline Voit legt ihr Mandat nieder"
         },
         "https://www.merkur.de/lokales/muenchen-lk/?page=2": {
           "text": "Nächste Seite"
@@ -1255,10 +1255,10 @@
       "name": "Münchner Merkur – Feldkirchen",
       "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:53:12+00:00",
+      "last_success_at": "2026-12-22T11:40:52+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/",
       "content_type": "text/html",
-      "page_sha256": "a6fa570ac6c4a4eb39d4be1404c64ecdb2fb2d64a64e4d59f1582d7bfe6baeb2",
+      "page_sha256": "382a9056205fd560c6c9e0f10bffac36b708a02f52b135ee679b2602ebb89589",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1271,17 +1271,20 @@
         "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/abfahrverbot-von-autobahn-auch-im-landkreis-muenchen-vorstoss-in-feldkirchen-scheitert-94598664.html": {
           "text": "Abfahrverbot von Autobahn auch im Landkreis München? Vorstoß in Feldkirchen scheitert"
         },
+        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchner-weihnachtshaus-leuchtet-fuer-kinderhospiz-94649369.html": {
+          "text": "Feldkirchner Weihnachtshaus leuchtet für Kinderhospiz"
+        },
         "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/engerl-christkindlmarkt-in-feldkirchen-lachs-vom-offenen-feuer-war-der-hit-94638870.html": {
           "text": "Engerl-Christkindlmarkt in Feldkirchen: Lachs vom offenen Feuer war der Hit"
         },
         "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/101-jaehriger-bei-feldkirchner-senioren-weihnacht-buergermeister-trifft-ex-rektor-94626746.html": {
           "text": "101-Jähriger bei Feldkirchner Senioren-Weihnacht: Bürgermeister trifft Ex-Rektor"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/bande-folgt-ausstellerpaar-von-mineralientagen-bis-ins-hotelzimmer-feldkirchen-94592233.html": {
-          "text": "Kratzgeräusche an Zimmertür: Diebesbande folgt Messeausstellern bis ins Hotel"
-        },
         "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/nach-dackel-tod-feldkirchen-lehnt-leinenpflicht-fuer-hunde-ab-94605986.html": {
           "text": "Nach tödlicher Kampfhund-Attacke: Feldkirchen lehnt Leinenpflicht und Maulkorbzwang ab"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/bande-folgt-ausstellerpaar-von-mineralientagen-bis-ins-hotelzimmer-feldkirchen-94592233.html": {
+          "text": "Kratzgeräusche an Zimmertür: Diebesbande folgt Messeausstellern bis ins Hotel"
         },
         "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/blaualgen-warnung-am-fidschi-see-aufgehoben-keine-cyanobakterien-mehr-94585252.html": {
           "text": "Blaualgen: Badewarnung am Heimstettener See aufgehoben"
@@ -1340,9 +1343,6 @@
         "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchen-raeuber-bedroht-19-jaehrigen-mit-messer-und-fluechtet-mit-mehreren-tausend-euro-94484824.html": {
           "text": "Räuber bedroht 19-Jährigen mit Messer nach Bankbesuch in Feldkirchen und flüchtet mit mehreren tausend Euro"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/bewohner-im-urlaub-einbrecher-stiehlt-mehrere-tausend-euro-aus-wohnung-94467640.html": {
-          "text": "Bewohner im Urlaub: Einbrecher stiehlt mehrere tausend Euro aus Wohnung"
-        },
         "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/?page=2": {
           "text": "Nächste Seite"
         }
@@ -1354,10 +1354,10 @@
       "name": "Münchner Merkur – Aschheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:53:13+00:00",
+      "last_success_at": "2026-12-22T11:40:53+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/",
       "content_type": "text/html",
-      "page_sha256": "7349d98a9705fbc87ddb976385e005ff59e6ca29f36e350519c666d9d0ab0b85",
+      "page_sha256": "d08d24d9c7132e65ab75a09a50109bb1c4904396e81d82ed888fab63385dc223",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1366,6 +1366,9 @@
         },
         "https://www.merkur.de/lokales/muenchen-lk/": {
           "text": "München Landkreis"
+        },
+        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-streicht-foerderprogramm-das-seit-1994-lief-200-000-euro-ersparnis-94649372.html": {
+          "text": "Aschheim streicht Förderprogramm, das seit 1994 lief – 200.000 Euro Ersparnis"
         },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-seit-40-jahren-baut-peter-stilling-81-an-krippe-mit-190-figuren-94647607.html": {
           "text": "Seit 40 Jahren baut Peter Stilling (81) an Krippe mit 190 Figuren"
@@ -1439,9 +1442,6 @@
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/fc-aschheim-trifft-nach-debakel-auf-freising-94510085.html": {
           "text": "FC Aschheim trifft nach 2:8-Debakel auf Freising und startet in englische Woche"
         },
-        "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/padelhalle-statt-hotel-am-aschheimer-wasserskisee-94508629.html": {
-          "text": "Padelhalle statt Hotel am Aschheimer Wasserskisee"
-        },
         "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/?page=2": {
           "text": "Nächste Seite"
         }
@@ -1453,10 +1453,10 @@
       "name": "Münchner Merkur – Kirchheim",
       "url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:53:13+00:00",
+      "last_success_at": "2026-12-22T11:40:55+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/kirchheim-ort43310/",
       "content_type": "text/html",
-      "page_sha256": "dda2f2326f93627c94cbe295d53eb027882a785a2672e341e79f176c54a7463a",
+      "page_sha256": "c0633f49b4996fcbae4005d05b4523b4fe8d79fd0afd752f45b8c132e29deadc",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1552,10 +1552,10 @@
       "name": "Münchner Merkur – Haar",
       "url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:53:14+00:00",
+      "last_success_at": "2026-12-22T11:40:56+00:00",
       "final_url": "https://www.merkur.de/lokales/muenchen-lk/haar-ort104496/",
       "content_type": "text/html",
-      "page_sha256": "98ce22ae2274527ebf3dcf59982c7dda10b63c06520ee4d24717101ee4df3356",
+      "page_sha256": "132b1d5264126df29ffd6a42aa5a18020ee7d934d9d6d3622880429e261259ba",
       "page_changed": true,
       "first_seen": false,
       "links": {
@@ -1651,7 +1651,7 @@
       "name": "Gemeinde Feldkirchen – Aktuelle Meldungen",
       "url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:52:57+00:00",
+      "last_success_at": "2026-12-22T11:40:31+00:00",
       "final_url": "https://www.feldkirchen.de/aktuelles/aktuelle-news/aktuelle-meldungen",
       "content_type": "text/html;charset=UTF-8",
       "page_sha256": "97caf13cbe339667c9061c26837b5e40f9217b4b2166650d52986f2b1f5d9dfc",
@@ -1720,11 +1720,11 @@
       "name": "BENG eG – Bürgerenergie und Energieprojekte",
       "url": "https://www.beng-eg.de/",
       "priority": "topic",
-      "last_success_at": "2026-12-21T11:53:09+00:00",
+      "last_success_at": "2026-12-22T11:40:50+00:00",
       "final_url": "https://www.beng-eg.de/",
       "content_type": "text/html; charset=UTF-8",
       "page_sha256": "81840177ed9e972fb0e50b0f7934c54edf07a08882c644ee149ae95063cd3121",
-      "page_changed": true,
+      "page_changed": false,
       "first_seen": false,
       "links": {
         "https://www.beng-eg.de/projekt-uebersicht/": {
@@ -1741,13 +1741,19 @@
       "name": "Süddeutsche Zeitung – Landkreis München",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "priority": "mandatory",
-      "last_success_at": "2026-12-21T11:53:15+00:00",
+      "last_success_at": "2026-12-22T11:40:57+00:00",
       "final_url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen",
       "content_type": "text/html; charset=utf-8",
-      "page_sha256": "97e1e26ac5af811eb4acd8d22f28af882a9f22602f0af2dfc9b19cf9cb1f1098",
+      "page_sha256": "18dfba62291987b888f63e0e6c2b4ed05883b61a4b00059075eef0b2de8e8a62",
       "page_changed": true,
       "first_seen": false,
       "links": {
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-kellerbrand-reihenhaus-feuerwehr-kriminalpolizei-li.3599710": {
+          "text": ""
+        },
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-autoknacker-zivilcourage-festnahme-polizei-li.3599650": {
+          "text": ""
+        },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/dorfladen-harthausen-grasbrunn-cafe-wintergarten-li.3597289": {
           "text": ""
         },
@@ -1888,17 +1894,11 @@
         },
         "https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-einbruch-rolex-schmuck-polizei-li.3592370": {
           "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/muensing-einbruch-schmuck-polizei-wolfratshausen-li.3592402": {
-          "text": ""
-        },
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/oberhaching-polizeieinsatz-softair-pistole-jugendlicher-bahnhof-li.3592251": {
-          "text": ""
         }
       },
       "documents": {},
       "error": null
     }
   },
-  "last_run_at": "2026-12-21T11:53:15+00:00"
+  "last_run_at": "2026-12-22T11:40:57+00:00"
 }

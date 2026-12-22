@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:53:15+00:00",
+  "updated_at": "2026-12-22T11:40:57+00:00",
   "items": [
     {
       "event_key": "document:feldkirchen-parkraum-2026:https://www.feldkirchen.de/_Resources/Persistent/d/3/d/e/d3dee38ce3c4a9ad01384ca6ed314a2a8f8bcc12/2026%20Parkraumkonzept%20gem%20GR-Beschluss.pdf:4d928e0592da3a39d6d89a22246bdbda289b258ebbdbc00e3e740e68a6d581cc",
@@ -16043,6 +16043,176 @@
       "source_name": "Süddeutsche Zeitung – Landkreis München",
       "kind": "link_new",
       "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/unterhaching-telefonbetrug-falscher-polizist-schockanruf-rentner-li.3599185",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/gemeinsam-zu-einem-inklusiveren-landkreis/",
+      "detected_at": "2026-12-22T11:40:38+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/gemeinsam-zu-einem-inklusiveren-landkreis/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/amtsblatt-46-2026/",
+      "detected_at": "2026-12-22T11:40:38+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/amtsblatt-46-2026/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:landkreis-muenchen:https://www.landkreis-muenchen.de/artikel/zukunftsozial-eine-messe-die-durch-den-landkreis-wandert/",
+      "detected_at": "2026-12-22T11:40:38+00:00",
+      "source_id": "landkreis-muenchen",
+      "source_name": "Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.landkreis-muenchen.de/artikel/zukunftsozial-eine-messe-die-durch-den-landkreis-wandert/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:bn-kreisgruppe-muenchen:https://www.bn-muenchen.de/frohe-weihnachten/",
+      "detected_at": "2026-12-22T11:40:45+00:00",
+      "source_id": "bn-kreisgruppe-muenchen",
+      "source_name": "BUND Naturschutz – Kreisgruppe München",
+      "kind": "link_new",
+      "url": "https://www.bn-muenchen.de/frohe-weihnachten/",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-streicht-foerderprogramm-das-seit-1994-lief-200-000-euro-ersparnis-94649372.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-streicht-foerderprogramm-das-seit-1994-lief-200-000-euro-ersparnis-94649372.html",
+      "link_text": "Aschheim streicht Förderprogramm, das seit 1994 lief – 200.000 Euro Ersparnis",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-sport-forster-wird-50-2500-paar-ski-pro-saison-durchlaufen-service-im-keller-94649771.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/unterhaching-ort29619/unterhaching-sport-forster-wird-50-2500-paar-ski-pro-saison-durchlaufen-service-im-keller-94649771.html",
+      "link_text": "Sport Forster wird 50: 2500 Paar Ski pro Saison durchlaufen Service im Keller",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchner-weihnachtshaus-leuchtet-fuer-kinderhospiz-94649369.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchner-weihnachtshaus-leuchtet-fuer-kinderhospiz-94649369.html",
+      "link_text": "Feldkirchner Weihnachtshaus leuchtet für Kinderhospiz",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/roboter-sitzt-in-der-klasse-spendenaktion-kauft-krebskranken-kindern-schulavatar-94649365.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/roboter-sitzt-in-der-klasse-spendenaktion-kauft-krebskranken-kindern-schulavatar-94649365.html",
+      "link_text": "Roboter sitzt in der Klasse: Spendenaktion kauft krebskranken Kindern Schulavatar",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/petition-bringt-nichts-aying-kann-100-euro-kita-zuschuss-nicht-uebernehmen-94649360.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aying-ort28266/petition-bringt-nichts-aying-kann-100-euro-kita-zuschuss-nicht-uebernehmen-94649360.html",
+      "link_text": "Petition bringt nichts: Aying kann 100-Euro-Kita-Zuschuss nicht übernehmen",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/trotz-millionenentlastung-finanznot-bei-landkreis-kommunen-bleibt-94649499.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/trotz-millionenentlastung-finanznot-bei-landkreis-kommunen-bleibt-94649499.html",
+      "link_text": "Trotz Millionen-Entlastung: Finanznot bei Landkreis-Kommunen bleibt",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/stephaniritt-oberhaching-90-pferde-umrunden-am-26-dezember-die-kirche-94649444.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/oberhaching-ort29194/stephaniritt-oberhaching-90-pferde-umrunden-am-26-dezember-die-kirche-94649444.html",
+      "link_text": "Stephaniritt: 90 Pferde umrunden am 26. Dezember die Kirche",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/muenchner-christkindlmarkt-3000-tassen-weg-sauerlach-feiert-erfolg-94647816.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/sauerlach-ort117101/muenchner-christkindlmarkt-3000-tassen-weg-sauerlach-feiert-erfolg-94647816.html",
+      "link_text": "3000 Tassen einfach eingesteckt: Warum Sauerlachs Glühweinstand ein voller Erfolg ist",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-landkreis-muenchen:https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/sechsstelliger-schaden-bei-kellerbrand-in-ottobrunn-reihenhaus-unbewohnbar-94648991.html",
+      "detected_at": "2026-12-22T11:40:51+00:00",
+      "source_id": "merkur-landkreis-muenchen",
+      "source_name": "Münchner Merkur – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/ottobrunn-ort29241/sechsstelliger-schaden-bei-kellerbrand-in-ottobrunn-reihenhaus-unbewohnbar-94648991.html",
+      "link_text": "Sechsstelliger Schaden bei Kellerbrand in Ottobrunn: Reihenhaus unbewohnbar",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-feldkirchen:https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchner-weihnachtshaus-leuchtet-fuer-kinderhospiz-94649369.html",
+      "detected_at": "2026-12-22T11:40:52+00:00",
+      "source_id": "merkur-feldkirchen",
+      "source_name": "Münchner Merkur – Feldkirchen",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/feldkirchen-ort28673/feldkirchner-weihnachtshaus-leuchtet-fuer-kinderhospiz-94649369.html",
+      "link_text": "Feldkirchner Weihnachtshaus leuchtet für Kinderhospiz",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:merkur-aschheim:https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-streicht-foerderprogramm-das-seit-1994-lief-200-000-euro-ersparnis-94649372.html",
+      "detected_at": "2026-12-22T11:40:53+00:00",
+      "source_id": "merkur-aschheim",
+      "source_name": "Münchner Merkur – Aschheim",
+      "kind": "link_new",
+      "url": "https://www.merkur.de/lokales/muenchen-lk/aschheim-ort28228/aschheim-streicht-foerderprogramm-das-seit-1994-lief-200-000-euro-ersparnis-94649372.html",
+      "link_text": "Aschheim streicht Förderprogramm, das seit 1994 lief – 200.000 Euro Ersparnis",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-kellerbrand-reihenhaus-feuerwehr-kriminalpolizei-li.3599710",
+      "detected_at": "2026-12-22T11:40:57+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/ottobrunn-kellerbrand-reihenhaus-feuerwehr-kriminalpolizei-li.3599710",
+      "link_text": "",
+      "status": "unprocessed"
+    },
+    {
+      "event_key": "link:sz-landkreis-muenchen:https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-autoknacker-zivilcourage-festnahme-polizei-li.3599650",
+      "detected_at": "2026-12-22T11:40:57+00:00",
+      "source_id": "sz-landkreis-muenchen",
+      "source_name": "Süddeutsche Zeitung – Landkreis München",
+      "kind": "link_new",
+      "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/planegg-autoknacker-zivilcourage-festnahme-polizei-li.3599650",
       "link_text": "",
       "status": "unprocessed"
     }
