@@ -4,7 +4,7 @@
 
 | Version | Stand | Verantwortlich |
 |---|---|---|
-| 1.0 | 12.09.2026 | Josef Walter – erstellt mit KI-Unterstützung |
+| 1.1 | 22.12.2026 | Josef Walter – erstellt mit KI-Unterstützung |
 
 ## Zentrale Governance
 
@@ -40,8 +40,14 @@ Eine verbindliche Entscheidung ist erst abgeschlossen, wenn die zuständige Doku
 
 Nach wesentlichen Arbeitspaketen werden Roadmap, offene Issues/PRs, Blocker und nächster Schritt geprüft. Der Nutzer muss die Moderationsprüfung nicht gesondert anfordern.
 
+
+## Dauerhafte Betriebsdokumentation
+
+Der projektübergreifende pustivo-Standard [Dauerhafte Betriebsdokumentation](https://github.com/PustefixReisen/pustivo/blob/main/docs/governance/Dokumentationsstandard.md#dauerhafte-betriebsdokumentation) gilt hier verbindlich für alle Beiträge und KI-Werkzeuge. Dauerhafte Betriebsverfahren und temporäre Projektinformationen werden an den jeweils vorgesehenen Stellen gepflegt.
+
 ## Änderungshistorie
 
 | Version | Datum | Änderung |
 |---|---|---|
+| 1.1 | 22.12.2026 | Verbindlichen Rückverweis auf die zentrale Trennung der Betriebsdokumentation ergänzt. |
 | 1.0 | 12.09.2026 | Zentrale Governance und lokale Dokumentations-/Moderationsregeln verankert |
